@@ -74,6 +74,8 @@ De bepalingen van dit Statuut kunnen op advies van het Comité van Voorzitters b
 
 BEWIJSMIDDELEN EN INLICHTINGEN
 
+ARTIKEL 12
+
 1. De afdeling beoordeelt de toelaatbaarheid en de waarde van de door partijen aangevoerde bewijsmiddelen.
 
 2. Partijen verstrekken de afdeling allie inlichtingen, welke deze vraagt. Indien een partij deze verplichting niet naleeft, neemt de afdeling daarvan nota.
@@ -113,6 +115,8 @@ ARTIKEL 16
 3. De afdeling kan nota nemen van een tussen partijen tot stand gekomen vergelijk en daaraan, op hun verzoek, de vorm van een uitspraak geven.
 
 SCHEIDSRECHTERLIJKE UITSPRAAK
+
+ARTIKEL 17
 
 De afdeling, waarbij het geschil aanhangig is gemaakt, doet uitspraak bij meerderheid van stemmen.
 
@@ -174,6 +178,8 @@ Het Comité van Ministers kan een nieuwe scheidsrechter aanwijzen, ook al is het
 
 PROCEDURE
 
+ARTIKEL 9
+
 1. Wanneer een Hoge Verdragsluitende Partij een beroep op arbitrage doet, legt zij een verzoekschrift bij de griffie van het College van Scheidsrechters neder en zendt zij een afschrift daarvan aan de Regering van de betrokken Hoge Verdragsluitende Partij.
 
 2. Wanneer twee Hoge Verdragsluitende Partijen gezamenlijk een beroep op arbitrage doen ter oplossing van het tussen hen gerezen geschil, leggen zij een gezamenlijk verzoekschrift bij de griffie van het College van Scheidsrechters neder.
@@ -206,7 +212,11 @@ STATUUT VAN HET COLLEGE VAN SCHEIDSRECHTERS SAMENSTELLING
 
 ARTIKEL 1
 
-1. Het College van Scheidsrechters oefent zijn I 1. De aanwijzing van de scheidsrechters als bedoeld in de artikelen 2 en 3 vindt plaats zodra dit Statuut in werking is getreden.
+1. Het College van Scheidsrechters oefent zijn I
+
+ARTIKEL 4
+
+1. De aanwijzing van de scheidsrechters als bedoeld in de artikelen 2 en 3 vindt plaats zodra dit Statuut in werking is getreden.
 
 2. In geval van overlijden, ontslag of blijvende verhindering van een scheidsrechter, wordt in zijn vervanging voorzien. De nieuwe scheidsrechter voltooit de uit overeenkomstig de bepalingen van het Unie-, verdrag.
 
