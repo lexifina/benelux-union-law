@@ -294,7 +294,7 @@ Voor een aantal grensbaanvakken wordt, mede gelet op aan het spoor-vervoer toe t
 
 Met betrekking tot de onderstaande knelpunten wordt aanbevolen een oplossing in Benelux-verband na te streven
 
-- Afronding van 1e modernisering van het Albertkanaal. Het Albertkanaal vormt een uiterst belangrijke verbinding voor het Luikse bekken. De aanpassing van de doorvaart door Antwerpen, zodanig dat moderne bin-nenvaart met koppelverbanden en/of duwvaart mogelijk is, verbetert de gebruiksmogelijkheden van deze vaartweg sterk.
+- Afronding van 1e modernisering van het Albertkanaal. Het Albertkanaal vormt een uiterst belangrijke verbinding voor het Luikse bekken. De aanpassing van de doorvaart door Antwerpen, zodanig dat moderne binnenvaart met koppelverbanden en/of duwvaart mogelijk is, verbetert de gebruiksmogelijkheden van deze vaartweg sterk.
 
 - Verbetering van het kanaal door Zuid-Beveland. Hoewel de Schelde-Rijn-verbinding een moderne parallelvaarweg vormt is de aanpassing van het kanaal door Zuid-Beveland aan duwvaart met 4 bakken van betekenis voor de verbetering van de achterlandverbinding van de havens in het Westerscheldebekken.
 
