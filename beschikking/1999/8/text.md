@@ -50,7 +50,7 @@ Het uitvoeringsreglement van de eenvormige Beneluxwet inzake tekeningen of model
 
 1. Artikel 1, tweede lid onder a, wordt vervangen door de volgende bepaling : "een beschrijving in niet meer dan 150 woorden van de kenmerkende eigenschappen van het nieuwe uiterlijk van het voortbrengsel. Indien de deposant kleuren verlangt, kan hij bovendien in de beschrijving de onderdelen van de tekening of het model waarop deze kleuren betrekking hebben, vermelden, behalve indien hij de publicatie in kleur verzoekt;"
 
-2. Artikel 1, vierde lid, wordt vervangen door de volgende bepaling : "Op het formulier dienen in voorkomend geval naam en adres van de gemachtigde, of het in artikel 16, vierde lid, bedoelde correspondentieadres te worden vermeld."
+2. Artikel 1, vierde lid, wordt vervangen door de volgende bepaling : "Op het formulier dienen in voorkomend geval naam en adres van de gemachtigde, of het in artikel 16, vierde lid, bedoelde correspondentie-adres te worden vermeld."
 
 3. Artikel 4, tweede lid, wordt vervangen door de volgende bepaling : "Indien bij het depot niet aan deze bepalingen is voldaan, stelt de instantie, die het depot heeft ontvangen, de betrokkene hiervan onverwijld in kennis en geeft hem een termijn van drie maanden om hieraan alsnog te voldoen of om in voorkomend geval opmerkingen te maken. Deze termijn kan op verzoek of ambtshalve worden verlengd, zonder dat een tijdvak van zes maanden na de datum van verzending van de eerste kennisgeving wordt overschreden."
 
@@ -60,7 +60,7 @@ I53 suppl. Textes de base 1 1999-2
 
 5. Artikel 4, vierde lid, wordt vervangen door de volgende bepaling: "In het geval, bedoeld in het tweede lid geldt als dagtekening van het depot de datum van ontvangst van de stukken, bedoeld in artikel 1, eerste lid, onder a, b en c, en artikel 2, eerste lid, onder d, voor wat betreft de rechten voor het depot en van het reproductiemiddel bedoeld in artikel 2, eerste lid, onder a."
 
-6. Artikel 5, tweede lid, wordt vervangen door de volgende bepaling : "De bijzondere verklaring betreffende het recht van voorrang, als bedoeld in artikel 8, vierde lid, van de eenvormige wet, dient te bevatten : de naam en het adres van de deposant, zijn handtekening of die van zijn gemachtigde, in voorkomend geval naam en adres van de gemachtigde of het correspondentieadres als bedoeld in artikel 16, vierde lid, een aanduiding van de tekening of het model, alsmede de in het eerste lid bedoelde gegevens. Een bewijs van betaling van het in artikel 26, eerste lid, onder f, bedoelde recht dient te zijn bijgevoegd."
+6. Artikel 5, tweede lid, wordt vervangen door de volgende bepaling : "De bijzondere verklaring betreffende het recht van voorrang, als bedoeld in artikel 8, vierde lid, van de eenvormige wet, dient te bevatten : de naam en het adres van de deposant, zijn handtekening of die van zijn gemachtigde, in voorkomend geval naam en adres van de gemachtigde of het correspondentie-adres als bedoeld in artikel 16, vierde lid, een aanduiding van de tekening of het model, alsmede de in het eerste lid bedoelde gegevens. Een bewijs van betaling van het in artikel 26, eerste lid, onder f, bedoelde recht dient te zijn bijgevoegd."
 
 7. Artikel 5, vierde lid, wordt vervangen door de volgende bepaling: "Indien niet is voldaan aan het bepaalde in het eerste, tweede en derde lid en in de artikelen 15 en 16, stelt de bevoegde instantie de betrokkene onverwijld daarvan in kennis en geeft hem een termijn van drie maanden om hieraan alsnog te voldoen. Deze termijn kan op verzoek of ambtshalve worden verlengd zonder dat een tijdvak van zes maanden na de datum van verzending van de eerste kennisgeving wordt overschreden."
 
@@ -68,7 +68,7 @@ I53 suppl. Textes de base 1 1999-2
 
 "Artikel Il
 
-1. Ieder verzoek tot wijziging van een inschrijving in het register van Benelux-depots dient aan het Benelux-Bureau te worden gericht en het nummer van de inschrijving, de naam en het adres van de houder van de tekening of het model, zijn handtekening of die van zijn gemachtigde en, in voorkomend geval, naam en adres van de gemachtigde of het correspondentieadres bedoeld in artikel 16, vierde lid, te vermelden. Het verzoek dient van een bewijsstuk te zijn vergezeld, indien het Benelux-Bureau dit wenst.
+1. Ieder verzoek tot wijziging van een inschrijving in het register van Benelux-depots dient aan het Benelux-Bureau te worden gericht en het nummer van de inschrijving, de naam en het adres van de houder van de tekening of het model, zijn handtekening of die van zijn gemachtigde en, in voorkomend geval, naam en adres van de gemachtigde of het correspondentie-adres bedoeld in artikel 16, vierde lid, te vermelden. Het verzoek dient van een bewijsstuk te zijn vergezeld, indien het Benelux-Bureau dit wenst.
 
 Indien een zodanig verzoek de inschrijving betreft van een meervoudig depot maar geen betrekking heeft op alle tekeningen of modellen, dient het de nummers te vermelden van de tekeningen of modellen waarom het gaat.
 
@@ -92,13 +92,13 @@ Il. Artikel 16 dient voortaan als volgt te luiden
 
 "Artikel 16
 
-I. Iedere handeling bij het Benelux-Bureau of een nationale dienst kan geschieden door tussenkomst van een gemachtigde. Deze moet een woonplaats of zetel hebben binnen het Beneluxgebied en dient een volmacht over te leggen.
+I. Iedere handeling bij het Benelux-Bureau of een nationale dienst kan geschieden door tussenkomst van een gemachtigde. Deze moet een woonplaats of zetel hebben binnen het Benelux-gebied en dient een volmacht over te leggen.
 
 2. Het neerleggen van een algemene volmacht bij het Benelux-Bureau of bij een nationale dienst geschiedt overeenkomstig de bepalingen van het toepassingsreglement; aan deze volmacht dient een bewijs van betaling van het recht als bedoeld in artikel 26, eerste lid, onder k, te worden toegevoegd.
 
 3. In de gevallen waarin een gemachtigde is aangewezen, wordt elke mededeling ten aanzien van handelingen waartoe de volmacht strekt, aan hem gericht.
 
-4. Hij, die binnen het Beneluxgebied geen zetel of woonplaats heeft noch een gemachtigde heeft aangewezen, moet aldaar een correspondentieadres aangeven in de gevallen waarin dit in dit reglement is aangegeven."
+4. Hij, die binnen het Benelux-gebied geen zetel of woonplaats heeft noch een gemachtigde heeft aangewezen, moet aldaar een correspondentie-adres aangeven in de gevallen waarin dit in dit reglement is aangegeven."
 
 12. Artikel 17, tweede lid, wordt vervangen door de volgende bepaling : "Indien binnen de gestelde termijn niet is voldaan aan het in eerste lid bepaalde, worden de ontvangen stukken verder buiten behandeling gelaten en worden de ontvangen rechten en vergoedingen, verminderd met de helft, terugbetaald."
 
@@ -106,9 +106,9 @@ I. Iedere handeling bij het Benelux-Bureau of een nationale dienst kan geschiede
 
 TEKENINGEN 0F MODELLEN 45
 
-1531 suppl. Textes de base 11999-2 ning of die van zijn gemachtigde, in voorkomend geval naam en adres van de gemachtigde of het correspondentieadres als bedoeld in artikel 16, vierde lid, alsmede het volgnummer van de inschrijving."
+1531 suppl. Textes de base 11999-2 ning of die van zijn gemachtigde, in voorkomend geval naam en adres van de gemachtigde of het correspondentie-adres als bedoeld in artikel 16, vierde lid, alsmede het volgnummer van de inschrijving."
 
-14. Artikel 19, eerste lid, wordt vervangen door de volgende bepaling : "Het verzoek tot inschrijving van de vordering tot opeising bedoeld in artikel 5, eerste lid, van de eenvormige wet, dient te bevatten de naam en het adres van degene die de vordering instelt, zijn handtekening of die van zijn gemachtigde en in voorkomend geval, naam en adres van de gemachtigde of het correspondentieadres als bedoeld in artikel 16, vierde lid, alsmede de naam en het adres van de houder van het depot en het volgnummer van de inschrijving van de akte van het Benelux- of internationaal depot van de betreffende tekening of het betreffende model."
+14. Artikel 19, eerste lid, wordt vervangen door de volgende bepaling : "Het verzoek tot inschrijving van de vordering tot opeising bedoeld in artikel 5, eerste lid, van de eenvormige wet, dient te bevatten de naam en het adres van degene die de vordering instelt, zijn handtekening of die van zijn gemachtigde en in voorkomend geval, naam en adres van de gemachtigde of het correspondentie-adres als bedoeld in artikel 16, vierde lid, alsmede de naam en het adres van de houder van het depot en het volgnummer van de inschrijving van de akte van het Benelux- of internationaal depot van de betreffende tekening of het betreffende model."
 
 15. Artikel 20, derde lid, wordt vervangen door de volgende bepaling: "Stukken die na sluitingstijd van de dienst zijn bezorgd worden geacht te zijn ontvangen te twaalf uur des avonds van dezelfde dag en op dat uur afgestempeld."
 
