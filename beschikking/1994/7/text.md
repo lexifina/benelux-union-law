@@ -108,7 +108,7 @@ Zonder afbreuk te doen aan Artikel 7 van deze Beschikking is het cabotagevervoer
 
 2.
 
-De in lid 1 bedoelde bepalingen zijn gelijkelijk van toepassing op de niet-inge-zeten vervoerders en de ingezeten vervoerders, zodanig dat elke directe of indirecte discriminatie op grond van nationaliteit of vestigingsplaats op doeltreffende wijze kan worden voorkomen.
+De in lid 1 bedoelde bepalingen zijn gelijkelijk van toepassing op de niet-ingezeten vervoerders en de ingezeten vervoerders, zodanig dat elke directe of indirecte discriminatie op grond van nationaliteit of vestigingsplaats op doeltreffende wijze kan worden voorkomen.
 
 144[1] aanv. Basisteksten 1 1995-1
 
