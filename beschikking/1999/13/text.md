@@ -26,7 +26,7 @@ Gelet op de Richtlijn 97[1]52/EG van het Europees Parlement en de Raad van 13 ok
 
 153' aanv. Basisteksten 11999-2 fende de coördinatie van de procedures voor het plaatsen van overheidsopdrachten voor dienstverlening, overheidsopdrachten voor leveringen respectievelijk overheidsopdrachten voor de uitvoering van werken (PB nr. L 328 van 28[1][11][1]1997, blz. I),
 
-Gelet op de Richtlijn 9814/EG van het Europees Parlement en van de Raad van 16 februari 1998 tot wijziging van Richtlijn 93138/EEG houdende coördinatie van de procedures voor het plaatsen van opdrachten in de sectoren water- en energievoor-ziening, vervoer en telecommunicatie (PB nr. L 101 van 1.4.1998, blz. I),
+Gelet op de Richtlijn 9814/EG van het Europees Parlement en van de Raad van 16 februari 1998 tot wijziging van Richtlijn 93138/EEG houdende coördinatie van de procedures voor het plaatsen van opdrachten in de sectoren water- en energievoorziening, vervoer en telecommunicatie (PB nr. L 101 van 1.4.1998, blz. I),
 
 Gelet op artikel 233 van het Verdrag betreffende de Europese Unie dat erin voorziet dat de bepalingen van dit Verdrag geen beletsel voor het bestaan en de voltooiing van de regionale unies tussen België, Luxemburg en Nederland vormen voor zover de doelstellingen van die regionale unies niet bereikt zijn door toepassing van dit Verdrag,
 
