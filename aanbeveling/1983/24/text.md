@@ -64,7 +64,7 @@ I. Met het oog op het bereiken van een optimale doeltreffendheid en het vermijde
 
 4. ernaar te streven de continuïteit tussen de burgerlijke en militaire bevoorrading maximaal te verzekeren, ermede rekening houdende dat de NAVO-aangelegenheden terzake in grote mate los van de hiervoor vermelde werkzaamheden moeten worden beschouwd gezien de specifieke situaties van oorlog en oorlogsdreiging waarop deze gericht zijn
 
-5. ernaar te streven op elkaar afgestemde maatregelen te nemen, mochten de Beneluxlanden of één van hen met bevoorradingsmoeilijkheden kampen zonder dat het IEA-toebedelingsmechanisme in werking wordt gesteld.
+5. ernaar te streven op elkaar afgestemde maatregelen te nemen, mochten de Benelux-landen of één van hen met bevoorradingsmoeilijkheden kampen zonder dat het IEA-toebedelingsmechanisme in werking wordt gesteld.
 
 .
 
