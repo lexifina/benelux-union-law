@@ -12,7 +12,7 @@ Gelet op artikel 34, lid 2 en 3 van het Unieverdrag,
 
 Gelet op het inzicht van de drie Regeringen om de duur van de opdracht van
 
-Ie de leden var het College van Secretarissen-Generaal te beperken tot een her-nieuwbare c.q. inkortbare periode van vijf jaar,
+Ie de leden var het College van Secretarissen-Generaal te beperken tot een hernieuwbare c.q. inkortbare periode van vijf jaar,
 
 Gelet op de Beschikkingen van de Ministeriële Werkgroep voor administratieve zaken tot wijziging van het bezoldigings- en pensioenreglement voor de Secretaris-Generaal en de Adjunct-Secretarissen-Generaal, M/adm (76) 3 en 4, van heden,
 
