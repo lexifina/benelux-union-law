@@ -4,7 +4,7 @@ INVOERRECHTEN 88
 
 1O4 aanv. Basisteksten
 
-BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Beneluxtarief van invoerrechten M (79) 11
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Benelux-tarief van invoerrechten M (79) 11
 
 Het Comité van Ministers van de Benelux Economische Unie,
 
@@ -12,7 +12,7 @@ Gelet op het Verdrag tot instelling van de Benelux Economische Unie, inzonderhei
 
 Gelet op artikel 1, tweede lid, van het Protocol tot vaststelling van een Ie
 
-Beneluxtarief van invoerrechten, ondertekend te Brussel op 15 juni 1970,
+Benelux-tarief van invoerrechten, ondertekend te Brussel op 15 juni 1970,
 
 Overwegende dat het wenselijk is de bijlage bij voornoemd Protocol aan te passen aan de Richtlijn van de Raad van de Europese Gemeenschappen van 27 november 1978 (EEG) nr 78/1018 (Pb. E.G. nr L 349) inzake de harmonisatie van de wettelijke en bestuursrechtelijke bepalingen met betrekking tot de regeling « uitwisselingsverkeer» van voor herstelling uitgevoerde goederen,
 
@@ -20,7 +20,7 @@ Heeft het volgende beslist
 
 Artikel I
 
-In de bijlage behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Beneluxtarief van invoerrechten, wordt na artikel [10] ingevoegd:
+In de bijlage behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Benelux-tarief van invoerrechten, wordt na artikel [10] ingevoegd:
 
 « Artikel IObis
 
