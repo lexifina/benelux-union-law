@@ -4,7 +4,7 @@ INVOERRECHTEN 97
 
 121e aanv. Basisteksten
 
-BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Beneluxtarief van invoerrechten M (83) 14
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Benelux-tarief van invoerrechten M (83) 14
 
 Het Comité van Ministers van de Benelux Economische Unie,
 
@@ -18,7 +18,7 @@ Heeft het volgende beslist
 
 Artikel J
 
-Tabel I van de bijlage, behorende bij het op 15juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Beneluxtarief van invoerrechten, wordt vervangen door de bij deze beschikking gevoegde Tabel.
+Tabel I van de bijlage, behorende bij het op 15juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Benelux-tarief van invoerrechten, wordt vervangen door de bij deze beschikking gevoegde Tabel.
 
 Artikel 2
 
@@ -64,9 +64,9 @@ INVOERRECHTEN 99 DROITS DENTREE
 
 **
 
-5. La contre-valeur de l'ECU en monnaie nationale à laquelle il est renvoyé pour certains droits d'entrée spécifiques est celle qui est applicable aux montants ex-primés en ECU dans le Tarif douanier commun des Communautés européennes.
+5. La contre-valeur de l'ECU en monnaie nationale à laquelle il est renvoyé pour certains droits d'entrée spécifiques est celle qui est applicable aux montants exprimés en ECU dans le Tarif douanier commun des Communautés européennes.
 
-6. Les droits réduits, calculés conformément à l'acte relatif aux conditions d'adhésion de la République hellénique aux Communautés européennes sont appli-qués en arrondissant à la première décimale.
+6. Les droits réduits, calculés conformément à l'acte relatif aux conditions d'adhésion de la République hellénique aux Communautés européennes sont appliqués en arrondissant à la première décimale.
 
 (Le tableau des positions tarifaires, avec en regard les droits d'entrée â percevoir, n'est pas repris ci-dessous, mais peut être obtenu gratuitement sur demande adressée au Secrétariat général du Benelux.)
 
