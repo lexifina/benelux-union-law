@@ -312,7 +312,7 @@ De dioptrie is de sterkte van een optisch systeem met een brandpunts-afstand van
 
 36. Nucleaire activiteit
 
-a. De eenheid van nucleaire activiteit is de activiteit van en radio-nuclide waarvan het aantal desintegraties 1 per seconde bedraagt.
+a. De eenheid van nucleaire activiteit is de activiteit van en radionuclide waarvan het aantal desintegraties 1 per seconde bedraagt.
 
 b. Ook wordt erkend:
 
