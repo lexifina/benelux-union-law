@@ -80,7 +80,7 @@ d) de guillotineschaar niet door vallende voorwerpen of onverhoedse aanraking va
 
 3.4. Het gelijktijdig gebruik van meer dar één bedieningswijze moet onmogelijk zijn.
 
-3.5. Een inrichting voor het instellen op knippen met een enkele slag of op doorlopend knippen en een inrichting voor het instellen van de bedie-ningswijze moeten gemakkelijk en veilig bereikbaar zijn en zodanig zijn uitgevoerd dat de gekozen standen duidelijk kunnen worden onderscheiden.
+3.5. Een inrichting voor het instellen op knippen met een enkele slag of op doorlopend knippen en een inrichting voor het instellen van de bedieningswijze moeten gemakkelijk en veilig bereikbaar zijn en zodanig zijn uitgevoerd dat de gekozen standen duidelijk kunnen worden onderscheiden.
 
 Het instellen van de verschillende standen mag slechts mogelijk zijn door gebruik te maken van speciaal gereedschap of een sleutel.
 
@@ -336,6 +336,6 @@ is
 
 21.7. Het inbrengen en het aansluiten van de buigzame leiding en het plaatsen van een deksel moeten mogelijk zijn zonder gevaar van beschadiging van de leiding.
 
-21.8. Guillotinescharen bestemd voor aansluiting met een vaste leiding aan het net moeten zijn voorzien van daartoe geschikte inleiopeningen of pakkingsbussen.
+21.8. Guillotinescharen bestemd voor aansluiting met een vaste leiding aan het net moeten zijn voorzien van daartoe geschikte inlei-openingen of pakkingsbussen.
 
 .
