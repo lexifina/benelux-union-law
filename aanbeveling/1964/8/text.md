@@ -208,7 +208,7 @@ Enterotoxische Cl. perfringens wordt in de faeces van de patiënten altijd in ge
 
 A. Onderzoek naar de vegetatieve vorm:
 
-a) Kiemcijferbepaling op schapebloedagar of « vlees-lever-sul-fiet » medium (zie addendum blz. 322).
+a) Kiemcijferbepaling op schapebloedagar of « vlees-lever-sulfiet » medium (zie addendum blz. 322).
 
 Benelux, 9do aanvulling
 
