@@ -226,7 +226,7 @@ e. tussen de schrikdraden enerzijds en alle andere metalen delen anderzijds; -
 
 f. tussen de schrikdraadketen en de buitenkant van het huis.
 
-12.4. Bij een spanninggever voor batterijvoeding moet de isolatie van de windingen van de transformator en die tussen de polen van de voe-dingsbron voldoende zijn. O
+12.4. Bij een spanninggever voor batterijvoeding moet de isolatie van de windingen van de transformator en die tussen de polen van de voedingsbron voldoende zijn. O
 
 -
 
@@ -276,7 +276,7 @@ Aansluiting van de voedingsbron
 
 17.1. Een spanninggever voor netvoeding moet zowel voor vaste aansluiting als voor aansluiting met behulp van een verplaatsbare leiding en contactstop geschikt zijn. Indien een spanninggever is voorzien van een verplaatsbare leiding moet dit een gewone of een zware buigzame rubbermantelleiding zijn met een kerndoorsnede van ten minste 1 mm[2] . Een spanninggever moet zijn voorzien van geschikte openingen voor het naar binnen leiden van buis of kabel.
 
-17.2. Een verplaatsbare leiding moet zodanig aan een spanninggever voor netvoeding kunnen worden aangesloten, dat de leiding ter plaatse van haar aansluiting op de klemmen van trek en wringing is ontlast en dat de buitenlaag tegen slijtage is beschermd. De wijze, waarop deze ontlasting tot stand moet worden gebracht, moet zodanig zijn, dat het niet nodig is zijn toevlucht te nemen tot het leggen van een knoop in de leiding, het vastbinden er van met touw of een soortgelijke gebrek-kige manier. De inrichtingen voor trek- en wringontlasting moeten geschikt zijn voor gewone buigzame rubbermantelleidingen.
+17.2. Een verplaatsbare leiding moet zodanig aan een spanninggever voor netvoeding kunnen worden aangesloten, dat de leiding ter plaatse van haar aansluiting op de klemmen van trek en wringing is ontlast en dat de buitenlaag tegen slijtage is beschermd. De wijze, waarop deze ontlasting tot stand moet worden gebracht, moet zodanig zijn, dat het niet nodig is zijn toevlucht te nemen tot het leggen van een knoop in de leiding, het vastbinden er van met touw of een soortgelijke gebrekkige manier. De inrichtingen voor trek- en wringontlasting moeten geschikt zijn voor gewone buigzame rubbermantelleidingen.
 
 17.3. Een spanninggever voor netvoeding moet zodanig zijn, dat de voedings-leidingen voor aansluiting op het sterkstroomnet gemakkelijk naar binnen kunnen worden geleid en aangesloten zonder dat beschadiging van de draden of andere door scherpe kanten of anderszins te duch-ten is.
 
