@@ -30,6 +30,8 @@ Artikel 1
 
 MINISTERIELE BESCHIKKINGEN
 
+2226
+
 95 aanv. Basisteksten
 
 2. Binnen zes maanden te rekenen vanaf die datum brengt ieder der drie regeringen verslag uit aan het Comité van Ministers over de maatregelen die zijn getroffen ter uitvoering van onderhavige Beschikking. Bij dit verslag zal de tekst van de nationale uitvoeringsmaatregelen worden gevoegd.
@@ -95,6 +97,8 @@ d. « magnesiumoxyde »: het gehalte aan magnesium, uitgedrukt als magnesiumoxyd
 e. « zwavelzuuranhydride »: het gehalte aan zwavel, uitgedrukt als zwavelzuuranhydride, afkomstig van het sulfaatanion;
 
 MINISTERIELE BESCHIKKINGEN
+
+2228
 
 950 aanv. Basisteksten
 
@@ -414,7 +418,9 @@ Tripel superfosfaat Door reactie van gemalen ruw fosfaat met fosforzuur verkrege
 
 Thomasslakken- In staalfabrieken door bewer-meel king van fosforhoudend gietijzer Thomasfosfaat verkregen produkt, dat als Thomasmeel hoofdbestanddeel calciumsilico-fosfaat bevat.
 
-Gedeeltelijk ont- Door gedeeltelijke ontsluiting sloten natuur- met zwavelzuur of fosforzuur fosfaat van gemalen natuurfosfaat verkregen produkt, dat als hoofdbestanddelen monocalciumfosfaat, tricalciumfosfaat en calciumsulfaat bevat. ç.z
+Gedeeltelijk ont- Door gedeeltelijke ontsluiting sloten natuur- met zwavelzuur of fosforzuur fosfaat van gemalen natuurfosfaat verkregen produkt, dat als hoofdbestanddelen monocalciumfosfaat, tricalciumfosfaat en calciumsulfaat bevat.
+
+0 ç.z
 
 Tenminste: 93 % van het aan- Fosforzuuranhydride, oplosbaar td gegeven gehalte moet oplosbaar in water.
 
@@ -506,6 +512,8 @@ Fijnheid: Facultatief:
 
 Tenminste 80 % doorgang door Organisch gebonden stikstof (N) een zeef van 0,630 mm.
 
+0
+
 c. KALIMESTSTOFFEN
 
 Ct2
@@ -542,6 +550,8 @@ magnesiumzouten verkregen Tenminste 5 % magnesium- Magnesiumoxyde (MgO) oplos-pr
 
 delen kaliumchloride en magnesiumzouten bevat.
 
+0
+
 2 3 4
 
 Kaliumsulfaat Langs chemische weg uit kali- Tenminste : 47' % kaliumoxyde Kaliumoxyde, (K[2]0) oplosbaar in zouten verkregen produkt, dat oplosbaar in water; water.
@@ -566,7 +576,13 @@ Diammonium- Langs chemische weg verkregen Tenminste : 17 % ammonium- Ammoniumsti
 
 anhydride, oplosbaar in water.
 
-Kaliumnitraat Langs chemische weg verkregen Tenminste: 12 % nitraatstikstof.' Nitraatstikstof (N) (Kalisalpeter, produkt, dat als hoofdbestand- Tenminste : 40 % kaliumoxyde, Kaliumoxyde (1([2]0) oplosbaar Potasnitraat) deel kaliumnitraat bevat. oplosbaar in water. water. Kaliumnatrium- Langs chemische weg verkregen nitraat produkt, dat als hoofdbestand-(Indien deze mest- delen natrium- en kaliumnitraat stof bereid is uit r bevat.
+Kaliumnitraat Langs chemische weg verkregen Tenminste: 12 % nitraatstikstof.' Nitraatstikstof (N) (Kalisalpeter, produkt, dat als hoofdbestand- Tenminste : 40 % kaliumoxyde, Kaliumoxyde (1([2]0) oplosbaar Potasnitraat) deel kaliumnitraat bevat. oplosbaar in water. water.
+
+0
+
+2
+
+Kaliumnatrium- Langs chemische weg verkregen nitraat produkt, dat als hoofdbestand-(Indien deze mest- delen natrium- en kaliumnitraat stof bereid is uit r bevat.
 
 caliche van Chili mag de handelsbenaming « Kali-chilisalpeter »
 
@@ -624,7 +640,7 @@ worden vermeld, dat het op-de oplosbaarheid in water.
 
 Het gehalte aan uitsluitend in losbaar is in water. mineraalzuur oplosbaar fosfor- Indien een waarborg wordt ge-zuuranhydride mag 2 % niet geven voor het gehalte aan overschrijden.
 
-kaliumoxyde, facultatieve vermelding van het gehalte aan chloor.
+0 kaliumoxyde, facultatieve vermelding van het gehalte aan chloor.
 
 Er to
 
@@ -744,6 +760,8 @@ de oplosbaarheid in water.
 
 Van het basisbestanddeel thomasslakkenmeel dient de fijn-ijn-
 
+0
+
 Mil heid tenminste 75 % doorgang door een zeef van 0,160 mm te bedragen.
 
 NPK-meststof, Langs chemische weg of door De gehalten van de in de bena- De in de benaming aangeduide en NP-meststof of menging verkregen produkt dat waardegevende bestanddelen ming aangeduide waardegevende p4
@@ -828,7 +846,11 @@ Van het aangegeven gehalte aan fosforzuuranhydride, oplosbaar in mineraalzuur, m
 
 Van het basisbestanddeel zacht natuurfosfaat dient de fijnheid
 
-0 n ti tenminste 90 % doorgang door ti H een zeef van 0,063 mm te bedragen.
+0 n
+
+2
+
+3 ti tenminste 90 % doorgang door ti H een zeef van 0,063 mm te bedragen.
 
 en
 
@@ -880,7 +902,11 @@ de oplosbaarheid in 2 % - bij een gewaarborgd gehalte citroenzuur. aan kaliumoxy
 
 - voor het bestanddeel worden vermeld, dat het op-kaliumoxyde: Ui losbaar is in water. de oplosbaarheid in water. Indien een waarborg wordt ge-Van het basisbestanddeel tho- geven voor het gehalte aan ka-masslakkenmeel dient de fijn- liumoxyde, facultatieve vermel-heid tenminste 75 % doorgang ding van het gehalte aan chloor. door een zeef van 0,160 mm te bedragen.
 
-Samengestelde Produkt dat verkregen is langs De gehalten van de in de bena- De in de benaming aangeduide organische mest- chemische weg of door menging ming aangeduide waardegevende waardegevende bestanddelen stikstof NPK, van verschillende produkten, bestanddelen stikstof, fosfor- stof totaal (N), fosforzuuranhy-samengestelde vermeld in hoofdstuk I, m.u.v. zuuranhydride en/of kalium - dride (P[2]0[5]) en/of kaliumoxyde organische mest- natuurfosfaat, gedeeltelijk ont- oxyde in de hieronder vermelde (KO), met dien verstande dat stof NP of sloten natuurfosfaat en alumi- vormen of oplosbaarheden moe- - bij een gewaarborgd gehalte samengestelde nium-calciumfosfaat. aan stikstof totaal (N) tevens ten tezamen tenminste 12 % be-organische mest- Aan het produkt mogen even- dragen, met dien verstande dat de stikstofvormen, waarvan stof PK tueel produkten van hoofdstuk het gehalte aan stikstof totaal het gehalte tenminste 1 % tenminste 2 % en de gehalten bedraagt moeten worden ge-II en/of van hoofdstuk IV en/of aan fosforzuuranhydride en ka- waarborgd.
+Samengestelde Produkt dat verkregen is langs De gehalten van de in de bena- De in de benaming aangeduide organische mest- chemische weg of door menging ming aangeduide waardegevende waardegevende bestanddelen stikstof NPK, van verschillende produkten, bestanddelen stikstof, fosfor- stof totaal (N), fosforzuuranhy-samengestelde vermeld in hoofdstuk I, m.u.v. zuuranhydride en/of kalium - dride (P[2]0[5]) en/of kaliumoxyde organische mest- natuurfosfaat, gedeeltelijk ont- oxyde in de hieronder vermelde (KO), met dien verstande dat stof NP of sloten natuurfosfaat en alumi- vormen of oplosbaarheden moe- - bij een gewaarborgd gehalte samengestelde nium-calciumfosfaat. aan stikstof totaal (N) tevens ten tezamen tenminste 12 % be-organische mest- Aan het produkt mogen even- dragen, met dien verstande dat de stikstofvormen, waarvan stof PK tueel produkten van hoofdstuk het gehalte aan stikstof totaal het gehalte tenminste 1 % tenminste 2 % en de gehalten bedraagt moeten worden ge-
+
+0
+
+II en/of van hoofdstuk IV en/of aan fosforzuuranhydride en ka- waarborgd.
 
 gedroogde mest zijn toegevoegd. liumoxyde elk tenminste 3 % Indien de waarborg betrek-moeten bedragen, voor zover king heeft op het gehalte aan voor deze bestanddelen aand ui- organisch gebonden stikstof dingen in de benaming vo or- moet daarbij worden vermeld komen. de naam van het produkt of De toegelaten vormen of opi os- de produkten waarvan cie baarheden zijn: stikstof afkomstig is.
 
@@ -966,6 +992,8 @@ Fijnheid:
 
 Tenminste 50 /o doorgang door een zeef van 0,15 mm, tenminste
 
+0
+
 1 2 van de aanduiding « van dolomiet ».
 
 Magnesium- Produkt dat als hoofdbestandde-calciumcarbonaat len calciumcarbonaat en magne-Magnesium- siumcarbonaat bevat. houdend krijt Indien deze waar tenminste 17 %
@@ -978,6 +1006,8 @@ Indien dit produkt tenminste 35 zuurbindende waarde en ten hoogste 20 % vocht be
 
 4
 
+4
+
 90 % doorgang door een zeef van 1 mm en tenminste 99 % doorgang door een zeef van 2 mm.
 
 Tenminste: 35 zuurbindende Zuurbindende waarde. waarde. Magnesiumoxyde (MgO) oplos-
@@ -987,6 +1017,8 @@ Tenminste : 4 % magnesium- baar in mineraalzuur.
 oxyde, oplosbaar in mineraal- Fijnheid door een zeef van zuur. 0,15 mm.
 
 Fijnheid:
+
+9
 
 Tenminste 90 % doorgang door een zeef van 0,15 mm en ten-t'.)
 
@@ -1010,7 +1042,9 @@ Tenminste 70 % doorgang door een zeef van 2 mm en tenminste 99 % doorgang door e
 
 s s
 
-III. ORGANISCHE BODEMVERBETERENDE MIDDELEN co
+III. ORGANISCHE BODEMVERBETERENDE MIDDELEN
+
+5 co
 
 1 2 3 4 td
 
@@ -1055,6 +1089,8 @@ bos..., zeggeriet...
 of andere toegelaten voorvoegsels).
 
 Turfstrooisel Produkt afkomstig van weinig (Turfmolm) verteerd veenmosveen (« bol-ster ») uit voedselarm milieu. De droge stof bestaat vrijwel geheel uit blaadjes en stengeltjes van diverse sphagnumsoorten. '3m de benaming «turfstrooisel» te mogen voeren moet het produkt praktisch zuiver zijn.
+
+4
 
 3 .
 
