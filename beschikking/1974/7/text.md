@@ -8,7 +8,7 @@ Het Comité van Ministers van de Benelux Economische Unie,
 
 Gelet op artikel 1 van het Protocol van 29 april 1969 inzake de afschaffing van controles en formaliteiten aan de binnengrenzen van Benelux en inzake de opheffing van de belemmeringen van het vrije verkeer,
 
-Overwegende dat eenvormige voorschriften inzake eiprodukten in de Beneluxlanden dienen te worden toegepast,
+Overwegende dat eenvormige voorschriften inzake eiprodukten in de Benelux-landen dienen te worden toegepast,
 
 Heeft het volgende beslist:
 
@@ -86,7 +86,7 @@ De onder 1.1. t/m 1.6. bedoelde produkten moeten aan de volgende eisen voldoen:
 
 4. zij mogen uitsluitend bereid zijn uit eieren, welke voldoen aan de eisen gesteld in de vigerende E.E.G.-verordening betreffende consumptie-eieren en de Benelux-beschikking inzake de harmonisatie der wetgeving betreffende consumptie-eieren, M (72) 13
 
-5. bevroren of diepgevroren eiprodukten welke niet zodanig zijn geconser-veerd, dat de vermeerdering van micro-organismen tijdens het ontdooien sterk wordt geremd, mogen slechts in verpakkingseenheden met een netto-inhoud van niet meer dan 25 kg in het verkeer worden gebracht.
+5. bevroren of diepgevroren eiprodukten welke niet zodanig zijn geconserveerd, dat de vermeerdering van micro-organismen tijdens het ontdooien sterk wordt geremd, mogen slechts in verpakkingseenheden met een netto-inhoud van niet meer dan 25 kg in het verkeer worden gebracht.
 
 1H. Bijzondere eisen
 
@@ -246,7 +246,7 @@ b. Het produkt, als bedoeld onder 1.6. moet worden aangeduid met de benaming « 
 
 b. De vermeldng « met zout » of «gezouten » dan wel «met suiker» of gesuikerd », indien in het produkt, als bedoeld onder I., zout onderscheidenlijk saccharose aanwezig is. Indien andere suikers dan saccharose aan de waar zijn toegevoegd, dient (dienen) de naam (namen) van deze suiker(s) te worden vermeld.
 
-c. In het geval, dat in de produkten, als bedoeld onder I., andere eet- of drinkwaren dan zout of suikers aanwezig zijn, de benaming van deze eet- of drinkwaren in afnemende volgorde van hun kwantitatieve be-langrijkheid, alsmede een vermelding van het gehalte aan eibestanddelen in gewichtsprocenten.
+c. In het geval, dat in de produkten, als bedoeld onder I., andere eet- of drinkwaren dan zout of suikers aanwezig zijn, de benaming van deze eet- of drinkwaren in afnemende volgorde van hun kwantitatieve belangrijkheid, alsmede een vermelding van het gehalte aan eibestanddelen in gewichtsprocenten.
 
 d. De vermelding « niet gepasteuriseerd », indien het produkt niet is gepasteuriseerd.
 
