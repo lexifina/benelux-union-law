@@ -800,7 +800,7 @@ herfstandijvie 4 weken tussen laatste behandeling buiten en het onder glas breng
 
 SV/ 3 dagen op tomaten en komkommers andijvie, tomaten en komkommers, zie spuitpoeder;
 
-stuifpoeder op spinazie onderglas lx toepassen als het eerste hart-blaadje aanwezig is; buiten ten hoogste 2 x toepassen in beide gevallen niet binnen 4 weken daaruit oogsten.
+stuifpoeder op spinazie onderglas lx toepassen als het eerste hartblaadje aanwezig is; buiten ten hoogste 2 x toepassen in beide gevallen niet binnen 4 weken daaruit oogsten.
 
 mecarbam EP/ 3 weken 1 menazon EP./ 4 weken 0,1 krIM
 
@@ -918,7 +918,7 @@ in sla (winterteelt) ten hoogste 2 x toepassen uiter- .
 
 lijk tot 21 dagen na het uit-planten, daarna niet binnen 6 weken daaruit oogsten.
 
-toxafeen E?! 4 weken 0,4 tegen veldmuizen in boom-gaarden en grasland en tegen woelratten in hooggele-gen boomgaarden, alleen tus-en 15 sen 15 november maart; niet binnen 6 weken beweiden.
+toxafeen E?! 4 weken 0,4 tegen veldmuizen in boomgaarden en grasland en tegen woelratten in hooggele-gen boomgaarden, alleen tus-en 15 sen 15 november maart; niet binnen 6 weken beweiden.
 
 trichloorfon E?! 4 dagen op spinazie 0,5 Sv! 17 dagen (1 maart - 1 november) trichloortrinitro- SV/ 3 dagen op tomaten en 1 benzeen komkommers vamidothion EPJ 6 weken 0,4 zineb 7 (spuitpoeder en EP/ 4 weken op bessen, stuifpoeder 8%) 10 dagen op ander klein fruit, op sla en andijvie niet toepassen na het sluiten van het gewas, daarna niet binnen 4 weken daaruit oogsten.
 
