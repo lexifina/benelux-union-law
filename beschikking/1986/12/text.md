@@ -4,7 +4,7 @@ nv 126
 
 i. Buis~
 
-BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Beneluxtarief van Invoerrechten
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Benelux-tarief van Invoerrechten
 
 M (86) 12
 
@@ -14,7 +14,7 @@ Gelet op het Verdrag tot instelling van de Benelux Economische Unie, Ie inzonder
 
 Gelet op artikel 1, tweede lid, van het Protocol tot vaststelling van een
 
-Beneluxtarief van invoerrechten, ondertekend te Brussel op 15 juni 1970.
+Benelux-tarief van invoerrechten, ondertekend te Brussel op 15 juni 1970.
 
 Overwegende dat het wenselijk is de bijlage bij voornoemd Protocol aan te passen aan enerzijds de Verdragen van Wenen inzake diplomatiek en consulair verkeer en anderzijds aan de ontwikkeling in de wetgeving van de Europese Gemeenschappen, met name op het terrein van de vrijstellingen van invoerrecht,
 
@@ -22,7 +22,7 @@ Heeft het volgende beslist:
 
 Artikel I
 
-De bijlage, behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, Luxemburg en Nederland tot vaststelling van een Beneluxtarief van invoerrechten, wordt gewijzigd als volgt:
+De bijlage, behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, Luxemburg en Nederland tot vaststelling van een Benelux-tarief van invoerrechten, wordt gewijzigd als volgt:
 
 A. Artikel 16 wordt vervangen door:
 
@@ -74,9 +74,9 @@ TOELICHTING
 
 M (86) 12, Bijlage
 
-Bij de brief van 10 augustus 1984, nr. DF/D (84) 3, heeft de voorzitter van de Belgische delegatie in de Commissie voor douane en belastingen voorgesteld een werkgroep te belasten met het onderzoek naar de mogelijkheid om de artikelen 16 en 17 van de Inleidende bepalingen van het Beneluxtarief van invoerrechten (vrijstellingen van invoerrecht voor diplomatiek en consulair verkeer, alsmede voor internationale organisaties) te schrappen. Bij de brieven van 15 oktober 1984, er. DF/D (84) 5, en 24 oktober 1984, er. 084-2725, zijn de voorzitters van de Luxemburgse, onderscheindelijk Nederlandse delegaties in bovengenoemde Commissie akkoord gegaan met de instelling van die werkgroep.
+Bij de brief van 10 augustus 1984, nr. DF/D (84) 3, heeft de voorzitter van de Belgische delegatie in de Commissie voor douane en belastingen voorgesteld een werkgroep te belasten met het onderzoek naar de mogelijkheid om de artikelen 16 en 17 van de Inleidende bepalingen van het Benelux-tarief van invoerrechten (vrijstellingen van invoerrecht voor diplomatiek en consulair verkeer, alsmede voor internationale organisaties) te schrappen. Bij de brieven van 15 oktober 1984, er. DF/D (84) 5, en 24 oktober 1984, er. 084-2725, zijn de voorzitters van de Luxemburgse, onderscheindelijk Nederlandse delegaties in bovengenoemde Commissie akkoord gegaan met de instelling van die werkgroep.
 
-2. In artikel 16 van bovenbedoelde Inleidende bepalingen zijn de vrijstellingen inzake diplomatiek en consulair verkeer geregeld. De drie partnerlanden zijn alle partij bij de Verdragen van Wenen van 18 april 1961 inzake diplomatiek verkeer en van 24 april 1963 inzake consulair verkeer. In verband hiermede heeft de werkgroep zich in eerste instantie gebogen over de vraag of - overeenkomstig de opdracht van de in onderdeel 1 genoemde Commissie - voornoemd artikel 16 kan worden geschrapt. Deze vraag is beoordeeld aan de hand van artikel 1, eerste lid, van het Protocol van 15 juni 1970 tot vaststelling van een Beneluxtarief van invoerrechten, waarin is bepaald dat het gemeenschappelijke tarief van invoerrrechten is het tarief zoals dat in de bijlage bij het Protocol is gevoegd, voor zover dat niet is vastgesteld bij onder andere multilaterale overeenkomsten waarbij de Beneluxianden partij zijn. De werkgroep is van oordeel dat de vrijstellingen inzake diplomatiek en consulair verkeer niet bij bovengenoemde Verdragen zijn vastgesteld, maar dat partijen bij die Verdragen de verplichting op zich
+2. In artikel 16 van bovenbedoelde Inleidende bepalingen zijn de vrijstellingen inzake diplomatiek en consulair verkeer geregeld. De drie partnerlanden zijn alle partij bij de Verdragen van Wenen van 18 april 1961 inzake diplomatiek verkeer en van 24 april 1963 inzake consulair verkeer. In verband hiermede heeft de werkgroep zich in eerste instantie gebogen over de vraag of - overeenkomstig de opdracht van de in onderdeel 1 genoemde Commissie - voornoemd artikel 16 kan worden geschrapt. Deze vraag is beoordeeld aan de hand van artikel 1, eerste lid, van het Protocol van 15 juni 1970 tot vaststelling van een Benelux-tarief van invoerrechten, waarin is bepaald dat het gemeenschappelijke tarief van invoerrrechten is het tarief zoals dat in de bijlage bij het Protocol is gevoegd, voor zover dat niet is vastgesteld bij onder andere multilaterale overeenkomsten waarbij de Beneluxianden partij zijn. De werkgroep is van oordeel dat de vrijstellingen inzake diplomatiek en consulair verkeer niet bij bovengenoemde Verdragen zijn vastgesteld, maar dat partijen bij die Verdragen de verplichting op zich
 
 Ie hebben genomen de desbetreffende vrijstellingen vast te stellen. De werkgroep is dan ook tot de conclusie gekomen dat artikel 16 van de Inleidende bepalingen niet kan vervallen.
 
@@ -104,6 +104,6 @@ INVOERRECRFEN
 
 13 aiv. Bu ai
 
-6. Nu de Raad bij Verordening (EEG) nr. 3599[1]82 een communautaire regeling heeft getroffen betreffende vrijstellingen van invoerrecht bij de tijdelijke invoer van goederen en de Commisie de nodige uitvoeringsbepalingen heeft vastgesteld, zijn enige bepalingen uit de bijlage bij het Protocol met ingang van 1 januari 1986 - de datum van inwerkingtreding van de regeling - buiten werking getreden. Hoewel niet strikt noodzakelijk, is het terwille van de overzichtelijkheid van het Beneluxrecht wenselijk de bijlage bij het Protocol aan de nieuwe situatie aan te passen. Deze aanpassing brengt met zich mede het vervallen van de artikelen 20 en 22 en een redactionele
+6. Nu de Raad bij Verordening (EEG) nr. 3599[1]82 een communautaire regeling heeft getroffen betreffende vrijstellingen van invoerrecht bij de tijdelijke invoer van goederen en de Commisie de nodige uitvoeringsbepalingen heeft vastgesteld, zijn enige bepalingen uit de bijlage bij het Protocol met ingang van 1 januari 1986 - de datum van inwerkingtreding van de regeling - buiten werking getreden. Hoewel niet strikt noodzakelijk, is het terwille van de overzichtelijkheid van het Benelux-recht wenselijk de bijlage bij het Protocol aan de nieuwe situatie aan te passen. Deze aanpassing brengt met zich mede het vervallen van de artikelen 20 en 22 en een redactionele
 
 Ie wijziging van artikel 21 van de Inleidende bepalingen.
