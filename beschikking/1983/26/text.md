@@ -50,7 +50,7 @@ Artikel 1
 
 lijk over tot het instellen van een onderzoek.
 
-Considérant que cela intéresze parti-culièrement ceux qui, pour l'établissement de leurs demandes de réparation de tels dommages, doivent suivre la procédure d'administration ou la procédure civile prescrite en vertu du droit national en vigueur,
+Considérant que cela intéresze particulièrement ceux qui, pour l'établissement de leurs demandes de réparation de tels dommages, doivent suivre la procédure d'administration ou la procédure civile prescrite en vertu du droit national en vigueur,
 
 A pris la décision suivante :
 
@@ -122,7 +122,9 @@ De in het eerste lid bedoelde diensten stellen de Commissie op haar verzoek de t
 
 Artikel 8
 
-Iedere betrokken Regering verleent 5e
+Iedere betrokken Regering verleent 2
+
+5e
 
 1.
 
@@ -144,7 +146,7 @@ Chaque Gouvernement concerné autorise de Commissie de bevoegdheid tot het zelf 
 
 Artikel 9 Article 9
 
-Iedere betrokken Regering bevordert Chaque Gouvernement concerné veille dat de voor de vergunningverlening bevoegde autoriteit aan vergunningen voor grondwaterwinning, waarvan redelijkerwijs grensoverschrijdende gevolgen zijn te verwachten, het voorschrift verbindt dat de vergunninghouder de nodige waar-nemingen van de grondwaterstand op zijn kosten doet verrichten, op dezelfde voet als wanneer de gevolgen zich alleen over het nationale grondgebied zouden uitstrekken.
+Iedere betrokken Regering bevordert Chaque Gouvernement concerné veille dat de voor de vergunningverlening bevoegde autoriteit aan vergunningen voor grondwaterwinning, waarvan redelijkerwijs grensoverschrijdende gevolgen zijn te verwachten, het voorschrift verbindt dat de vergunninghouder de nodige waarnemingen van de grondwaterstand op zijn kosten doet verrichten, op dezelfde voet als wanneer de gevolgen zich alleen over het nationale grondgebied zouden uitstrekken.
 
 Artikel 10
 
