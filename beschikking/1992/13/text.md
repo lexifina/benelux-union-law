@@ -32,7 +32,7 @@ is
 
 - Voor Luxemburg:
 
-De Ministeriële toelating tot gebruik van de handelaarskentekens (plaques rouges), waarvan de modaliteiten beschreven zijn in artikel 65 van het Groothertogelijk Besluit van 23 november 1955 inzake verkeersregle-mentering op alle openbare wegen.
+De Ministeriële toelating tot gebruik van de handelaarskentekens (plaques rouges), waarvan de modaliteiten beschreven zijn in artikel 65 van het Groothertogelijk Besluit van 23 november 1955 inzake verkeersreglementering op alle openbare wegen.
 
 1.2. In deze Beschikking wordt onder "handelaarsplaat" verstaan:
 
