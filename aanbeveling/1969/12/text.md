@@ -104,7 +104,7 @@ MINISTERILE BESCHIKKINGEN
 
 1.7. IJkmerken
 
-Elke maat dient zodanig te zijn ingericht, dat de ijkmerken, hetzij op de maat zelf, hetzij op een daarin aangebrachte prop van ge-eigende afmetingen of andere voorziening van geschikt materiaal, kunnen worden aangebracht.
+Elke maat dient zodanig te zijn ingericht, dat de ijkmerken, hetzij op de maat zelf, hetzij op een daarin aangebrachte prop van geeigende afmetingen of andere voorziening van geschikt materiaal, kunnen worden aangebracht.
 
 2. Bijzondere bepalingen
 
