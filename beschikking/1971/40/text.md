@@ -58,7 +58,7 @@ b) de veterinaire dienst van het Beneluxland waar de runderen aan de buitengrens
 
 4. a) Worden slachtrunderen tot de Invoer toegelaten, dan verzegelt de veterinaire dienst het voertuig dienende tot het vervoer van de dieren.
 
-Slachtrunderen moeten worden vervoerd, hetzij naar een officieel aangewezen of erkend slachthuis, hetzij naar een markt als bedoeld in artikel 6, vijfde lid, van de richtlijn, in het land van bestemming, onder toezicht van de veterinaire dienst van de Beneluxlanden waardoor het vervoer plaatsvindt.
+Slachtrunderen moeten worden vervoerd, hetzij naar een officieel aangewezen of erkend slachthuis, hetzij naar een markt als bedoeld in artikel 6, vijfde lid, van de richtlijn, in het land van bestemming, onder toezicht van de veterinaire dienst van de Benelux-landen waardoor het vervoer plaatsvindt.
 
 b) Worden fok- en gebruiksrunderen tot de Invoer toegelaten, dan verzegelt de veterinaire dienst het voertuig dienende tot het vervoer van de dieren slechts indien de plaats van bestemming gelegen Is in een ander Beneluxland dan het land waar de dieren aan de buitengrens werden aangeboden.
 
@@ -82,7 +82,7 @@ De vernietiging geschiedt zonder vergoeding en voor rekening van de importeur.
 
 4. De veterinaire dienst kan ook de nodige maatregelen, waaronder quarantainemaatregelen, treffen, ten einde het geval op te helderen van dieren die ervan verdacht worden te lijden aan of te zijn besmet met een besmettelijke ziekte, danwel een gevaar op te leveren voor de verbreiding van een dergelijke ziekte.
 
-5. Indien het land van bestemming van de dieren een ander Beneluxland Is dan het land waar de dieren werden aangeboden, wordt de veterinaire dienst van het land van bestemming over de in dit artikel bedoelde beslissingen ingelicht.
+5. Indien het land van bestemming van de dieren een ander Benelux-land Is dan het land waar de dieren werden aangeboden, wordt de veterinaire dienst van het land van bestemming over de in dit artikel bedoelde beslissingen ingelicht.
 
 Artikel 6
 
@@ -96,7 +96,7 @@ MINISTERIËLE BESCHIKKINGEN
 
 51° aanv Basisteksten
 
-2. Het vervoer van de in het eerste lid bedoelde runderen, van oorsprong uit niet-Beneluxlanden, over het grondgebied van een Beneluxland is toegestaan, mits het partnerland van bestemming toestemming voor de invoer van deze runderen heeft gegeven en mits is voldaan aan de aan de toestemming verbonden voorwaarden en de dieren op een andere wijze zijn gemerkt dan de in het eerst lid bedoelde runderen.
+2. Het vervoer van de in het eerste lid bedoelde runderen, van oorsprong uit niet-Beneluxlanden, over het grondgebied van een Benelux-land is toegestaan, mits het partnerland van bestemming toestemming voor de invoer van deze runderen heeft gegeven en mits is voldaan aan de aan de toestemming verbonden voorwaarden en de dieren op een andere wijze zijn gemerkt dan de in het eerst lid bedoelde runderen.
 
 Artikel °/
 
