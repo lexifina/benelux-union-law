@@ -12,7 +12,7 @@ Artikel J
 
 1. De bevoegde autoriteit, waaraan de aanvraag is gericht voor een vergunning voor een handeling die gereglementeerd is ter bescherming van het grondwater tegen verontreiniging dient een kopie van de bedoelde aanvraag voor advies over te maken aan de bevoegde autoriteit aan de andere zijde van de grens indien deze handeling de kwaliteit van het grondwater aldaar nadelig zou kunnen beïnvloeden.
 
-2. Aan laatsbedoelde autoriteit zal worden verzocht om over de vergunningsver-lenging en de daaraan te stellen voorwaarden binnen een daarbij gestelde termijn advies uit te brengen.
+2. Aan laatsbedoelde autoriteit zal worden verzocht om over de vergunningsverlenging en de daaraan te stellen voorwaarden binnen een daarbij gestelde termijn advies uit te brengen.
 
 De eerstbedoelde autoriteit betrekt het haar tijdig uitgebracht advies in haar overwegingen t.a.v. de aanvraag.
 
@@ -30,13 +30,13 @@ De autoriteiten die belast zijn met de voorbereiding van de besluiten tot afbake
 
 Artikel 4
 
-Ontwerpen van besluiten of voorschriften, in de zin van artikel 3, die om commentaar worden toegezonden aan adviesinstanties of die ter visie worden gelegd, worden tot datzelfde doel ook toegezonden aan de autoriteiten die be- •i voegd zijn ten aanzien van het aan de andere zijde van de Belgisch-Nederlandse grens gelegen deel van de grensoverschrijdende waterlaag en die uit dien hoofde bevoegd zijn tot eventuele zonering ter bescherming van de wa-terwinning. Deze toezending behelst tevens het verzoek om tijdig commentaar.
+Ontwerpen van besluiten of voorschriften, in de zin van artikel 3, die om commentaar worden toegezonden aan adviesinstanties of die ter visie worden gelegd, worden tot datzelfde doel ook toegezonden aan de autoriteiten die be- •i voegd zijn ten aanzien van het aan de andere zijde van de Belgisch-Nederlandse grens gelegen deel van de grensoverschrijdende waterlaag en die uit dien hoofde bevoegd zijn tot eventuele zonering ter bescherming van de waterwinning. Deze toezending behelst tevens het verzoek om tijdig commentaar.
 
 De in het eerste lid bedoelde autoriteiten zenden de besluiten waarbij de zonering ter bescherming van waterwinning in grensoverschrijdende waterlagen en de gebruiksvoorschriften zijn vastgesteld, aan elkander toe.
 
 Artikel 5
 
-De vaststelling van zonering (aanwijzing grondwaterbeschermingsgebieden) en in verband daarmee van gebruiksvoorschriften aan de ene zijde van de Belgisch-Nederlandse grens, uitsluitend of in hoofdzaak met het oog op een grondwater-beschermingsgebied aan de andere zijde van die grens, geschiedt onder het voor-behoudt dat, voor zover de uit die vaststelling voortvloeiende beperking krachtens de aan de ene zijde van die grens toepasselijke wetgeving grond kan zijn voor het toekennen van schadevergoeding aan derden, de kosten daarvan in rekening kunnen worden gebracht door de bevoegde autoriteit aan de ene zijde van de grens bij de bevoegde autoriteit of bij de begunstigde vergunninghouder aan de andere zijde van die grens.
+De vaststelling van zonering (aanwijzing grondwaterbeschermingsgebieden) en in verband daarmee van gebruiksvoorschriften aan de ene zijde van de Belgisch-Nederlandse grens, uitsluitend of in hoofdzaak met het oog op een grondwaterbeschermingsgebied aan de andere zijde van die grens, geschiedt onder het voor-behoudt dat, voor zover de uit die vaststelling voortvloeiende beperking krachtens de aan de ene zijde van die grens toepasselijke wetgeving grond kan zijn voor het toekennen van schadevergoeding aan derden, de kosten daarvan in rekening kunnen worden gebracht door de bevoegde autoriteit aan de ene zijde van de grens bij de bevoegde autoriteit of bij de begunstigde vergunninghouder aan de andere zijde van die grens.
 
 Artikel 6
 
@@ -68,7 +68,7 @@ TOELICHTING voor de Beschikking M (88) 8 inzake overleg en samenwerking bij de v
 
 De Beschikking sluit aan op de twee eerder tot stand gekomen Beschikkingen inzake wederzijdse bijstand ter vaststelling van schade veroorzaakt door grensoverschrijdende gevolgen van grondwateronttrekking (Beschikking M (83) 26 van 17 oktober 1983) respectievelijk inzake samenwerking bij de voorbereiding van beslissingen omtrent vergunningen van grondwateronttrekkingen waarvan grensoverschrijdende gevolgen mogelijk zijn (Beschikking M (84) 16 van 12 december 1984).
 
-Het doel van deze (derde) beschikking is te bewerkstelligen dat, wanneer aan de ene zijde van de grens een grondonttrekking plaatsvindt aan een grensoverschrijdende watervoerende laag, het gebied aan de andere zijde van de grens wordt beschermd volgens de maatstaven die daar voor grondwaterbeschermingsgebieden gelden. Zodanige bescherming kan het meest effectief worden geboden indien zoveel nodig ook op het aansluitend gebied aan de andere zijde van de grens de zonering formeel is aangewezen als grondwater-beschermingsgebied naar de maatstaven van de lidstaat waar dat gebied is gelegen.
+Het doel van deze (derde) beschikking is te bewerkstelligen dat, wanneer aan de ene zijde van de grens een grondonttrekking plaatsvindt aan een grensoverschrijdende watervoerende laag, het gebied aan de andere zijde van de grens wordt beschermd volgens de maatstaven die daar voor grondwaterbeschermingsgebieden gelden. Zodanige bescherming kan het meest effectief worden geboden indien zoveel nodig ook op het aansluitend gebied aan de andere zijde van de grens de zonering formeel is aangewezen als grondwaterbeschermingsgebied naar de maatstaven van de lidstaat waar dat gebied is gelegen.
 
 Voor het gebied dat valt onder de competentie van het Vlaams Gewest geldt 3.
 
