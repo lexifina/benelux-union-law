@@ -4,7 +4,7 @@ INVOERRECHTEN 91
 
 121e janv. Basisteksten
 
-BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot opheffing van de bepalingen vermeld onder hoofdstuk III van de bijlage behorende bij het Protocol van 15 juni 1970 tot vaststelling van een Beneluxtarief van invoerrechten M(82) 13
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot opheffing van de bepalingen vermeld onder hoofdstuk III van de bijlage behorende bij het Protocol van 15 juni 1970 tot vaststelling van een Benelux-tarief van invoerrechten M(82) 13
 
 Het Comité van Ministers van de Benelux Economische Unie,
 
