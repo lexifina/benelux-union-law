@@ -42,7 +42,7 @@ OVERZICHT van directe en indirecte belemmeringen samenhangend met de derde fase 
 
 a) Aanpassing van de vervoerwetgeving
 
-De vervoerwetgeving zal zodanig worden aangepast dat geen wettelijke of bestuursrechtelijke bepaling de deelname van in één van de Beneluxlanden gevestigde vervoerders aan het binnenlandse vervoer in een ander Beneluxland in de weg staat.
+De vervoerwetgeving zal zodanig worden aangepast dat geen wettelijke of bestuursrechtelijke bepaling de deelname van in één van de Beneluxlanden gevestigde vervoerders aan het binnenlandse vervoer in een ander Benelux-land in de weg staat.
 
 b) Aslasten en toegelaten totaalgewichten
 
