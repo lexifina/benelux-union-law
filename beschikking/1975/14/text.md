@@ -1,18 +1,18 @@
 # Beschikking van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Benelux-tarief van invoerrechten
 
-BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Beneluxtarief van invoerrechten M (75) 14
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Benelux-tarief van invoerrechten M (75) 14
 
 Het Comité van Ministers van de Benelux Economische Unie,
 
 Gelet op het Verdrag tot instelling van de Benelux Economische Unie, inzonderheid op de artikelen 11 en 78,
 
-Gelet op artikel 1, 2e lid, van het Protocol tot vaststelling van een Beneluxtarief van invoerrechten ondertekend te Brussel op 15 juni 1970,
+Gelet op artikel 1, 2e lid, van het Protocol tot vaststelling van een Benelux-tarief van invoerrechten ondertekend te Brussel op 15 juni 1970,
 
 Overwegende dat het wenselijk is de bijlage bij voornoemd Protocol aan te passen aan de ontwikkeling in het gemeenschappelijk douanetarief van de Europese Economische Gemeenschap en in de desbetreffende heffingsregelen, Heeft het volgende beslist
 
 Artikel I
 
-De bijlage behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom- Luxemburg en Nederland tot vaststelling van een Beneluxtarief van invoerrechten, wordt vervangen door de bij deze beschikking gevoegde bijlage.
+De bijlage behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom- Luxemburg en Nederland tot vaststelling van een Benelux-tarief van invoerrechten, wordt vervangen door de bij deze beschikking gevoegde bijlage.
 
 Artikel 2
 
@@ -166,7 +166,7 @@ a. goederen welke worden ingevoerd om een bewerking - het monteren, samenbouwen 
 
 b. goederen welke worden ingevoerd om te worden verwerkt tot andere goederen, welke zijn bestemd om te worden uitgevoerd;
 
-c. goederen welke worden ingevoerd om te worden hersteld - het revi-seren en afstellen daaronder begrepen - en zijn bestemd om daarna weder te worden uitgevoerd;
+c. goederen welke worden ingevoerd om te worden hersteld - het reviseren en afstellen daaronder begrepen - en zijn bestemd om daarna weder te worden uitgevoerd;
 
 flqVOERRECWFEN 55
 
@@ -474,7 +474,7 @@ complémentaire et à l'égard desquelles il est établi qu'elles ont été expo
 
 Les marchandises exportées de Grèce en libre pratique et ne figurant pas au présent tableau, ne sont pas passibles de droits d'entrée à l'importation, étant entendu que les droits d'entrée visés à l'article 26 du Titre I sont perçus à l'importation des marchandises qui relèvent du Traité instituant la Communauté européenne du Charbon et de l'Acier.
 
-2. Si, dans le tarif douanier commun de la Communauté économique européenne, deux ou plusieurs subdivisions sont regroupées en une nou-velle subdivision, cette dernière doit être considérée comme reprise dans .
+2. Si, dans le tarif douanier commun de la Communauté économique européenne, deux ou plusieurs subdivisions sont regroupées en une nouvelle subdivision, cette dernière doit être considérée comme reprise dans .
 
 le tableau avec le taux le plus bas qui était prévu dans les anciennes subdivisions du tableau.
 
@@ -524,7 +524,7 @@ les il est établi qu'elles ont été exportées d'Algérie en libre pratique, s
 
 Les marchandises exportées d'Algérie en libre pratique et ne figurant pas au présent tableau ne sont pas passibles de droits d'entrée à l'importation.
 
-2. Si dans le tarif douanier commun de la Communauté économique européenne deux ou plusieurs subdivisions sont regroupées en une nou-velle subdivision, cette dernière doit être considérée comme reprise dans le tableau avec le taux le plus bas qui était prévu, dans les anciennes subdivisions du tableau.
+2. Si dans le tarif douanier commun de la Communauté économique européenne deux ou plusieurs subdivisions sont regroupées en une nouvelle subdivision, cette dernière doit être considérée comme reprise dans le tableau avec le taux le plus bas qui était prévu, dans les anciennes subdivisions du tableau.
 
 .
 
@@ -540,7 +540,7 @@ lie DROITS D'ENTREE
 
 83' suppl. Textes de base
 
-4. Si par modification du tarif douanier commun de la Communauté économique européenne, un droit d'entrée inférieur à celui figurant dans la position (ou sous-position) corres-pondante du présent tableau est fixé, ce droit inférieur se substitue à celui de ce tableau.
+4. Si par modification du tarif douanier commun de la Communauté économique européenne, un droit d'entrée inférieur à celui figurant dans la position (ou sous-position) correspondante du présent tableau est fixé, ce droit inférieur se substitue à celui de ce tableau.
 
 (Le tableau des positions tarifaires, avec en regard les droits d'entrée à percevoir, n'est pas repris ci-dessous, mais peut être obtenu gratuitement sur demande adressée au Secrétariat général du Benelux.) 83 aanv. Basisteksten
 
@@ -548,7 +548,7 @@ TOELICHTING BIJ DE BESCHIKKING VAN
 
 21 OKTOBER 1975, M (75) 14
 
-1. Het Beneluxtarief van invoerrechten, opgenomen in de Bijlage van het Protocol van 15 juni 1970, was op veel punten niet meer in overeenstemming met sedertdien tot stand gekomen multilaterale overeenkomsten waarbij de Beneluxlanden of de E.G. Partij zijn, dan wel met in al hun onderdelen verbindende besluiten van de E.G. Alhoewel krachtens artikel 2 van het Protocol het tarief van invoerrechten op die punten automatisch buiten werking is getreden en een herziening uit juridisch oogpunt derhalve niet
+1. Het Benelux-tarief van invoerrechten, opgenomen in de Bijlage van het Protocol van 15 juni 1970, was op veel punten niet meer in overeenstemming met sedertdien tot stand gekomen multilaterale overeenkomsten waarbij de Benelux-landen of de E.G. Partij zijn, dan wel met in al hun onderdelen verbindende besluiten van de E.G. Alhoewel krachtens artikel 2 van het Protocol het tarief van invoerrechten op die punten automatisch buiten werking is getreden en een herziening uit juridisch oogpunt derhalve niet
 
 Ie strikt noodzakelijk was, leek het uit overwegingen van overzichtelijkheid en doelmatigheid gewenst het tarief niettemin aan de nieuwe toestand aan te passen. Dit geschiedde door middel van een Beschikking van het Comité van Ministers van de Benelux Economische Unie, genomen op grond van artikel 1, lid 2, van het Protocol.
 
