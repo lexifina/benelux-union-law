@@ -20,7 +20,7 @@ In deze Aanbeveling wordt onder logiesverstrekkende bedrijven verstaan, bedrijve
 
 Artikel 2
 
-De Regeringen van de drie Beneluxlanden worden uitgenodigd, de nodige
+De Regeringen van de drie Benelux-landen worden uitgenodigd, de nodige
 
 § 1.
 
@@ -540,7 +540,7 @@ Voor 4- en 5-sterren hotels is het de bedoeling dat op de kamer zowel gordij - n
 
 02.06 Een fauteuil per logerende gast.
 
-Een fauteuil is een gemakkelijke en comfortabele zitplaats voorzien van arm-leuningen. Een comfortabel bankje, mits voorzien van armleuningen, kan slechts als één fauteuil gezien worden. Het is immers de bedoeling van de normstelling, dat de fauteuil samen met de salontafel een zitje vormt, waarbij de gasten, indien gewenst, tegenover elkaar kunnen zitten. Een extra op-klapbed of bedbank wordt overigens niet als slaapplaats gerekend voor de bepaling van het aantal fauteuils.
+Een fauteuil is een gemakkelijke en comfortabele zitplaats voorzien van armleuningen. Een comfortabel bankje, mits voorzien van armleuningen, kan slechts als één fauteuil gezien worden. Het is immers de bedoeling van de normstelling, dat de fauteuil samen met de salontafel een zitje vormt, waarbij de gasten, indien gewenst, tegenover elkaar kunnen zitten. Een extra op-klapbed of bedbank wordt overigens niet als slaapplaats gerekend voor de bepaling van het aantal fauteuils.
 
 02.07 Een tafel en bijpassende stoel.
 
@@ -620,7 +620,7 @@ Met de omschrijving van receptie wordt beoogd dat een aparte ruimte aanwezig is 
 
 08.04 Aparte ruimte met zitgelegenheid, met bediening voor het verkrijgen van dranken.
 
-Hiertoe wordt bedoeld een van de overige gemeenschappelijke voorzieningen (zoals de lounge) afgescheiden ruimte waarin een barmeubel en/of com-fortabele stoelen en tafels zijn geplaatst waar de gast een drankje kan worden geserveerd.
+Hiertoe wordt bedoeld een van de overige gemeenschappelijke voorzieningen (zoals de lounge) afgescheiden ruimte waarin een barmeubel en/of comfortabele stoelen en tafels zijn geplaatst waar de gast een drankje kan worden geserveerd.
 
 08.07 Een eetzaal, indien maaltijden worden geserveerd.
 
@@ -692,7 +692,7 @@ Met het stellen van deze kwaliteitseisen wordt een handvat geboden om hotels, di
 
 De hotels zijn afhankelijk van hun sterindeling in opklimmende volgorde te onderscheiden in: eenvoudig, standaard, middenklasse, eerste-klas en luxueus hotel. Het onderscheid tussen 1 (eenvoudig) en 2 sterren (standaard) hotels, resp. het onderscheid tussen 3 (middenklasse) en 4 sterren (eerste klas) hotels, zit hem met name in het aantal daarmee gepaard gaande voorzieningen en de door de hotelgast hoger gestelde verwachtingen. Dus een 2 sterren standaardhotel is een hotel met meer voorzieningen dan het 1 -sterren eenvoudige hotel, waar door de hotelgast aan de inrichting en uitstraling ook hogere eisen mogen worden gesteld dan aan een 1-sterren hotel.
 
-Bij een eenvoudig en standaardhotel kunnen in het algemeen geen hoge eisen aan de kwaliteit van inrichting en uitstraling worden gesteld. Het zal hier gaan om hotels waar de basisvoorzieningen voor een - en bij 2 sterren meer dan basisvoorzieningen - aanwezig zijn, waarin, afgezien van de functionali-teit van de voorzieningen, door middel van eenvoudige materialen kan worden voorzien. Wat de uitstraling van deze categorie hotels betreft zal sprake moeten zijn van een zekere mate van gastvrijheid die de hotelgast mag verwachten.
+Bij een eenvoudig en standaardhotel kunnen in het algemeen geen hoge eisen aan de kwaliteit van inrichting en uitstraling worden gesteld. Het zal hier gaan om hotels waar de basisvoorzieningen voor een - en bij 2 sterren meer dan basisvoorzieningen - aanwezig zijn, waarin, afgezien van de functionaliteit van de voorzieningen, door middel van eenvoudige materialen kan worden voorzien. Wat de uitstraling van deze categorie hotels betreft zal sprake moeten zijn van een zekere mate van gastvrijheid die de hotelgast mag verwachten.
 
 Bij klachten omtrent een hotel kan op grond van dit criterium het hotel worden teruggezet als duidelijk blijkt dat het hotel niet voldoet aan de minimale eisen gesteld aan inrichting en gastvrijheid als die van een 1 of met name 2 sterren hotel mag worden verwacht.
 
