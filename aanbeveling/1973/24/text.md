@@ -328,7 +328,7 @@ a. de zaagas zich niet onopzettelijk naar de zager toe kan bewegen;
 
 b. de handgreep gemakkelijk en veilig aangegrepen kan worden.
 
-5.5. Afkortzaagmachine waarvan de zaagas mechanisch, hydraulisch of pneu-matisch verplaatst wordt tijdens het zagen
+5.5. Afkortzaagmachine waarvan de zaagas mechanisch, hydraulisch of pneumatisch verplaatst wordt tijdens het zagen
 
 5.5.1. Het bedieningsorgaan van deze machine moet:
 
@@ -714,7 +714,7 @@ c. zij moeten zo zijn aangebracht dat zij gemakkelijk kunnen worden bediend.
 
 18.7.2. Aardklemmen of aardcontacten mogen niet in geleidende verbinding staan met een nulleider noch voor andere doeleinden dan voor aarding zijn gebruikt.
 
-18.7.3. Toestellen van klasse II en van klasse III mogen geen aardingsmoge-lijkheid bezitten.
+18.7.3. Toestellen van klasse II en van klasse III mogen geen aardingsmogelijkheid bezitten.
 
 MINISTERrnLE BESCHIKKINGEN
 
