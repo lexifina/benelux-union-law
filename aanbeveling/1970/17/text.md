@@ -74,7 +74,7 @@ MINISTERIËLE BESCHIKKINGEN
 
 Artikel 5
 
-De bevoegde autoriteit kan op verzoek van belanghebbenden, indien bijzondere omstandigheden dit rechtvaardigen voor een bepaalde of onbepaalde tijd, hetzij voorwaardelijk, hetzij onvoor-waardelijk, schriftelijk ontheffing verlenen van het bepaalde in artikel 3. Zodanige ontheffing kan slechts worden verleend in de onder artikel 6 genoemde gevallen. Zij kan bij met redenen omklede beschikking te allen tijde worden ingetrokken of gewijzigd door de autoriteit die haar verleende.
+De bevoegde autoriteit kan op verzoek van belanghebbenden, indien bijzondere omstandigheden dit rechtvaardigen voor een bepaalde of onbepaalde tijd, hetzij voorwaardelijk, hetzij onvoorwaardelijk, schriftelijk ontheffing verlenen van het bepaalde in artikel 3. Zodanige ontheffing kan slechts worden verleend in de onder artikel 6 genoemde gevallen. Zij kan bij met redenen omklede beschikking te allen tijde worden ingetrokken of gewijzigd door de autoriteit die haar verleende.
 
 s'
 
