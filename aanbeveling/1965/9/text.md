@@ -132,7 +132,7 @@ Het bedienings- en onderhoudsvoorschrift moet zijn gesteld in de taal of talen v
 
 Artikel 10. Doos of kist
 
-Een schiethamer moet worden geleverd in een stevige, in vakken verdeelde doos of kist, waarin de schiethamer, het bedienings- en onderhoudsvoorschrift, de splinterkap(pen), de pennen, de patronen, het onderhoudsmateriaal en een veilig-heidsbril ordelijk opgeborgen kunnen worden. Deze doos of kist moet met behulp van een sleutel afgesloten kunnen worden.
+Een schiethamer moet worden geleverd in een stevige, in vakken verdeelde doos of kist, waarin de schiethamer, het bedienings- en onderhoudsvoorschrift, de splinterkap(pen), de pennen, de patronen, het onderhoudsmateriaal en een veiligheidsbril ordelijk opgeborgen kunnen worden. Deze doos of kist moet met behulp van een sleutel afgesloten kunnen worden.
 
 s
 
