@@ -42,7 +42,7 @@ I. Toepassingsgebied
 
 Dit Reglement is van toepassing op:
 
-a) Puddingpoeder, instant puddingpoeder, jellypoeder of jelly, instant jellypoeder, moussepoeder en instant moussepoeder, zoals in II. gedefinieerd en bestemd voor rechtstreekse aflevering aan de consument.
+a) Puddingpoeder, instant puddingpoeder, jelly-poeder of jelly, instant jelly-poeder, moussepoeder en instant moussepoeder, zoals in II. gedefinieerd en bestemd voor rechtstreekse aflevering aan de consument.
 
 b) De produkten als bedoeld onder a) doch niet bestemd voor rechtstreekse aflevering aan de consument, met dien verstande, dat hierop het bepaalde onder V en VI van dit Reglement niet van toepassing is.
 
@@ -88,13 +88,13 @@ en waaraan tevens onschadelijke geur- en smaakstoffen dan wel één of meer van 
 
 Onder instant puddingpoeder wordt verstaan het samengesteld poedervormig produkt, bestemd voor de koude bereiding met behulp van melk en/ of water, van een min of meer vloeibaar of van een gelei-achtig gerecht, bevattende één of meer van de essentiële bestanddelen en tevens één of meer van de bijkomende bestanddelen, als bedoeld onder 1.
 
-3. Jellypoeder en jelly
+3. Jelly-poeder en jelly
 
-Onder jellypoeder of onder jelly wordt verstaan het samengesteld produkt in poedervorm, resp. in vaste vorm, bestemd voor de warme bereiding •i met behulp van water, van een gelei-achtig gerecht, op basis van voedingsgelatine en/of gemodificeerd voedingszetmeel, waaraan tevens één of meer van de bijkomende bestanddelen, als bedoeld onder 1. moeten zijn toegevoegd, dan wel een produkt op basis van één of meer van de bijkomende bestand-delén, als bedoeld onder 1.
+Onder jelly-poeder of onder jelly wordt verstaan het samengesteld produkt in poedervorm, resp. in vaste vorm, bestemd voor de warme bereiding •i met behulp van water, van een gelei-achtig gerecht, op basis van voedingsgelatine en/of gemodificeerd voedingszetmeel, waaraan tevens één of meer van de bijkomende bestanddelen, als bedoeld onder 1. moeten zijn toegevoegd, dan wel een produkt op basis van één of meer van de bijkomende bestand-delén, als bedoeld onder 1.
 
 4. Instant jelly -poeder
 
-Onder instant jellypoeder wordt verstaan het samengesteld poedervormig produkt, bestemd voor de koude bereiding met behulp van water, van een gelei-achtig gerecht, op basis van voedingsgelatine en/of gemodificeerd voedingszetmeel bevattende één of meer van de bijkomende bestanddelen, als bedoeld onder 1., dan wel een produkt op basis van één of meer van de bijkomende bestanddelen, als bedoeld onder 1.
+Onder instant jelly-poeder wordt verstaan het samengesteld poedervormig produkt, bestemd voor de koude bereiding met behulp van water, van een gelei-achtig gerecht, op basis van voedingsgelatine en/of gemodificeerd voedingszetmeel bevattende één of meer van de bijkomende bestanddelen, als bedoeld onder 1., dan wel een produkt op basis van één of meer van de bijkomende bestanddelen, als bedoeld onder 1.
 
 5. Moussepoeder
 
@@ -188,7 +188,7 @@ Additief Toegelaten dosis Toegelaten in: max. 1 %, bij afzonderlijk of gemengd g
 
 - lecithinen max. 0,5% De onder II. gedefinieerde r produkten Pi z
 
-- mono- en diesters van gly- max. 0,5 % bij afzonderlijk of gemengd ge- Puddingpoeder, in jellypoeder C) r cerol met in spijsvetten bruik en berekend op de waar, bereid vol- en in moussepoeder z voorkomende vetzuren, al gens gebruiksaanwijzing dan niet veresterd met azijnzuur, melkzuur, ci- max. 3 % bij afzonderlijk of gemengd ge- Instant puddingpoeder, in in-troenzuur, wijnsteenzuur of bruik en berekend op de waar, bereid vol- stunt jellypoeder en in instant diacetylwijnsteenzuur gens gebruiksaanwijzing moussepoeder
+- mono- en diesters van gly- max. 0,5 % bij afzonderlijk of gemengd ge- Puddingpoeder, in jellypoeder C) r cerol met in spijsvetten bruik en berekend op de waar, bereid vol- en in moussepoeder z voorkomende vetzuren, al gens gebruiksaanwijzing dan niet veresterd met azijnzuur, melkzuur, ci- max. 3 % bij afzonderlijk of gemengd ge- Instant puddingpoeder, in in-troenzuur, wijnsteenzuur of bruik en berekend op de waar, bereid vol- stunt jelly-poeder en in instant diacetylwijnsteenzuur gens gebruiksaanwijzing moussepoeder
 
 KD
 
@@ -200,13 +200,13 @@ e. Organische zuren LID
 
 - gluconzuur
 
-- fumaarzuur q.s. Jellypoeder en in instant jellypoeder
+- fumaarzuur q.s. Jelly-poeder en in instant jelly-poeder
 
 f. Stabilisatoren
 
 - dinatriumorthofosfaat max. 0,6 %, uitgedrukt in P[2]0[5] , bij a.fzon- Instant puddingpoeder, instant
 
-Na, HPO[4] derlijk of gemengd gebruik en berekend jellypoeder en in instant
+Na, HPO[4] derlijk of gemengd gebruik en berekend jelly-poeder en in instant
 
 - di- en tetranatriumdifosfaat op de waar bereid volgens gebruiksaan- moussepoeder
 
@@ -224,7 +224,7 @@ Additief Toegelaten dosis Toegelaten in
 
 - calciumacetaat q.s
 
-Instant puddingpoeder, instant calciumcitraat jellypoeder en in instant moussepoeder
+Instant puddingpoeder, instant calciumcitraat jelly-poeder en in instant moussepoeder
 
 - calcium lactaat calciumgluconaat
 
@@ -284,11 +284,11 @@ Het produkt, als bedoeld in 11.3. van het onderhavig Reglement, mag uit-
 
 •i sluitend en moet,
 
-- indien het in poedervorm in de handel wordt gebracht, worden aangeduid met de benaming « jellypoeder », al dan niet vergezeld van een woord dat de soort of de smaak ervan aangeeft;
+- indien het in poedervorm in de handel wordt gebracht, worden aangeduid met de benaming « jelly-poeder », al dan niet vergezeld van een woord dat de soort of de smaak ervan aangeeft;
 
 - indien het in vaste vorm in de handel wordt gebracht, worden aangeduid met de benaming « jelly », al dan niet vergezeld van een woord dat de soort of de smaak ervan aangeeft.
 
-De benaming « jellypoeder » mag vervangen worden door:
+De benaming « jelly-poeder » mag vervangen worden door:
 
 - « jelly-powder »
 
@@ -296,9 +296,9 @@ De benaming « jellypoeder » mag vervangen worden door:
 
 4. Instant jeU y-poed er
 
-Het produkt, als bedoeld-onder 11.4. van het onderhavig Reglement, mag uitsluitend en moet worden aangeduid met de benaming « instant jellypoeder », al dan niet vergezeld van een woord, dat de soort of de smaak ervan aangeeft. -
+Het produkt, als bedoeld-onder 11.4. van het onderhavig Reglement, mag uitsluitend en moet worden aangeduid met de benaming « instant jelly-poeder », al dan niet vergezeld van een woord, dat de soort of de smaak ervan aangeeft. -
 
-De benaming « instant jellypoeder » mag worden vervangen door
+De benaming « instant jelly-poeder » mag worden vervangen door
 
 LI
 
@@ -324,7 +324,7 @@ De benaming « instant moussepoeder » mag worden vervangen door « poeder voor 
 
 Het produkt, dat zich bevindt in een verpakking, bestemd of geschikt om met de inhoud ervan aan de ge- en verbruiker te worden afgeleverd, moet aan de buitenzijde zijn voorzien van de volgende goed zichtbare, duidelijk leesbare en onuitwisbare aanduidingen
 
-1. Eén van de benamingen, als bedoeld in III., welke aldaar voor de onder-scheidenlijke produkten zijn voorgeschreven.
+1. Eén van de benamingen, als bedoeld in III., welke aldaar voor de onderscheidenlijke produkten zijn voorgeschreven.
 
 2. Het netto gewicht, uitgedrukt in kilogrammen of in delen van een kilogram voorafgegaan of gevolgd door de vermelding «netto » of «net ».
 
