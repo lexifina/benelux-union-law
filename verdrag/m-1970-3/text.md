@@ -112,7 +112,7 @@ g. de handtekening van de deposant of zijn gemachtigde.
 
 2. De deposant dient een formulier te gebruiken waarvan het model en het aantal exemplaren bij toepassingsreglement worden vastgesteld.
 
-3. Op het formulier dient in voorkomend geval een correspondentieadres als bedoeld in artikel 18, derde lid, te worden vermeld.
+3. Op het formulier dient in voorkomend geval een correspondentie-adres als bedoeld in artikel 18, derde lid, te worden vermeld.
 
 4. De afbeelding van het merk moet voldoen aan het bepaalde in het toepassingsreglement.
 
@@ -150,7 +150,7 @@ Artikel 4
 
 1. Indien bij het depot een beroep wordt gedaan op het recht van voorrang als bedoeld in artikel 4 van het Verdrag van Parijs tot bescherming van de industriële eigendom, dienen het land, de dagtekening, het nummer en de houder van het depot, waarop het recht van voorrang steunt, te worden vermeld. Indien de deposant van het merk in het land van oorsprong niet degene is, die het Benelux-depot heeft verricht, dan moet de laatsgenoemde aan zijn depot een document toevoegen, waaruit zijn rechten blijken.
 
-2. De bijzondere verklaring betreffende het recht van voorrang, als bedoeld in artikel 6 onder D van de eenvormige wet, dient te bevatten: de naam en het adres van de deposant, zijn handtekening of die van zijn gemachtigde, in voorkomend geval het correspondentieadres, als bedoeld in artikel 18, derde lid, een aanduiding van het merk, alsmede de in het eerste lid bedoelde gegevens. Een bewijs van betaling van het in artikel 28, eerste lid onder d, bedoelde recht dient te zijn bijgevoegd.
+2. De bijzondere verklaring betreffende het recht van voorrang, als bedoeld in artikel 6 onder D van de eenvormige wet, dient te bevatten: de naam en het adres van de deposant, zijn handtekening of die van zijn gemachtigde, in voorkomend geval het correspondentie-adres, als bedoeld in artikel 18, derde lid, een aanduiding van het merk, alsmede de in het eerste lid bedoelde gegevens. Een bewijs van betaling van het in artikel 28, eerste lid onder d, bedoelde recht dient te zijn bijgevoegd.
 
 3. Indien niet is voldaan aan het bepaalde in het eerste of tweede lid en in de artikelen 17 en 18, stelt de bevoegde instantie de betrokkene onverwijld daarvan in kennis en geeft hem een termijn om hieraan alsnog te voldoen. Deze termijn kan op verzoek worden verlengd zonder dat een tijdvak van vier maanden na de datum van verzending van de kennisgeving wordt overschreden. Met deze kennisgeving wordt een verzoek tot legalisatie, als bedoeld in artikel 17, derde lid, gelijkgesteld.
 
@@ -288,9 +288,9 @@ Internationaal depot
 
 Artikel
 
-1. Betreffende de internationale depots ten aanzien waarvan de deposanten verzocht hebben dat zij hun werking zullen uitstrekken over het Beneluxgebied, schrijft het Benelux-Bureau in het register in de van het Internationaal Bureau voor de bescherming van de indu-strile eigendom komende kennisgevingen als bedoeld in de artikelen 8 en 17 van de eenvormige wet.
+1. Betreffende de internationale depots ten aanzien waarvan de deposanten verzocht hebben dat zij hun werking zullen uitstrekken over het Benelux-gebied, schrijft het Benelux-Bureau in het register in de van het Internationaal Bureau voor de bescherming van de indu-strile eigendom komende kennisgevingen als bedoeld in de artikelen 8 en 17 van de eenvormige wet.
 
-2. Bovendien worden in het register aangetekend de gegevens betreffende nietigverklaring, vervallenverklaring en licenties, voor zover deze het Beneluxgebied betreffen.
+2. Bovendien worden in het register aangetekend de gegevens betreffende nietigverklaring, vervallenverklaring en licenties, voor zover deze het Benelux-gebied betreffen.
 
 3. Indien een internationaal depot van een collectief merk niet vergezeld is van een reglement op het gebruik en het toezicht, wijst het Benelux-Bureau de deposant onverwijld op zijn verplichting dit reglement binnen de in artikel 21, tweede lid, van de eenvormige wet bedoelde termijn, over te leggen. •i
 
@@ -298,7 +298,7 @@ Artikel
 
 Artikel 15
 
-De internationale depots, ten aanzien waarvan de deposanten verzocht hebben dat zij hun werking zullen uitstrekken over het Beneluxgebied, worden ambtshalve onderworpen aan een onderzoek naar eerdere inschrijvingen. De resultaten van dit onderzoek worden aan de houder medegedeeld.
+De internationale depots, ten aanzien waarvan de deposanten verzocht hebben dat zij hun werking zullen uitstrekken over het Benelux-gebied, worden ambtshalve onderworpen aan een onderzoek naar eerdere inschrijvingen. De resultaten van dit onderzoek worden aan de houder medegedeeld.
 
 42° aanv. Basisteksten
 
@@ -338,11 +338,11 @@ Artikel 17
 
 Artikel 18
 
-1. Iedere handeling bij het Benelux-Bureau of een nationale dienst kan geschieden door tussenkomst van een gemachtigde. Deze moet een woonplaats of zetel hebben binnen het Beneluxgebied en dient een volmacht over te leggen. Een algemene volmacht kan worden neergelegd bij het Benelux-Bureau en bij de nationale diensten.
+1. Iedere handeling bij het Benelux-Bureau of een nationale dienst kan geschieden door tussenkomst van een gemachtigde. Deze moet een woonplaats of zetel hebben binnen het Benelux-gebied en dient een volmacht over te leggen. Een algemene volmacht kan worden neergelegd bij het Benelux-Bureau en bij de nationale diensten.
 
 2. In de gevallen, waarin een gemachtigde is aangewezen, wordt elke in dit reglement voorziene mededeling aan hem gericht.
 
-3. Hij, die geen zetel of woonplaats heeft binnen het Beneluxgebied, moet aldaar een correspondentieadres aangeven in de gevallen waarin dit in dit reglement is aangegeven.
+3. Hij, die geen zetel of woonplaats heeft binnen het Benelux-gebied, moet aldaar een correspondentie-adres aangeven in de gevallen waarin dit in dit reglement is aangegeven.
 
 Artikel 19
 
@@ -500,7 +500,7 @@ De prijs van het Benelux Merkenbiad bedraagt per losse aflevering f 10,— of F 
 
 Voor een jaarabonnment is f 100,— of F 1400 verschuldigd.
 
-Deze prijzen worden verhoogd met f 1,— of F 14 per losse aflevering en met f 10,— of F 140 voor abonnementen buiten het Beneluxgebied.
+Deze prijzen worden verhoogd met f 1,— of F 14 per losse aflevering en met f 10,— of F 140 voor abonnementen buiten het Benelux-gebied.
 
 De wijzen van betaling wordt geregeld in het toepassingsreglement.
 
