@@ -20,7 +20,7 @@ Artikel j
 
 - Overig wild:
 
-Te schrappen : otters (Lutra lutra), zeehonden (Phoca vitulina en Halichoe-rus grypus).
+Te schrappen : otters (Lutra lutra), zeehonden (Phoca vitulina en Halichoerus grypus).
 
 Artikel 2
 
@@ -50,7 +50,7 @@ Artikel 1.2.d) bepaalt de soorten die onder de categorie "overig wild" ressorter
 
 Op grond van artikel 1, lid 3 kan het Comité van Ministers deze vermelde opsom-mingen wijzigen of aanvullen door middel van overeenkomstig artikel 19a. van het Unieverdrag genomen beschikkingen.
 
-Ten aanzien van de otters (Lutra lutra) en de zeehonden (Phoca vitulina en Hali-choerus grypus) wordt de noodzaak gevoeld deze van de lijst van het "overig wild" af te voeren. Hierbij wordt gesteund op volgende motieven:
+Ten aanzien van de otters (Lutra lutra) en de zeehonden (Phoca vitulina en Halichoerus grypus) wordt de noodzaak gevoeld deze van de lijst van het "overig wild" af te voeren. Hierbij wordt gesteund op volgende motieven:
 
 de populatie van de otter en de gewone zeehond is sterk gereduceerd. Deze populaties en de ontwikkeling van de populaties geven geen aanleiding deze soorten binnen overzienbare termijn als potentieel bejaagbaar te beschouwen
 
