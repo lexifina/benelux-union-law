@@ -370,7 +370,7 @@ Deze tijd bedraagt tenminste vijf uren ten aanzien van een persoon, die belast i
 
 Artikel 39
 
-39.1. Indien een persoon gedurende de tijd, dat hij wordt ingeschut, onge-makken ondervindt, dient het verhogen van de luchtdruk onmiddellijk te worden gestopt. Wanneer deze ongemakken niet spoedig verdwijnen, moet de luchtdruk geleidelijk verminderd worden. Zo nodig moet de persoon worden uitgeschut.
+39.1. Indien een persoon gedurende de tijd, dat hij wordt ingeschut, ongemakken ondervindt, dient het verhogen van de luchtdruk onmiddellijk te worden gestopt. Wanneer deze ongemakken niet spoedig verdwijnen, moet de luchtdruk geleidelijk verminderd worden. Zo nodig moet de persoon worden uitgeschut.
 
 39.2. In ieder geval moet,indien een persoon, die wordt in- of uitgeschut, hierom verzoekt, de compressie of decomoressie onmiddellijk worden onderbroken.
 
@@ -548,7 +548,7 @@ L après 2 min. Minimum-duur van het verblijf in de schutsluis in minuten - t/m
 
 3,5 1,67 30 80 125
 
-42.3. Indien een persoon, die belast is met toezicht of controle, in een tijdvak van vierentwintig uren meer dan éénmaal moet uitgeschut worden, moeten voor de berekening van de tweede en volgende uit-schuttijden de in dat tijdvak daaraan voorafgegane verblijftijden samen-geteld worden.
+42.3. Indien een persoon, die belast is met toezicht of controle, in een tijdvak van vierentwintig uren meer dan éénmaal moet uitgeschut worden, moeten voor de berekening van de tweede en volgende uitschuttijden de in dat tijdvak daaraan voorafgegane verblijftijden samen-geteld worden.
 
 64° aany. Basisteksten 1710
 
