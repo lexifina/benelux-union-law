@@ -16,7 +16,7 @@ Ie
 
 Gelet op het Memorandum van 21 november 1988 van de Regeringen van de Beneluxlanden inzake de bijdrage tot de voltooiing van de interne markt op het gebied van levensmiddelen, M(88) 117,
 
-Overwegende dat naar aanleiding van de toegenomen harmonisatie in de Europese Unie en de inspanningen op het gebied van deregulering de drie Beneluxlanden de beginselen van Benelux-beleid betreffende de regelgeving inzake levensmiddelen en de criteria voor aanpassing c.q. afschaffing van de bestaande Beneluxregelgeving hebben vastgesteld,
+Overwegende dat naar aanleiding van de toegenomen harmonisatie in de Europese Unie en de inspanningen op het gebied van deregulering de drie Beneluxlanden de beginselen van Benelux-beleid betreffende de regelgeving inzake levensmiddelen en de criteria voor aanpassing c.q. afschaffing van de bestaande Benelux-regelgeving hebben vastgesteld,
 
 Overwegende dat uit het Benelux-beleid volgt dat de nationale c.q. Benelux -regelgevingen betreffende levensmiddelen enkel zinvol worden geacht bij afwezigheid van harmonisatie op het Europese niveau en wanneer bovendien doorslaggevende argumenten kunnen worden aangevoerd uit het oogpunt van bescherming c.q. voorlichting van de consument waarvan de noodzaak en de relevantie moet kunnen worden aangetoond voor de Europese Commissie,
 
