@@ -80,7 +80,7 @@ Elk der drie landen neemt binnen een termijn van zes maanden de nodige maatregel
 
 Iiie aanv. Basisteksten
 
-2. Elk der drie landen neemt vô6r 1.10.1981 de nodige maatregelen om de voorschriften van Richtlijn 79/489/EEG van de Commissie van de Europese Gemeenschappen van 18 april 1979 van toepassing te verklaren op alle voertuigca-tegorieën als bedoeld in art. 1, 1.a) van Beschikking M (73) 27, zoals laatstelijk gewijzigd bij Beschikking M (79) 13.
+2. Elk der drie landen neemt vô6r 1.10.1981 de nodige maatregelen om de voorschriften van Richtlijn 79/489/EEG van de Commissie van de Europese Gemeenschappen van 18 april 1979 van toepassing te verklaren op alle voertuigcategorieën als bedoeld in art. 1, 1.a) van Beschikking M (73) 27, zoals laatstelijk gewijzigd bij Beschikking M (79) 13.
 
 Voor de categorieën M 1 en N 1 wordt de inwerkingtreding van deze voorschriften echter tot 1.10.1984 uitgesteld.
 
