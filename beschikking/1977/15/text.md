@@ -26,7 +26,7 @@ Heeft het volgende beslist
 
 Artikel 1
 
-1. De Regeringen van de drie Beneluxlanden nemen de nodige maatregelen opdat de bepalingen van het aan deze Beschikking gehechte Reglement uiterlijk op 19 december 1977 van kracht worden.
+1. De Regeringen van de drie Benelux-landen nemen de nodige maatregelen opdat de bepalingen van het aan deze Beschikking gehechte Reglement uiterlijk op 19 december 1977 van kracht worden.
 
 MINISTERIELE BESCHIKKINGEN
 
@@ -1020,7 +1020,7 @@ Fijnheid:
 
 9
 
-Tenminste 90 % doorgang door een zeef van 0,15 mm en ten-t'.)
+Tenminste 90 % doorgang door een zeef van 0,15 mm en tent'.)
 
 minste 99 % doorgang door een t'.) zeef van 1 mm. o'
 
