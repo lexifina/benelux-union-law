@@ -10,7 +10,7 @@ Het Comité van Ministers van de Benelux Economische Unie,
 
 Gelet op het Verdrag tot instelling van de Benelux Economische Unie, inzonderheid op de artikelen li en 78,
 
-Gelet op artikel 1, 2de lid, van het Protocol tot vaststelling van een Beneluxtarief van invoerrechten ondertekend te Brussel op 15 juni 1970,
+Gelet op artikel 1, 2de lid, van het Protocol tot vaststelling van een Benelux-tarief van invoerrechten ondertekend te Brussel op 15 juni 1970,
 
 Overwegende dat het wenselijk is in de bijlage bij voornoemd Protocol de mogelijkheid te voorzien tot toepassing van de rechten van het gemeenschappelijk douanetarief van de Europese Economische Gemeenschap op goederen die herkomstig zijn uit het vrije verkeer van een lidstaat van de Europese Economische Gemeenschap doch welke goederen bu invoer in die Gemeenschap niet aan die rechten onderworpen zijn geweest,
 
@@ -18,7 +18,7 @@ Heeft het volgende beslist
 
 Artikel I
 
-In de bijlage behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Beneluxtarief van invoerrechten, wordt als artikel 27bis opgenomen:
+In de bijlage behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Benelux-tarief van invoerrechten, wordt als artikel 27bis opgenomen:
 
 (volgt de tekst van art. 27 bis; zie blz. 62)
 
