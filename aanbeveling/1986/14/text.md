@@ -124,13 +124,13 @@ Aanbevolen wordt:
 
 - Aanbevolen wordt:
 
-- dat energiebesparing deel uitmaakt van het ruimtelijke orde-ningsbeleid ;
+- dat energiebesparing deel uitmaakt van het ruimtelijke ordeningsbeleid ;
 
 Ie
 
 - dat ingeval van de invoering van nieuwe produktie-technieken
 
-(zoals windenergie, kolenvergassing, zonnekollektoren en bio-energetische installaties) het ruimtelijke ordeningsbeleid een belangrijke bijdrage zou leveren aan de mogelijkheden van deze produktietechnieken. Het ruimtelijk spreidings- en concentratie-beleid vormt daarbij een belangrijke randvoorwaarde voor het gebruikersniveau (concentratie, regionale concentratie, klein-schalige oplossingen)
+(zoals windenergie, kolenvergassing, zonnekollektoren en bio-energetische installaties) het ruimtelijke ordeningsbeleid een belangrijke bijdrage zou leveren aan de mogelijkheden van deze produktietechnieken. Het ruimtelijk spreidings- en concentratie-beleid vormt daarbij een belangrijke randvoorwaarde voor het gebruikersniveau (concentratie, regionale concentratie, kleinschalige oplossingen)
 
 - te streven naar een afgestemd beleid ten aanzien van de veiligheidsnormen voor de vestiging en exploitatie van electriciteits-centrales, met name met het oog op de grensoverschrijdende aspecten
 
@@ -228,21 +228,21 @@ Voorts verdient het in stand houden van een voldoende bevolkings-draagvlak voor 
 
 Aanbevolen wordt om binnen de centrale stedelijke verdichtings - zone een slagvaardig beleid te voeren, gericht op
 
-1) de relatieve versterking van de verschillende stadsgewesten afzonderlijk. Maatregelen van stedelijke inrichting en renovatie staat hierbij voorop met onder meer de intensifiëring van het ruimtegebruik met een vestigingsoverschot binnen de stadsgewesten.. Aan deze intensi-fiëring van het stedelijk ruimtegebruik zal het behoud van de intra-stadsgewesteljke openruimten en van de kwaliteit van het stedelijk leefmilieu als beperking moeten worden gesteld.
+1) de relatieve versterking van de verschillende stadsgewesten afzonderlijk. Maatregelen van stedelijke inrichting en renovatie staat hierbij voorop met onder meer de intensifiëring van het ruimtegebruik met een vestigingsoverschot binnen de stadsgewesten.. Aan deze intensifiëring van het stedelijk ruimtegebruik zal het behoud van de intra-stadsgewesteljke openruimten en van de kwaliteit van het stedelijk leefmilieu als beperking moeten worden gesteld.
 
-2) het behoud van de eigen identiteit van ieder stadsgewest o.m. door een strikte afbakening van deze stadsgewesten in het kader van het ruimtelijk beleid van de betrokken landen en een actief beleid van scheidende zones tussen de aangrenzende stadsgewesten binnen éénzelfde "stedelijke regio". Aanbevolen wordt dat dit beleid niet alleen gevoerd wordt door middel van een passief planologisch vrijwa-ringsbeleid, maar ook versterkt wordt via het gebundeld en gericht toepassen van het instrumentarium uit het sectorbeleid.
+2) het behoud van de eigen identiteit van ieder stadsgewest o.m. door een strikte afbakening van deze stadsgewesten in het kader van het ruimtelijk beleid van de betrokken landen en een actief beleid van scheidende zones tussen de aangrenzende stadsgewesten binnen éénzelfde "stedelijke regio". Aanbevolen wordt dat dit beleid niet alleen gevoerd wordt door middel van een passief planologisch vrijwaringsbeleid, maar ook versterkt wordt via het gebundeld en gericht toepassen van het instrumentarium uit het sectorbeleid.
 
 3) een stringent beleid gericht op de structurering van de verstedelijkte gebieden buiten/aansluitend bij de stadsgewesten en stedelijke con-centratiepunten is vereist. Deze «stedelijke verdichting" met een bevol-kingsdensiteit van meer dan 400 inwoners/km2 en veelal een aanzienlijke verspreide bebouwing egaliseert de eigen identiteit van de stadsgewesten. Voor deze «verstedelijkte gebieden" is een stringent beleid nodig gericht op de structurering, maar ook op het openhou-den, respectievelijk herstel van de nog bestaande open ruimten.
 
 Voor deze gebieden is het wenselijk dat op korte termijn wordt overgegaan tot een aanduiding van een reeks kernen waarvoor als doelstelling een evenwicht tussen vertrek- en vestigingssaldo kan vooropgesteld worden. Daarnaast is zonodig een vestigingssaldo voor sommige kernen nodig om een taakstellend vertreksaldo van andere delen van dit verstedelijkt uitwaaieringsgebied (in dezelfde grootte-orde als de natuurlijke groei) te bewerkstelligen.
 
-Het verdient aanbeveling dat de bestemming woongebied en de locatie van deze gebieden, in functie van deze aanbeveling, in her-overweging te nemen en dat een selectief beleid zou gevoerd worden ten aanzien van het benutten van de zogenaamde woonuitbrei-dingsgebieden voor zover deze gelegen zijn buiten de stadsgewesten en de overige stedelijke kernen. Alleen op deze wijze zal het beoogde vestigingsoverschot binnen de stadsgewesten kunnen worden gerealiseerd.
+Het verdient aanbeveling dat de bestemming woongebied en de locatie van deze gebieden, in functie van deze aanbeveling, in her-overweging te nemen en dat een selectief beleid zou gevoerd worden ten aanzien van het benutten van de zogenaamde woonuitbreidingsgebieden voor zover deze gelegen zijn buiten de stadsgewesten en de overige stedelijke kernen. Alleen op deze wijze zal het beoogde vestigingsoverschot binnen de stadsgewesten kunnen worden gerealiseerd.
 
 De nog aanwezige openruimten binnen deze verstedelijkte gebieden zijn belangrijk omwille van hun functie voor landbouw, natuur en recreatie in kleine ruimtelijke eenheden. Het ruimtelijk beleid en de inrichting zal dan ook vanuit de doelstelling tot een structurering binnen deze verstedelijkte gebieden te komen gericht zijn op de rigoureuse bescherming van de nog aanwezige open ruimten enerzijds en op het bevorderen van medegebruik anderzijds (respectievelijk recreatief, ecologisch en agrarisch). Inrichtingsmaat-regelen zullen dan ook in regel uitgaan van een ruimtelijk facetmati-ge aanpak en van een vanuit deze optiek afgewogen inter- of multi-sectoriële uitvoeringsaanpak. Concreet betekent dit dat voor het inrichtingsbeleid voor deze gebieden gekozen wordt voor het instrument van respectievelijk herinrichting of multifunctionele aanpak.
 
 4) Een stringent open ruimtebeleid voor het gedeelte «landelijke gebieden onder verstedelijkingsindruk" met een gerichte en op elkaar afgestemde toepassing van het instrumentarium uit het sectorbeleid.
 
-Een evenwicht tussen vertrek en vestiging voor het geheel van deze landelijke gebieden zal nagestreefd worden. De vestiging zal vooral dienen te gebeuren in of aansluitend bij de afgebakende of af te bakenen kernen binnen het landelijk gebied onder verstedelij-kingsdruk.
+Een evenwicht tussen vertrek en vestiging voor het geheel van deze landelijke gebieden zal nagestreefd worden. De vestiging zal vooral dienen te gebeuren in of aansluitend bij de afgebakende of af te bakenen kernen binnen het landelijk gebied onder verstedelijkingsdruk.
 
 Om deze reden werd voor het gehele landelijke gebied onder verstedelijkingsdruk de beleidscategorie open ruimtebeleid toegevoegd op de indicatieve schets voor de ruimtelijke structuur.
 
