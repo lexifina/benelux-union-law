@@ -116,7 +116,7 @@ Artikel VI
 
 Artikel 4.4 wordt gelezen:
 
-« 4.4 Reduceertoestellen voor zuurstof die niet bestemd zijn om op een distri-butieleiding te worden aangeslotèn, moeten voorzien zijn van een naar boven gerichte veiligheidsklep.»
+« 4.4 Reduceertoestellen voor zuurstof die niet bestemd zijn om op een distributieleiding te worden aangeslotèn, moeten voorzien zijn van een naar boven gerichte veiligheidsklep.»
 
 Artikel VII
 
