@@ -1,6 +1,6 @@
 # Beschikking van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Benelux-tarief van invoerrechten
 
-BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Beneluxtarief van invoerrechten M (84) 7
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Benelux-tarief van invoerrechten M (84) 7
 
 Het Comité van Ministers van de Benelux Economische Unie,
 
@@ -14,7 +14,7 @@ Heeft het volgende beslist
 
 Artikel I
 
-Tabel 1 van de bijlage, behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Beneluxtarief van invoerrechten, wordt vervangen door de bij deze beschikking gevoegde Tabel.
+Tabel 1 van de bijlage, behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Benelux-tarief van invoerrechten, wordt vervangen door de bij deze beschikking gevoegde Tabel.
 
 Artikel 2
 
