@@ -80,7 +80,7 @@ Ie
 
 Voor wat betreft de uitvoer naar derde landen van oor-logsmaterieel, dat niet onder deze Overeenkomst valt, bestaat overeenstemming over de invoering van een geharmoniseerd regime.
 
-- Aangezien de volledige afschaffing van de intra-vergunningen een verdere harmonisatie vereist van het vergun-ningenregime aan de Benelux-buitengrens eu met het oog op het rechtsgeldig verklaren van -de vergunningen over het gehele Beneluxgebied zullen de Regeringen, teneinde verlegging van het handelsverkeer te voorkomen, op het
+- Aangezien de volledige afschaffing van de intra-vergunningen een verdere harmonisatie vereist van het vergun-ningenregime aan de Benelux-buitengrens eu met het oog op het rechtsgeldig verklaren van -de vergunningen over het gehele Benelux-gebied zullen de Regeringen, teneinde verlegging van het handelsverkeer te voorkomen, op het
 
 MINISTER IELE BESCHIKKINGEN
 
@@ -190,7 +190,7 @@ s'
 
 d) In het licht van het bovenstaande onderstrepen zij de wenselijkheid van overleg over een gemeenschappelijk standpunt bij de onderhandelingen met betrekking tot het energiebeleid op het vlak van de E.G. en van andere internationale organisaties.
 
-e) Bij de aanleg van werken in verband met de energievoor-ziening, waarbij ook het grondgebied van een ander partnerland is betrokken, zullen de partners gecoördineerd te werk gaan en zal ook het gestelde onder punt c) van toepassing zijn.
+e) Bij de aanleg van werken in verband met de energievoorziening, waarbij ook het grondgebied van een ander partnerland is betrokken, zullen de partners gecoördineerd te werk gaan en zal ook het gestelde onder punt c) van toepassing zijn.
 
 41 aany. Basisteksten
 
@@ -214,7 +214,7 @@ M1N1STER1LE BESCHIKKINGEN
 
 9. Ruimtelijke Ordening
 
-De Regeringen hebben kennis genomen van een werkprogramma inzake de coördinatie van het beleid ten aanzien van de ruimtelijke ordening voor het Beneluxgebied. Aan het Comité van Ministers wordt opdracht gegeven dit programma uit te werken.
+De Regeringen hebben kennis genomen van een werkprogramma inzake de coördinatie van het beleid ten aanzien van de ruimtelijke ordening voor het Benelux-gebied. Aan het Comité van Ministers wordt opdracht gegeven dit programma uit te werken.
 
 10. Goederenvervoer
 
