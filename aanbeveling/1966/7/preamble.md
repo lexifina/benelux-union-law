@@ -20,7 +20,7 @@ Beveelt aan:
 
 Enig artikel
 
-Aan de Regeringen der drie Beneluxlanden wordt verzocht de nodige maatregelen te treffen om de bepalingen van bijgaand reglement uiterlijk per 1 augustus 1966 in werking tedoen treden.
+Aan de Regeringen der drie Benelux-landen wordt verzocht de nodige maatregelen te treffen om de bepalingen van bijgaand reglement uiterlijk per 1 augustus 1966 in werking tedoen treden.
 
 Gedaan te Brussel, op 18 april 1966.
 
