@@ -4,19 +4,19 @@ INVOERRECHTEN
 
 100 aanv. Basisteksten
 
-BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Beneluxtarief van Invoerrechten M (78) 15
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Benelux-tarief van Invoerrechten M (78) 15
 
 Het Comité van Ministers van de Benelux Economische Unie,
 
 Gelet op het Verdrag tot instelling \an de Benelüx Economische Unie, inzonderheid op de artikelen il en 78;
 
-Gelet op artikel 1, tweede lid, van het Protocol tot vaststelling van een Beneluxtarief van invoerrechten, ondertekend te Brussel op 15 juni 1970,
+Gelet op artikel 1, tweede lid, van het Protocol tot vaststelling van een Benelux-tarief van invoerrechten, ondertekend te Brussel op 15 juni 1970,
 
 Overwegende, dat het wenselijk is in de bijlage bij voornoemd Protocol de bepalingen betreffende de douanewaarde van- de goederen welke worden uitgeslagen uit entrepots en uit inrichtingen voor voorlopige of tijdelijke opslag aan te passen en meer dan thans het geval is in overeenstemming te brengen met hetgeen ter zake is bepaald in een tweetal richtlijnen van de Raad van de Europese Gemeenschappen, - -
 
 Heeft het volgende beslist
 
-De bijlage, behorende bij het op 15 juni 1970 te Brussel ondertekende Pro-tee! tussen Be1gi, het Gr hrtc,1,m Tiimhiira n Jecler1nd tot vaststelling van een Beneluxtarief van invoerrechten, wordt gewijzigd als volgt:
+De bijlage, behorende bij het op 15 juni 1970 te Brussel ondertekende Pro-tee! tussen Be1gi, het Gr hrtc,1,m Tiimhiira n Jecler1nd tot vaststelling van een Benelux-tarief van invoerrechten, wordt gewijzigd als volgt:
 
 Artikel 30, letter d, wordt vervangen door «d. de kosten voor opslag en bewaring in goede staat van de goederen tijdens hun verblijf in de entrepots of inrichtingen, die een koper draagt, wanneer de door hem betaalde of te betalen prijs basis voor de 'waardébepaling is, moeten niet in de douanewaarde worden begrepen «.
 
@@ -46,7 +46,7 @@ Deze gedeelten luiden
 
 «De kosten die een koper draagt voor opslag van de goederen en hun bewaring in goede staat tijdens hun verblijf in vrije zones, moeten evenwel niet in de douanewaarde worden begrepen, wanneer de door hem betaalde of te betalen prijs basis voor cie waardebepaiing is. »
 
-Het bepaalde in deze gedeelten heeft geleid tot artikel 30, letter ci, van de Inleidende Bepalingen van het Beneluxtarief van invoerrechten.
+Het bepaalde in deze gedeelten heeft geleid tot artikel 30, letter ci, van de Inleidende Bepalingen van het Benelux-tarief van invoerrechten.
 
 2. Tussen de teksten van enerzijds artikel 30, letter d, van de Inleidende Bepalingen en anderzijds artikel 10, tweede lid, letter d, van Richtlijn 69/74 en artikel 8, eerste lid, laatste volzin, van Richtlijn 69/75, bestaat, hoewel het bij de berekening van de douanewaarde te bereiken resultaat hetzelfde moet zijn, geen volledige overeenstemming.
 
@@ -64,4 +64,4 @@ INVOERRECHTEN
 
 «De justitiabelen kunnen een beroep doen op artikel 10, lid 2, sub d), van Richtlijn 69/74 EEG van 4 maart 1969 teneinde te doen vaststellen of de nationale uitvoeringsmaatregelen ermee in overeenstemming zijn; de nationale rechterlijke instanties moeten aan dit artikel voorrang geven boven de nationale voorschriften die ermee in strijd zouden blijken te zijn.»
 
-6. Nu het Hof van mening is dat een aanpassing van de betaalde of te betalen prijs met de kosten van opslag en bewaring niet is uitgesloten en artikel 30, letter d, van de Inleidende Bepalingen op het Beneluxtarief van invoerrechten een dergelijke aanpassing niet kent is er reden de tekst van artikel 30 te wijzigen. Daartoe kan in artikel 30, letter d, woordelijk worden opgenomen hetgeen is bepaald in artikel 10, tweede lid, letter cl, van Richtlijn 69/74 en in artikel 8, eerste lid, tweede volzin, van Richtlijn 69/75.
+6. Nu het Hof van mening is dat een aanpassing van de betaalde of te betalen prijs met de kosten van opslag en bewaring niet is uitgesloten en artikel 30, letter d, van de Inleidende Bepalingen op het Benelux-tarief van invoerrechten een dergelijke aanpassing niet kent is er reden de tekst van artikel 30 te wijzigen. Daartoe kan in artikel 30, letter d, woordelijk worden opgenomen hetgeen is bepaald in artikel 10, tweede lid, letter cl, van Richtlijn 69/74 en in artikel 8, eerste lid, tweede volzin, van Richtlijn 69/75.
