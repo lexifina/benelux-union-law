@@ -16,7 +16,7 @@ In de zin van de onderhavige beschikking wordt verstaan onder:
 
 n) invoer:
 
-de invoer uit een derde land op het grondgebied van een der Beneluxlanden
+de invoer uit een derde land op het grondgebied van een der Benelux-landen
 
 b) uitvoer:
 
@@ -60,7 +60,7 @@ c) de veterinaire dienst van het Beneluxiand waar de zending eenhoevige dieren a
 
 d) de veterinaire dienst van het Beneluxiand waar de zending aan de buitengrens werd aangeboden, controleert de zending bij het douanekantoor van aanbieding, in voorkomend geval in een officieel erkende quarantaine-inrichting van dat land, aan de hand van het of de, de zending begeleidende oorsprongs- en gezondheidscertifica(a)t(en), waarvan de inhoud moet beantwoorden aan de in de invoermachtiging gestelde voorwaarden; tevens worden de dieren klinisch gekeurd; •i
 
-e) fok-, gebruiks-, rij-, draf- en rensportdieren moeten aan het onder d) bedoelde douanekantoor worden aangeboden, gebrandmerkt met de letter « i » in een cirkel van tenminste 2 cm middellijn, welke merk zo dicht mogelijk onder de kroon van de rechter-voorhoef wordt aangebracht.
+e) fok-, gebruiks-, rij-, draf- en rensportdieren moeten aan het onder d) bedoelde douanekantoor worden aangeboden, gebrandmerkt met de letter « i » in een cirkel van tenminste 2 cm middellijn, welke merk zo dicht mogelijk onder de kroon van de rechtervoorhoef wordt aangebracht.
 
 4. In het oorsprongs- en gezondheidscertificaat dient te zijn vermeld:
 
@@ -98,7 +98,7 @@ Artikel 5
 
 1. Worden slachtpaarden tot de invoer toegelaten, dan verzegelt de veterinaire dienst het voertuig dienende tot het vervoer van de dieren. 51e aauv. Basisteksten
 
-Slachtpaarden moeten worden vervoerd naar een officieel aangewezen of erkend slachthuis of quarantaine-inrichting in het land van bestemming onder toezicht van de veterinaire dienst van de Beneluxlanden waardoor het vervoer plaatsvindt; de dieren moeten binnen 5 x 24 uur na hun toelating op het grondgebied van de Beneluxlanden,
+Slachtpaarden moeten worden vervoerd naar een officieel aangewezen of erkend slachthuis of quarantaine-inrichting in het land van bestemming onder toezicht van de veterinaire dienst van de Benelux-landen waardoor het vervoer plaatsvindt; de dieren moeten binnen 5 x 24 uur na hun toelating op het grondgebied van de Beneluxlanden,
 
 - zaterdagen, zondagen en officieel erkende feestdagen niet meegerekend - worden geslacht.
 
@@ -148,7 +148,7 @@ MINISTERILE BESCHIKKINGEN
 
 3. De veterinaire dienst kan eveneens de nodige maatregelen, waaronder quarantainemaatregelen, treffen ten einde het geval op te helderen van dieren die ervan verdacht worden te lijden aan of te zijn besmet met een besmettelijke dierziekte, dan wel een gevaar op te leveren voor de verbreiding van een dergelijke ziekte.
 
-4. Indien het land van bestemming van de dieren een ander Beneluxland is dan het land waar de dieren werden aangeboden, wordt de veterinaire dienst van het land van bestemming over de in dit artikel bedoelde beslissingen ingelicht.
+4. Indien het land van bestemming van de dieren een ander Benelux-land is dan het land waar de dieren werden aangeboden, wordt de veterinaire dienst van het land van bestemming over de in dit artikel bedoelde beslissingen ingelicht.
 
 •i
 
