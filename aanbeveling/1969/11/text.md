@@ -104,11 +104,11 @@ Art. 5. - Bewegende delen
 
 .
 
-5.2. De in artikel 5.1. voorgeschreven bepalingen zijn niet van toepassing indien de in dat artikel bedoelde gevaarlijke onderdelen bij normaal gebruik van de transporteur in alle werkstanden ontoegan-kelijk zijn.
+5.2. De in artikel 5.1. voorgeschreven bepalingen zijn niet van toepassing indien de in dat artikel bedoelde gevaarlijke onderdelen bij normaal gebruik van de transporteur in alle werkstanden ontoegankelijk zijn.
 
 Art. 6. - Bedieningsmechanisme
 
-6.1. Aan een transporteur moet een goed herkenbare en goed bereik-bare inrichting zijn aangebracht, waarmede het toestel in werking gebracht en stilgezet kan worden, welke zodanig moet zijn geplaatst en ingericht, dat deze gemakkelijk en veilig kan worden bediend en de transporteur niet door onopzettelijke aanraking van een bedieningsorgaan in werking kan komen.
+6.1. Aan een transporteur moet een goed herkenbare en goed bereikbare inrichting zijn aangebracht, waarmede het toestel in werking gebracht en stilgezet kan worden, welke zodanig moet zijn geplaatst en ingericht, dat deze gemakkelijk en veilig kan worden bediend en de transporteur niet door onopzettelijke aanraking van een bedieningsorgaan in werking kan komen.
 
 6.2. Een transporteur waarvan de bewegingsrichting omkeerbaar is, moet zowel aan de aanvoer- als aan de afvoerzijde zijn voorzien van een in- en uitschakelinrichting.
 
