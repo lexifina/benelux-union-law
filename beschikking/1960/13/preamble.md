@@ -6,7 +6,7 @@ BESCHIKKING VAN HET COMITË VAN MINISTERS VAN DE BENELUX ECONOMISCHE UNIE TOT IN
 
 Het Comité van Ministers van de Benelux Economische Unie,
 
-Gelet op de Overeenkomst inzake de verlegging van de personencontrole naar de buitengrenzen van het Beneluxgebied, ondertekend te Brussel, op 11 april 1960,
+Gelet op de Overeenkomst inzake de verlegging van de personencontrole naar de buitengrenzen van het Benelux-gebied, ondertekend te Brussel, op 11 april 1960,
 
 Gelet op het Protocol betreffende de tenuitvoerlegging van deze Overeenkomst, ondertekend te Brussel, op
 
