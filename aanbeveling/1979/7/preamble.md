@@ -2,7 +2,7 @@
 
 jQje aanv. Basiste]ute,
 
-AANBEVELING van het Comité van Ministers van de f3eneIux Economische Unie inzake de gezondheidseisen te stellen aan personen die in de voedings-middelensector in dienst treden of bedrijvig zijn M (79) 7
+AANBEVELING van het Comité van Ministers van de f3eneIux Economische Unie inzake de gezondheidseisen te stellen aan personen die in de voedingsmiddelensector in dienst treden of bedrijvig zijn M (79) 7
 
 Het Comité van Ministers van de Benelux Economische Unie, Gelet op artikel 8 van het Unie-Verdrag,
 
