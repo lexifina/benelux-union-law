@@ -4,7 +4,7 @@ INVOERRECHTEN 94
 
 121e aanv. Basisteksten
 
-BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van Tabel I van de bijlage behorende bij het Protocol van 15 juni 1970 tot vaststelling van een Beneluxtarief van invoerrechten M (82) 14
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van Tabel I van de bijlage behorende bij het Protocol van 15 juni 1970 tot vaststelling van een Benelux-tarief van invoerrechten M (82) 14
 
 Het Comité van Ministers van de Benelux Economische Unie,
 
@@ -18,7 +18,7 @@ Heeft het volgende beslist
 
 Artikel J
 
-Tabel I van de bijlage, behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Beneluxtarief van invoerrechten, wordt vervangen door de bij deze beschikking gevoegde tabel.*)
+Tabel I van de bijlage, behorende bij het op 15 juni 1970 te Brussel ondertekende Protocol tussen België, het Groothertogdom Luxemburg en Nederland tot vaststelling van een Benelux-tarief van invoerrechten, wordt vervangen door de bij deze beschikking gevoegde tabel.*)
 
 Artikel 2
 
