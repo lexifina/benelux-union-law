@@ -1,6 +1,6 @@
 # M (1984) 11: opening text
 
-BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Beneluxtarief van invoerrechten M (84) 11
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie tot wijziging van het Benelux-tarief van invoerrechten M (84) 11
 
 Het Comité van Ministers van de Benelux Economische Unie,
 
