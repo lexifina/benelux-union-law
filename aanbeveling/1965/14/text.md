@@ -456,7 +456,7 @@ Erkenningsaanvragen voor produkten die in een der partnerlanden zijn goedgekeurd
 
 4.3.2. Produkten waarvoor nog geen klasse-ringsfiche bestaat s
 
-Zolang bedoelde fiche nog niet is opgesteld blijft de op advies van de nationale erken-ningscommissies afgegeven erkenning geldig.
+Zolang bedoelde fiche nog niet is opgesteld blijft de op advies van de nationale erkenningscommissies afgegeven erkenning geldig.
 
 4.3.3. Produkten van een nieuw type werkzame stof
 
