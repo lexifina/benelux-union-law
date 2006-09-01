@@ -66,7 +66,7 @@ Bezield door de wens:
 
 - de verdragen, de eenvormige wetten en de wljzlglngsprotocollen Inzake Benelux merken en tekeningen of modellen te vervangen door een enkel verdrag waarin zowel het merkenrecht als het tekeningen- of modeilenrecht systematisch en overzichtelijk geregeld werden;
 
-- snelle en efficiënte procedures In te voeren voor de aanpassing van de Beneluxregelgeving aan de Gemeenschapsregelgeving en reeds door de drie Hoge
+- snelle en efficiënte procedures In te voeren voor de aanpassing van de Benelux-regelgeving aan de Gemeenschapsregelgeving en reeds door de drie Hoge
 
 Verdragsluitende Partijen bekrachtigde internationale verdragen;
 
@@ -76,7 +76,7 @@ Verdragsluitende Partijen bekrachtigde internationale verdragen;
 
 - de nieuwe Organisatie dichter bij het bedrijfsleven te brengen door de bevoegdheden ervan ten volle te benutten zodat ze nieuwe taken op het gebied van de intellectuele eigendom kan vervullen en decentrale bijkantoren kan oprichten;
 
-- aan de nieuwe Organisatie, op niet-exclusieve basis, een evaluatiebevoegdheid en Initiatiefrecht toe te kennen bij de aanpassing van het Beneluxrecht inzake merken en tekeningen- of modellen;
+- aan de nieuwe Organisatie, op niet-exclusieve basis, een evaluatiebevoegdheid en Initiatiefrecht toe te kennen bij de aanpassing van het Benelux-recht inzake merken en tekeningen- of modellen;
 
 INTELLECTUELE EIGENDOM
 
@@ -148,17 +148,17 @@ a. de uitvoering van dit verdrag en het uitvoeringsreglement,
 
 b. de bevordering van de bescherming van merken en tekeningen of modellen In de
 
-Beneluxlanden;
+Benelux-landen;
 
 C. de uitvoering van aanvullende taken op andere gebieden van het recht Inzake de
 
 Intellectuele eigendom, welke de Raad van Bestuur aanwijst;
 
-d. voortdurende evaluatie en, Indien nodig, aanpassing van het Beneluxrecht Inzake merken en tekeningen of modellen. In het licht onder meer van de Internationale en communautaire ontwikkelingen.
+d. voortdurende evaluatie en, Indien nodig, aanpassing van het Benelux-recht Inzake merken en tekeningen of modellen. In het licht onder meer van de Internationale en communautaire ontwikkelingen.
 
 1. De Organisatie bezit internationale rechtspersoonlijkheid ter uitoefening van de haar toebedeelde taken.
 
-2. De Organisatie bezit nationale rechtspersoonlijkheid en heeft derhalve, op het grondgebied van de drie Beneluxlanden, de rechtsbevoegdheid die aan nationale rechtspersonen is toegekend, voor zover nodig voor de uitoefening van haar taken en voor het bereiken van haar doelstellingen, In het bijzonder de bevoegdheid om contracten te sluiten, roerende en onroerende goederen te verwerven en te vervreemden, particuliere en openbare gelden te ontvangen en uit te geven en In rechte op te treden.
+2. De Organisatie bezit nationale rechtspersoonlijkheid en heeft derhalve, op het grondgebied van de drie Benelux-landen, de rechtsbevoegdheid die aan nationale rechtspersonen is toegekend, voor zover nodig voor de uitoefening van haar taken en voor het bereiken van haar doelstellingen, In het bijzonder de bevoegdheid om contracten te sluiten, roerende en onroerende goederen te verwerven en te vervreemden, particuliere en openbare gelden te ontvangen en uit te geven en In rechte op te treden.
 
 3. De Directeur-Generaal van het Bureau, hierna te noemen de Directeur-Generaal",
 
@@ -262,7 +262,7 @@ Het Benelux-Gerechtshof als bedoeld In artikel 1 van het Verdrag betreffende de 
 
 Artikel 1.16 Toecassina
 
-De toepassing van dit verdrag Is beperkt tot het grondgebied va n het Koninkrijk België, het Groothertogdom Luxemburg en het Koninkrijk der Nederlanden In Europa, hierna te noemen 'het Beneluxgebied'.
+De toepassing van dit verdrag Is beperkt tot het grondgebied va n het Koninkrijk België, het Groothertogdom Luxemburg en het Koninkrijk der Nederlanden In Europa, hierna te noemen 'het Benelux-gebied'.
 
 INTLECTUE EIGENDOM
 
@@ -276,7 +276,7 @@ Hoofdstuk 1. IndivIduels merken
 
 3. Onverminderd de bepalingen van het gemene recht, kan een geslachtsnaam als merk dienen.
 
-Onverminderd het uit het Verdrag van Parijs of het TRIPS verdrag voortvloeiende recht van voorTang, wordt het uitsluitend recht op een merk verkregen door de Inschrijving van het merk, waarvan het depot la verricht binnen het Beneluxgebied (Benelux-depot) of voortvloeiend uit een Inschrijving bij het Internationaal Bureau (internationaal depot).
+Onverminderd het uit het Verdrag van Parijs of het TRIPS verdrag voortvloeiende recht van voorTang, wordt het uitsluitend recht op een merk verkregen door de Inschrijving van het merk, waarvan het depot la verricht binnen het Benelux-gebied (Benelux-depot) of voortvloeiend uit een Inschrijving bij het Internationaal Bureau (internationaal depot).
 
 Bij de beoordeling van de rangorde van het depot wordt rekening gehouden met de op het tijdstip van het depot bestaande en ten tijde van het geding gehandhaafde rechten op:
 
@@ -284,7 +284,7 @@ e. gelijke, voor dezelfde waren of diensten gedeponeerde merken;
 
 b. gelijke of overeenstemmende, voor dezelfde of soortgelijke waren of diensten gedeponeerde merken. Indien bij het publiek verwarring, inhoudende de mogelijkheid van associatie met het oudere merk, kan ontstaan;
 
-c.overeensternmende, voor niet-soortgelijke waren of diensten gedeponeerde merken, die bekendheid In het Beneluxgebied genieten, Indien door het gebruik, zonder geldige reden, van het jongere merk ongerechtvaardigd voordeel wordt getrokken uit of afbreuk wordt gedaan aan het onderscheidend vermogen of de reputatie van het oudere merk. elTaLEcTuaE EIGENDOM
+c.overeensternmende, voor niet-soortgelijke waren of diensten gedeponeerde merken, die bekendheid In het Benelux-gebied genieten, Indien door het gebruik, zonder geldige reden, van het jongere merk ongerechtvaardigd voordeel wordt getrokken uit of afbreuk wordt gedaan aan het onderscheidend vermogen of de reputatie van het oudere merk. elTaLEcTuaE EIGENDOM
 
 1 2006-1
 
@@ -292,7 +292,7 @@ c.overeensternmende, voor niet-soortgelijke waren of diensten gedeponeerde merke
 
 Er wordt geen recht op een merk verkregen door
 
-a. de Inschrijving van een merk dat, ongeacht het gebruik dat er van wordt gemaakt, In strijd is met de goede zeden of de openbare orde van één van de Beneluxlanden, of tan aanzien waarvan artikel Oter van het Verdrag van Parijs In weigering of nietigverklaring voorziet
+a. de Inschrijving van een merk dat, ongeacht het gebruik dat er van wordt gemaakt, In strijd is met de goede zeden of de openbare orde van één van de Benelux-landen, of tan aanzien waarvan artikel Oter van het Verdrag van Parijs In weigering of nietigverklaring voorziet
 
 b. de Inschrijving van een merk dat tot misleiding van het publiek kan leiden, bijvoorbeeld ten aanzien van aard, hoedanigheid of plaats van herkomst van de waren of diensten;
 
@@ -304,9 +304,9 @@ e. de Inschrijving van een merk dat verwarring kan stichten met een algemeen bek
 
 f. de Inschrijving van een merk, waarvan het depot te kwader trouw Is verricht, met name:
 
-1'. het depot dat wordt verricht terwijl de deposant weet of behoort te weten, dat een derde binnen de laatste drie jaren In het Beneluxgebied een overeenstemmend merk voor soortgelijke waren of diensten te goeder trouw en op normale wijze heeft gebruikt, en die derde zijn toestemming niet heeft verleend;
+1'. het depot dat wordt verricht terwijl de deposant weet of behoort te weten, dat een derde binnen de laatste drie jaren In het Benelux-gebied een overeenstemmend merk voor soortgelijke waren of diensten te goeder trouw en op normale wijze heeft gebruikt, en die derde zijn toestemming niet heeft verleend;
 
-2'. het depot dat wordt verricht terwijl de deposant op grond van zijn rechtstreekse betrekking tot een derde weet, dat die derde binnen de laatste drie jaren bulten het Beneluxgebied een overeenstemmend merk voor soortgelijke waren of diensten te goeder trouw en op normale wijze heeft gebruikt, tenzij die derde zijn toestemming heeft verleend, of bedoelde wetenschap eerst is verkregen nadat de deposant een begin had gemaakt met het gebruik van het merk binnen het Beneluxgebied;
+2'. het depot dat wordt verricht terwijl de deposant op grond van zijn rechtstreekse betrekking tot een derde weet, dat die derde binnen de laatste drie jaren bulten het Benelux-gebied een overeenstemmend merk voor soortgelijke waren of diensten te goeder trouw en op normale wijze heeft gebruikt, tenzij die derde zijn toestemming heeft verleend, of bedoelde wetenschap eerst is verkregen nadat de deposant een begin had gemaakt met het gebruik van het merk binnen het Benelux-gebied;
 
 g. de Inschrijving van merken voor wijnen die geografische aanduidingen ter benoeming van wijnen bevatten dan wel uit zulke aanduidingen bestaan, of de Inschrijving van merken voor spiritualiën die geografische aanduidingen ter benoeming van spiritualièn bevatten dan wel uit zulke aanduidingen bestaan, met betrekking tot wijnen of spiritualiën die niet deze oorsprong hebben, tenzij het depot dat heeft geleid tot deze Inschrijving te goeder trouw is verricht voor 1januari 2000 of voordat de desbetreffende geografische aanduiding in het land van oorsprong of de Gemeenschap is beschermd. 158 miv. P5ak / 2OO61
 
@@ -342,7 +342,7 @@ Artikel 2.8 InachriMna
 
 2. De deposant kan, Indien aan alle In artikel 2.5 bedoelde vereisten Is voldaan, het Bureau verzoeken, overeenkomstig de bepalingen van het uitvoeringsreglement, om onverwijld tot inschrijving van het depot over te gaan. Op de aldus Ingeschreven merken zijn de artikelen 2.11. 2.12, 2.14, 2.16 en 2.17 van toepassing, met dien verstande dat het Bureau bevoegd Is tot de doorhaling van de Inschrijving te besluiten en de merkhouder in beroep ken verzoeken om handhaving van de Inschrijving.
 
-1. De Inschrijving van een merk, waarvan het depot Is verricht binnen het Beneluxgebied (Benelux-depot), heeft een geldigheidsduur van 10 jaren, te rekenen vanaf de datum van depot
+1. De Inschrijving van een merk, waarvan het depot Is verricht binnen het Benelux-gebied (Benelux-depot), heeft een geldigheidsduur van 10 jaren, te rekenen vanaf de datum van depot
 
 2. Het tekén waaruit het merk bestaat mag niet worden gewijzigd, noch gedurende de Inschrijving noch ter gelegenheid van de vernieuwing daarvan.
 
@@ -362,7 +362,7 @@ Ie het Bureau de merkhouder schriftelijk aan de datum van dat verstrijken.
 
 1. De Internationale depots van merken geschieden volgens de bepalingen van de Overeenkomst van Madrid en het Protocol van Madrid. De nationale rechten, bedoeld In artikel 8, onder (1), van de Overeenkomst van Madrid en het Protocol van Madrid, alsmede de rechten bedoeld hi artikel 8, onder 7 (e), van het Protocol van Madrid, worden bij uitvoeringsreglement bepaald.
 
-2. Onverminderd de toepassing van de artikelen 2.13 en 2.18 schrijft het Bureau de internationale depots In ten aanzien waarvan Is verzocht de bescherming uit te strekken tot het Beneluxgebied.
+2. Onverminderd de toepassing van de artikelen 2.13 en 2.18 schrijft het Bureau de internationale depots In ten aanzien waarvan Is verzocht de bescherming uit te strekken tot het Benelux-gebied.
 
 3. De deposant kan het Bureau verzoeken, overeenkomstig de bepalingen van het uitvoeringsreglement, om onverwijld tot Inschrijving over te gaan. Op de aldus ingeschreven merken zijn de artikelen 2.11, 2.12. 2.14, 2.16 en 2.17 van toepassing, met dien verstande dat het Bureau bevoegd Is tot de doodialing van de Inschrijving te besluiten, en de merkhouder In beroep kan verzoeken om handhaving van de
 
@@ -404,7 +404,7 @@ Van de weigering geeft het Bureau onder opgave van redenen onverwijld schrifteli
 
 2. In het kader van deze procedure kan het Bureau vertegenwoordigd worden door een daartoe aangewezen personeelslid.
 
-3. Het territorlaal bevoegde hof wordt bepaald door het bij het depot vermelde adres van de deposant of zijn gemachtigde dan wel het bij het depot opgegeven correspondentieadres. Indien noch de deposant, noch diens gemachtigde een adres of een correspondentieadres binnen het Beneluxgebied heeft, dan is het bevoegde hof het hof dat gekozen wordt door de deposant.
+3. Het territorlaal bevoegde hof wordt bepaald door het bij het depot vermelde adres van de deposant of zijn gemachtigde dan wel het bij het depot opgegeven correspondentieadres. Indien noch de deposant, noch diens gemachtigde een adres of een correspondentieadres binnen het Benelux-gebied heeft, dan is het bevoegde hof het hof dat gekozen wordt door de deposant.
 
 4. Tegen de beslissing van de appèlrechter staat voorziening In cassatie open, deze heeft opschortende werking.
 
@@ -412,7 +412,7 @@ Van de weigering geeft het Bureau onder opgave van redenen onverwijld schrifteli
 
 2. Het Bureau geeft van zijn voornemen de inschrijving te weigeren, onder opgave van redenen, zo spoedig mogelijk schriftelijk kennis aan het Internationaal Bureau door middel van een voorlopige gehele of gedeeltelijke weigering van bescherming van het merk en stelt de deposant daarbij in de gelegenheid hierop te antwoorden overeenkomstig het bepaalde bij uitvoeringsreglement. Artikel 2.11, lid 4, is van overeenkomstige toepassing.
 
-3. Artikel 2.12 is van overeenkomstige toepassing, met dien verstande dat het terrttorfaal bevoegde hof wordt bepaald door het adres van de gemachtlgde of door het correspondentieadres. Indien geen van belde adressen zich binnen het Beneluxgebied bevindt dan Is het bevoegde hof het hof dat gekozen wordt door de deposant.
+3. Artikel 2.12 is van overeenkomstige toepassing, met dien verstande dat het terrttorfaal bevoegde hof wordt bepaald door het adres van de gemachtlgde of door het correspondentieadres. Indien geen van belde adressen zich binnen het Benelux-gebied bevindt dan Is het bevoegde hof het hof dat gekozen wordt door de deposant.
 
 4. Van de beslissing waartegen geen beroep meer openstaat geeft het Bureau schriftelijk, onder opgave van redenen, onverwijld kennis aan het Internationaal Bureau.
 
@@ -444,7 +444,7 @@ b. verwarring kan stichten met zijn algemeen bekend merk In de zin van artikel O
 
 a. een In het register bij het Bureau ingeschreven gemachtigde;
 
-b. een advocaat die is Ingeschreven op het tableau van de rechtbank of van de orde of op de lijst van stagiaires van een binnen het Beneluxgebied gelegen balie;
+b. een advocaat die is Ingeschreven op het tableau van de rechtbank of van de orde of op de lijst van stagiaires van een binnen het Benelux-gebied gelegen balie;
 
 158* aow. &Wstd~ [1] 2006-1
 
@@ -490,7 +490,7 @@ Pkli'
 
 1. Binnen twee maanden nadat over de oppositie uitspraak Is gedaan overeenkomstig artikel 2.18, lid 4, kunnen partijen zich bij verzoekschrift wenden tot het Hof va n Beroep te Brussel, het Gerechtshof te 'a-Gravenhage of het Cour d'appel te Luxemburg teneinde een bevel tot vernietiging va n de beslissing van het Bureau te verkrijgen.
 
-2. Het terrltorlaal bevoegde hof wordt bepaald door het adres va n de oorspronkelijke verweerder, het adres van zijn gemachtigde dan wel het bij het depot opgegeven correspondentieadres. Indien geen van die adressen in het Beneluxgebied gelegen is, wordt het territoriaal bevoegde hof bepaald door het adres va n de opposant of zijn gemachtigde. Indien noch de opposant noch diens gemachtigde een adres of correspondentieadres binnen het Beneluxgebied hebben, dan Is het bevoegde hof het hof dat gekozen Is door de partij die het beroep instelt.
+2. Het terrltorlaal bevoegde hof wordt bepaald door het adres va n de oorspronkelijke verweerder, het adres van zijn gemachtigde dan wel het bij het depot opgegeven correspondentieadres. Indien geen van die adressen in het Benelux-gebied gelegen is, wordt het territoriaal bevoegde hof bepaald door het adres va n de opposant of zijn gemachtigde. Indien noch de opposant noch diens gemachtigde een adres of correspondentieadres binnen het Benelux-gebied hebben, dan Is het bevoegde hof het hof dat gekozen Is door de partij die het beroep instelt.
 
 3. Tegen de beslissing van de appèlrechter staat voorziening in cassatie open, deze heeft opschortende werking.
 
@@ -498,7 +498,7 @@ INTaLEc1uftE EIGENDOM 17
 
 15V ewv. Ba~kom I 200e-1
 
-1. Tegen een Internationaal depot waarvan is verzocht de bescherming uit te strekken tot het Beneluxgebied kan binnen een termijn van twee maanden, te rekenen vanaf de eerste dag van de maand volgende op de publicatie door het Internationaal Bureau, oppositie worden ingesteld bij het Bureau. De artikelen 2.14 en 2.16 zijn van overeenkomstige toepassing.
+1. Tegen een Internationaal depot waarvan is verzocht de bescherming uit te strekken tot het Benelux-gebied kan binnen een termijn van twee maanden, te rekenen vanaf de eerste dag van de maand volgende op de publicatie door het Internationaal Bureau, oppositie worden ingesteld bij het Bureau. De artikelen 2.14 en 2.16 zijn van overeenkomstige toepassing.
 
 2. Het Bureau geeft onverwijld schriftelijk kennis aan het Internationaal Bureau van de Ingediende oppositie onder vermelding van het bepaalde in de artikelen 2.14 tot en met 2.17 evenals de daarop betrekking hebbende bepalingen uit het uftvoeringsreglement.
 
@@ -518,7 +518,7 @@ b. wanneer dat teken gelijk is aan of overeenstemt met het merk en in het econom
 
 15V siv. Badste~ 12006-1
 
-c. wanneer dat teken gelijk Is aan of overeenstemt met het merk en In het economisch verkeer gebruikt wordt voor waren of diensten, die niet soortgelijk 4n aan die waaivoor het merk Ie Ingeschreven, in dien dit merk bekend Is binnen het Beneluxgebied en door het gebruik, zonder g&dlge reden, van het teken ongerechtvaardigd voordeel wordt getrokken uit of afbreuk wordt gedaan aan het onderscheidend vermogen of de reputatie van het merk;
+c. wanneer dat teken gelijk Is aan of overeenstemt met het merk en In het economisch verkeer gebruikt wordt voor waren of diensten, die niet soortgelijk 4n aan die waaivoor het merk Ie Ingeschreven, in dien dit merk bekend Is binnen het Benelux-gebied en door het gebruik, zonder g&dlge reden, van het teken ongerechtvaardigd voordeel wordt getrokken uit of afbreuk wordt gedaan aan het onderscheidend vermogen of de reputatie van het merk;
 
 wanneer dat teken gebruikt wordt anders dan ter onderscheiding van waren of diensten. Indien door gebruik, zonder geldige reden, van dat teken ongerechtvaardigd voordeel wordt getrokken uit of afbreuk wordt gedaan aan het onderscheidend vermogen of de reputatie van het merk.
 
@@ -534,7 +534,7 @@ d. het gebruik van het teken In stukken voor zakelijk gebruik en In de reclame.
 
 3. Met de voor de Inschrijving der merken toegepaste rangschikking in klassen conform de Overeenkomst van Nice wordt geen rekening gehouden bij de beoordeling van de eoortgelljkheld der waren of diensten.
 
-4. Het uitsluitend recht op een merk luldende In één der nationale of streektalen van het Beneluxgebied, strekt zich va n rechtswege uit over zijn vertaling In een andere dezer talen. De beoordeling van de overeenstemming voortvloeiende uit vertalingen In een of meer aan het genoemde gebied vreemde talen geschiedt door de rechter.
+4. Het uitsluitend recht op een merk luldende In één der nationale of streektalen van het Benelux-gebied, strekt zich va n rechtswege uit over zijn vertaling In een andere dezer talen. De beoordeling van de overeenstemming voortvloeiende uit vertalingen In een of meer aan het genoemde gebied vreemde talen geschiedt door de rechter.
 
 Artikel 2.21 Schadevercoedlno en andere vorderinoen
 
@@ -584,9 +584,9 @@ Hoofdstuk t Doorhaling, verval en nistIghsld
 
 2. Indien evenwel een licentie is ingeschreven, kan doorhaling van de inschrijving van het merk alleen worden verricht op gezamenlijk verzoek van de merkhouder en de licentiehouder. Het In de vorige voizin bepaalde Is van overeenkomstige toepassing in het geval een pandrecht of beslag Is Ingeschreven.
 
-3. De doorhaling geldt voor het gehele Beneluxgebied.
+3. De doorhaling geldt voor het gehele Benelux-gebied.
 
-4. Een tot een deel van het Beneluxgebied beperkte afstand van de uit een internationaal depot voortvloeiende bescherming geldt voor het gehele gebied. niettegenstaande enige door de houder afgelegde verklaring van het tegendeel.
+4. Een tot een deel van het Benelux-gebied beperkte afstand van de uit een internationaal depot voortvloeiende bescherming geldt voor het gehele gebied. niettegenstaande enige door de houder afgelegde verklaring van het tegendeel.
 
 5. De vrijwillige doorhaling kan tot één of meer van de waren of diensten waarvoor het merk Is ingeschreven, worden beperkt
 
@@ -600,11 +600,11 @@ a. door de vrijwillige doorhaling of het verstrijken van de geldigheidsduur van 
 
 b. door de doorhaling of het verstrijken van de geldigheidsduur van de internationale
 
-Inschrijving of door afstand van de bescherming In het Beneluxgebied, of overeenkomstig het In artikel 6 van de Overeenkomst en het Protocol van Madrid bepaalde, door het telt dat het merk geen wettelijke bescherming meer geniet In het land van oorsprong.
+Inschrijving of door afstand van de bescherming In het Benelux-gebied, of overeenkomstig het In artikel 6 van de Overeenkomst en het Protocol van Madrid bepaalde, door het telt dat het merk geen wettelijke bescherming meer geniet In het land van oorsprong.
 
 2. Het recht op een merk wordt binnen de in artikel 2.27 gestelde grenzen, vervallen verklaard voor zover na de datum van Inschrijving:
 
-a. gedurende een ononderbroken tijdvak va n vijf jaren zonder geldige reden geen normaal gebruik van het merk Is gemaakt binnen het Beneluxgebied voor de waren of diensten waarvoor het merk Is ingeschreven; In een geding kan de rechter de merkhouder geheel of gedeeltelijk met het bewijs van het gebruik belasten;
+a. gedurende een ononderbroken tijdvak va n vijf jaren zonder geldige reden geen normaal gebruik van het merk Is gemaakt binnen het Benelux-gebied voor de waren of diensten waarvoor het merk Is ingeschreven; In een geding kan de rechter de merkhouder geheel of gedeeltelijk met het bewijs van het gebruik belasten;
 
 b. het merk door toedoen of nalaten van de merkhouder tot de In de handel gebruikelijke benaming Is geworden van een waar of dienst waarvoor het Is
 
@@ -676,7 +676,7 @@ Hoofdstuk T. Overgang, licentie en anders rechten
 
 a. de overdracht onder leverden die niet schriftelijk Is vastgelegd;
 
-b. de overdracht of andere overgang die niet op het gehele Beneluxgebied betrekking heeft
+b. de overdracht of andere overgang die niet op het gehele Benelux-gebied betrekking heeft
 
 1. Hetmerkkanvoorwerp vaneenllcenllezljnvooralleofeendeelvandewarenof diensten waarvoor het Is gedeponeerd of Ingeschreven.
 
@@ -766,7 +766,7 @@ Artikel 2.48 Anclënnitelt
 
 Artikel 2.3 en artikel 2.28, lid 3, sub a, zijn eveneens van toepassing op
 
-Gemeenschapsmerken, waarvoor overeenkomstig de Gemeenschapemerkenverordening op geldige wijze de anciënniteft voor het Beneluxgebied wordt ingeroepen, ook al Is de aan de anciënnitalt ten grondslag liggende Be~- of Internationale Inschrijving vrijwillig doorgehaald of de geldigheidsduur daarvan verstreken.
+Gemeenschapsmerken, waarvoor overeenkomstig de Gemeenschapemerkenverordening op geldige wijze de anciënniteft voor het Benelux-gebied wordt ingeroepen, ook al Is de aan de anciënnitalt ten grondslag liggende Be~- of Internationale Inschrijving vrijwillig doorgehaald of de geldigheidsduur daarvan verstreken.
 
 Indien voor een Gemeenachapsmeili de ancl8nnitelt van een ouder merkrecht wordt Ingeroepen, kan de nietigheid of het verval van dat ouder recht worden Ingeroepen, zelfs Indien dat recht reeds Is vervallen door de vrijwillige doorhaling of het verstrijken van de geldigheidsduur van de Inschrijving.
 
@@ -828,7 +828,7 @@ b. voor zover deze zichtbare kenmerken va n het onderdeel ais zodanig aan de voo
 
 Artikel 3.5 Verkrlkilna van het recht
 
-1. Onverminderd het recht van voorrang wordt het uitsluitend recht op een tekening of model verkregen door de inschrijving van het depot, ver,icht binnen het Beneluxgebied bij het Bureau (Benelux-depot), of verricht bij het internationaal Bureau (internationaal depot).
+1. Onverminderd het recht van voorrang wordt het uitsluitend recht op een tekening of model verkregen door de inschrijving van het depot, ver,icht binnen het Benelux-gebied bij het Bureau (Benelux-depot), of verricht bij het internationaal Bureau (internationaal depot).
 
 2. Indien bij samenloop van depots het eerste depot niet wordt gevolgd door de publicatie ais bedoeld In artikel 3.11, lid 2, van dit verdrag of in artikel 6, onder 3 van de Overeenkomst van 's-Gi-avenhage, verkrijgt het latere depot de rang van eerste depot.
 
@@ -842,7 +842,7 @@ C. In de tekening of het model gebruik gemaakt wordt va n een reeds bestaand aut
 
 d. de tekening of het model oneigenlijk gebruik vormt va n een van de in artikel 6ter van het Verdrag van Parijs genoemde zaken;
 
-e. de tekening of het model in strijd Is met de goede zeden of de openbare orde van één der Beneluxlanden;
+e. de tekening of het model in strijd Is met de goede zeden of de openbare orde van één der Benelux-landen;
 
 L de kenmerkende eigenschappen va n de tekening of hel model onvoldoende uit het depot blijken.
 
@@ -850,9 +850,9 @@ INTELECTUE EIGENDOM 32
 
 15V unv. "Mam~ [1] 2006-1
 
-Binnen een termijn van vijf jaren, te rekenen vanaf de datum van publicatie van de Inschrijving van het depot. ken de ontwerper van de tekening of het model, dan wel degene die volgens artikel 3.8 als ontwerper wordt beschouwd, het recht op het Benelux-depot of de voor het Beneluxgebied uit het Internationaal depot van die tekening of dat model voortvloeiende rechten opeisen, indien het depot zonder zijn toestemming door een derde Is verricht; om dezelfde redenen kan hij te allen tijde de nieligheld Inroepen van de Inschrijving van dat depot of van die rechten. 0e vordering tot opelslng moet bij het Bureau worden ingeschreven op verzoek van de elser, met Inachtneming van de bij uitvoeringsreglement gestelde vormverelsten en tegen betaling van de verschuldigd. rechten.
+Binnen een termijn van vijf jaren, te rekenen vanaf de datum van publicatie van de Inschrijving van het depot. ken de ontwerper van de tekening of het model, dan wel degene die volgens artikel 3.8 als ontwerper wordt beschouwd, het recht op het Benelux-depot of de voor het Benelux-gebied uit het Internationaal depot van die tekening of dat model voortvloeiende rechten opeisen, indien het depot zonder zijn toestemming door een derde Is verricht; om dezelfde redenen kan hij te allen tijde de nieligheld Inroepen van de Inschrijving van dat depot of van die rechten. 0e vordering tot opelslng moet bij het Bureau worden ingeschreven op verzoek van de elser, met Inachtneming van de bij uitvoeringsreglement gestelde vormverelsten en tegen betaling van de verschuldigd. rechten.
 
-2. Indien de In lid I bedoelde deposant gehele of gedeeltelijke doorhaltng heeft verzocht van de Inschrijving van het Benelux-depot of afstand heeft gedaan van de rechten. die voor het Beneluxgebied uit het Internationaal depot voortvloeien, heeft deze doorhaling of afstand geen werking ton aanzien van do ontwerper of van degene die volgens artikel 3.8 als ontwerper wordt beschouwd onder voorbehoud van lid 3, mits het depot werd opge8ist binnen één jaar na de datum van publicatie van de doorhaling of afstand en 6r het verstrijken van de In lid I genoemde termijn van vijf jaren.
+2. Indien de In lid I bedoelde deposant gehele of gedeeltelijke doorhaltng heeft verzocht van de Inschrijving van het Benelux-depot of afstand heeft gedaan van de rechten. die voor het Benelux-gebied uit het Internationaal depot voortvloeien, heeft deze doorhaling of afstand geen werking ton aanzien van do ontwerper of van degene die volgens artikel 3.8 als ontwerper wordt beschouwd onder voorbehoud van lid 3, mits het depot werd opge8ist binnen één jaar na de datum van publicatie van de doorhaling of afstand en 6r het verstrijken van de In lid I genoemde termijn van vijf jaren.
 
 3. lndlenlnhettijdvakgelegentussendedoorhallngofafstandbedoeldlnlld2,ende Inschrijving van de vordering tot opelsing, een derde te goeder trouw een voortbrengsel heeft geöxplolteerd dat hetzelfde uiterlijk vertoont, wordt dit voortbrengsel als rechtmatig In het verkeer gebracht beschouwd.
 
@@ -878,7 +878,7 @@ Het Benelux-depot van tekeningen of modellen geschiedt hetzij bij de nationale d
 
 2. Het ontbreken van een dergelijk beroep doet het recht van voorrang vervallen.
 
-1. Het Sureau schrijft onverwijld de Benelux-depots In, evenals de Internationale depots die gepubliceerd zijn in het'Bulletin International des dessins ou modèles - International Design Gazette tan aanzien waarvan de deposanten verzocht hebben dat zij hun werking zullen uitstrekken over het Beneluxgebied.
+1. Het Sureau schrijft onverwijld de Benelux-depots In, evenals de Internationale depots die gepubliceerd zijn in het'Bulletin International des dessins ou modèles - International Design Gazette tan aanzien waarvan de deposanten verzocht hebben dat zij hun werking zullen uitstrekken over het Benelux-gebied.
 
 INTELLECTUELE EIGENDOM
 
@@ -968,9 +968,9 @@ c. handelingen bestaande In reproductie ter Illustratie of ten behoeve van onder
 
 2. Het uitsluitend recht op een tekening of model houdt evenmin het recht in zich te verzetten tegen:
 
-a. de uitrusting van In een ander land geregistreerde vaartuigen en luchtvaartuigen die zich tijdelijk binnen het Beneluxgebied bevinden;
+a. de uitrusting van In een ander land geregistreerde vaartuigen en luchtvaartuigen die zich tijdelijk binnen het Benelux-gebied bevinden;
 
-b. de Invoer in het Beneluxgebied van vervangingsonderdelen en toebehoren ter reparatie van dergelijke vervoermiddelen;
+b. de Invoer in het Benelux-gebied van vervangingsonderdelen en toebehoren ter reparatie van dergelijke vervoermiddelen;
 
 c. reparaties aan dergelijke vervoermiddelen.
 
@@ -978,9 +978,9 @@ c. reparaties aan dergelijke vervoermiddelen.
 
 4. Het uitsluitend recht op een tekening of model houdt niet In het recht zich te verzetten tegen de in artikel 3.16 bedoelde handelingen die betrekking hebben op voortbrengselen die In één der lidstaten van de Europese Gemeenschap of van de Europese Economische Ruimte in het verkeer zijn gebracht door de houder of met diens toestemming, of tegen handelingen als bedoeld In artikel 3.20.
 
-5. De vorderingen kunnen geen betrekking hebben op voortbrengselen die vôÖr de datum van het depot In het Beneluxgebied In het verkeer werden gebracht.
+5. De vorderingen kunnen geen betrekking hebben op voortbrengselen die vôÖr de datum van het depot In het Benelux-gebied In het verkeer werden gebracht.
 
-1. Een recht van voorgebrulk wordt toegekend aan de derde die, vôôr de datum van het depot van een tekening of model of vÖÖr de datum van voorrang, binnen het Beneluxgebied voortbrengselen heeft vervaardigd die hetzelfde uiterlijk vertonen als de gedeponeerde tekening of het gedeponeerde model, dan wel bij de geïnformeerde gebruiker geen andere algemene indruk wekken.
+1. Een recht van voorgebrulk wordt toegekend aan de derde die, vôôr de datum van het depot van een tekening of model of vÖÖr de datum van voorrang, binnen het Benelux-gebied voortbrengselen heeft vervaardigd die hetzelfde uiterlijk vertonen als de gedeponeerde tekening of het gedeponeerde model, dan wel bij de geïnformeerde gebruiker geen andere algemene indruk wekken.
 
 INTaLEcTuaE EIGENDOM 38
 
@@ -1004,17 +1004,17 @@ ArtIkel 3.21 Doarhallna os verzoek
 
 3. Indien een licentie Is Ingeschreven kan de doorhaling van de inschrijving van de tekening of het model slechts worden verricht op gezamenlijk verzoek van de houder van de Inschrijving en de ticentiehouder. Het In de vorige volzin bepaalde is van overeenkomstlge toepassing In het geval een pandrecht of een beslag Is Ingeschreven.
 
-4. De doorhaling geldt voor het gehele Beneluxgebied ondanks andereluldende verklaring.
+4. De doorhaling geldt voor het gehele Benelux-gebied ondanks andereluldende verklaring.
 
 De In dit artikel opgenomen bepalingen gelden eveneens ten aanzien van de afstand 5.
 
-van de bescherming die voor het Beneluxgebied uit een internationaal depot voortvloelt 15V w. Baslstmliutejnl 2006-1
+van de bescherming die voor het Benelux-gebied uit een internationaal depot voortvloelt 15V w. Baslstmliutejnl 2006-1
 
 Behoudens het bepaalde In artikel 3.7, lid 2, vervalt het uitsluitend recht op een tekening of modal:
 
 a. door vrijwillige doorhaling of door het verstrijken van de geldigheidsduur van de Inschrijving van het Benelux-depot
 
-b. door het verstrijken van de geldigheidsduur van de Inschrijving van het Internationaal depot of door afstand van rechten, die voor het Beneluxgebied uit het Internationaal depot voortvloeien of door ambtshalve doorhaling van het Internationaal depot, bedoeld In artikel 6, vierde lid, onder c, van de Overeenkomst van 's-Gravenhage.
+b. door het verstrijken van de geldigheidsduur van de Inschrijving van het Internationaal depot of door afstand van rechten, die voor het Benelux-gebied uit het Internationaal depot voortvloeien of door ambtshalve doorhaling van het Internationaal depot, bedoeld In artikel 6, vierde lid, onder c, van de Overeenkomst van 's-Gravenhage.
 
 1. Iedere belanghebbende met Inbegrip van het Openbaar Ministerie kan de nietigheid Inroepen van de lnsctuijVing van een tekening of model Indien:
 
@@ -1028,7 +1028,7 @@ d. door die Inschrijving krachtens artikel 3.6, sub e of f, geen recht op een te
 
 2. Enkel de deposant of houder van een uitsluitend recht op een tekening of model dat voortvioelt uit een Inschrijving van een Gemeenschapsmodel, een Benelux-inschrijving, of een Internationaal depot, kan de nietigheid Inroepen van de Inschrijving van een met zijn recht strijdig jonger depot va n een tekening of model, Indien krachtens artikel 3.6, sub a, door de Inschrijving geen recht op de tekening of het model wordt verkregen.
 
-3. Enkel de houder van een ouder merkrecht of de houder van een ouder auteursrecht kan de nietigheid van de Inschrijving van het Benelux-depot of de voor het Beneluxgebied uit het Internationaal depot va n die tekening of dat model voortvloeiende rechten Inroepen, Indien krachtens artikel 3.6, sub b, respectievelijk sub c, geen recht op de tekening of het model wordt verkregen.
+3. Enkel de houder van een ouder merkrecht of de houder van een ouder auteursrecht kan de nietigheid van de Inschrijving van het Benelux-depot of de voor het Benelux-gebied uit het Internationaal depot va n die tekening of dat model voortvloeiende rechten Inroepen, Indien krachtens artikel 3.6, sub b, respectievelijk sub c, geen recht op de tekening of het model wordt verkregen.
 
 4. Enkel de belanghebbende kan de nietigheid van de inschrijving van de tekening of het model Inroepen, Indien krachtens artikel 3.6, sub d. geen recht op de tekening of het model wordt verkregen.
 
@@ -1056,7 +1056,7 @@ Hoofdstuk 5. Overgang, licentie en ander, rechten
 
 e. overdrachten onder levenden, die niet schriftelijk zijn vastgelegd;
 
-b. overdrachten of andere overgangen, die niet op het gehele Beneluxgebied betrekking hebben.
+b. overdrachten of andere overgangen, die niet op het gehele Benelux-gebied betrekking hebben.
 
 lar siv. B"Iwmn 1200&1
 
@@ -1154,7 +1154,7 @@ Ie
 
 2. Indien de hierboven gegeven regelen niet toereikend zijn ter bepaling van de territoriale bevoegdheid, kan de eiser de zaak bij de rechter van zijn woon- of verblijfplaats of.
 
-Indien hij geen woon. of verblijfplaats binnen het Beneluxgebied heeft, naar keuze bij de rechter te Brussel. te 's-Gravenhage of te Luxemburg aanhangig maken.
+Indien hij geen woon. of verblijfplaats binnen het Benelux-gebied heeft, naar keuze bij de rechter te Brussel. te 's-Gravenhage of te Luxemburg aanhangig maken.
 
 3. De rechters passen de In lid 1 en 2 gegeven regelen ambtshalve toe en stellen hun bevoegdheid uitdrukkelijk vast
 
@@ -1166,9 +1166,9 @@ Hoofdstuk 4. Overig. bepalingen
 
 MIkol 4.7 Rechtstreekse werkino
 
-Onderdanen van Beneluxlanden, alsmede onderdanen van landen welke geen deel uitmaken van de door het Verdrag van Parijs opgerichte Unie, die woonplaats hebben In het
+Onderdanen van Benelux-landen, alsmede onderdanen van landen welke geen deel uitmaken van de door het Verdrag van Parijs opgerichte Unie, die woonplaats hebben In het
 
-Beneluxgebied of aldaar een daadwerkelijke en wezenlijke nljverheids- of handelsonderneming hebben, kunnen Ingevolge dit verdrag, voor dit gehele gebied, de toepassing te hunnen voordele Inroepen van de bepalingen van het Verdrag van Parijs, van de Overeenkomst en het Protocol van Madrid, van de Overeenkomst van 's-Gravenhage en het TRIPS verdrag.
+Benelux-gebied of aldaar een daadwerkelijke en wezenlijke nljverheids- of handelsonderneming hebben, kunnen Ingevolge dit verdrag, voor dit gehele gebied, de toepassing te hunnen voordele Inroepen van de bepalingen van het Verdrag van Parijs, van de Overeenkomst en het Protocol van Madrid, van de Overeenkomst van 's-Gravenhage en het TRIPS verdrag.
 
 15V aan,. 8kst,u / 2006.1
 
