@@ -1694,273 +1694,171 @@ Titel Vi bevat de siolbepalingen. De bekrachtiging van het verdrag wordt geregel
 
 0
 
-INTELLEcTuaE EIGENDOM to 158' aw. Baeletekstan/ 2006i
+Bijiage 1: Transponeringstabe!
 
-Bijlag. 1: Transpon.rtngstabl
+22 3d 1 BMW
 
-BMViBTIØM vw~
+De verwijzing naar het recht van voorrang voortviceiend uit het Verdrag van
 
-TITEL il
+Mehr race achvant Deze is overbodig eangezien dit rechtstreeks voortvicelt
 
-2.1 IIdlen2 1 w
+6 lidt,3en4
 
-8d3 28MW 2.2 3UdIBMW
+2.7 id 2
 
-D. ven.$dng n1 het 'echt van v000ang vvo,MoMnd UI het Ve'*ag van Ateid1a gaadWegt Deze la ovarbodig aangWen dit redetsfreeka voorMoatS ad het Vw*ag van Fteijs.
+2.9
 
-2.3 3 0d2BMW 2.4 4 BMW 2.5 GA &W
+2.10 fid 1
 
-.
+De huidige artikelen 7, 8 en 8bis BMW 2ijn, waar het de bepalingen inzake internationale merken betreft, verdeeld over de artikelen 2.10 {inschrijving),
 
-2.6 IIdl,3en4 608MW lid 2 39. laat,te voizin, BMW
+6bis BMW
 
-Artikel 28 lId 2 varmeldi ~het ver*.g van P~ t.n tech ookop basis van hel TRIPS var*ag een ,sdIt van voang ken suden frgeoen. D.za bapakngla eeliWbepe*t tot een ven.ig naar het ver*ag van Pwa entdat verg, In teganstelhig toth.t TRIPS vevag, enkel weekt van .a'sn en
+1 id 1, taatste voizin, en lid 2-4 BMW
 
-,*toist van toepassing la ep di.natniwksn. Dite van overeenko~ laspasokg vo~ op disnatmer*en la vohst TRIPS ve,*ag dan ook
+19 12 BMW
 
-2.7 98MW
+Lid 3 van artikel 12A BMW is opgenomen in artikel 4.5 lid 2. Lid 4 van artikel 12A BMW is opgenomen in artikel 2.21 lid 4.
 
-2.8 lidI Oc e~
+2.20 lid 1 en 2 13A lid 1 en 2 BMW fid 3 138 BMW
 
-6EBMW Ud2
+2.21 id 1,2en3 13A lid 4, 5 en 6 BMW tid 4 12A id 4 BMW 2.22
 
-2.9 10 BMW
+13dia id 1, 2,3 en 5 BMW
 
-D. kemidaWg van artMeIZPÜd 61e erzlgssina ismsnvei. 2.10Udl 7ABVW 6d2 8NdIBMIN lid3 86d5BMW
+Lid 4 van artikel 13bis BMW is apgenomen bij de bepalingen aangsande de
 
-D. h. .lIkelan 7.8 en &ft 8MWIdjn, waar h.t de bepelingen Inzake inftmate,ala melon b~ ver*~ over de a,llksbn 210 (insctetÀ4ngJ,
+2.23 13A lid 7,8 en 9 BMW
 
-Z13(wai,..IngJ.nZ18(ctgpeaWe).
+De formutering van de Nederlandse versie van artikel 13A lid 7 BMWis enigszins gewjzigd, teneinde nauwer aan te siuiten bij artikel 6 lid 1 sub b van Richtliin 89/104, en bij de formutering ven de artikelen 2.11 en 2.28.
 
-2.11 ~e~
+2.24 14bis BMW
 
-2.12 6terBMW 2.13 8Id1.aevook,enUd2.48MW 2.14 6okur BMW 2.15 Oqulnq,MBPRW 2.18 8eedesBMW
+In artikel 2.24 zijn bepalingen inzake het verzetten tegen het gebruik van een jonger merk opgenomen. De bepalingen van artikel 14bis BMW inzake het inroepen van de nietigheid zijn opgenomen in artikel 2.29.
 
-2.17 &R~ am
+INTELLECTUELE EIGENDOM
 
-2.18 ode W~ 2.19 128MW
+11 188° sanv. Basistekaten / 2006-1
 
-Lid 3 ver, artikel 124 BMWIs epg.nomen in artikel 4.5 lId Z Lid 4 van artikel
+2.25 lid 1-4
 
-124 BUWIa epoanon,en In artikel 2.21 1W4. .
+15 BMW
 
-2.20lld1en2 I3AUdIen2BMW 11d3 138BMW 6d4 I3CBMW 2.21 lldl,2n3 13Alld4,5.n8BMW
+16, laatste voizin, BMW
 
-6d4 I2ANd4BViN 2.22 13blakd1.2,3en5BMW
+Het bepaside in artikel 154 BMW inzake de doorhaling ven de licentie is de inzake de licentie (artikel 2.32).
 
-Lid van artikel 13bis BMW Is opg~n sij de bepalIngen aangaande de
+14C BMW
 
-223 13AIld7,8en9BMW
+Oe for aering van do Nederiendse were van ariikel 14C BMW is enigazins gewijziod, teneinde nauwer san te siuten bij artikel 12 van Richtiin 69/1 14A lid 1 en 2 BMW
 
-D. henluWtng vende Nederlandse versie van a~ [134] Lid 7 BUWIs
+148 BMW
 
-•rdgssins ~zod, teneinde nieuwer aan te stuiten bij artikel 8 Id [1] sub b van Ridflkk, 891104, er, b# de bniuie.*,g vende artikelen 2.11 en 2.2a 2.24 14bls BMW
+144 lid 2, tweede volzin, BMW
 
-In etIket 224 sijn bepalingen inzake het verzelt.n tegen hef g.Mû van een Jonger mer* qenomen. D. b.palingan van artikel 14bIa BMWInzake hel lsvoepen van de bioligheid zijn opgenomen k, artikel 2 29. 1 Sr sw. BosWakdan 1 2008-1
+14bis BMW
 
-2255d1-4 is am
+In ertikel 2.29 zijn de bepalingen uit artikel 14bis BMW inzake het inroepen van de nietigheid opgenomen; de bepaiingen inzake het verzetten tegen het gebruik van een jonger merk zijn opgenomen in artkel 2.24. 2.30
 
-§d5 18, M~ vclzin, BMW
+16 BMW
 
-#tbspaal* hi Ukel 1M BMW Inzak, da doa*akng van da licesWe Is snomsn bijda b,w hizake da IksI. (al& 232).
+De lastete volzin van artikel 16 BMW is opgenomen in artikel 2.25. | 2.31
 
-2.25 58MW
+2.32 tid 1 id 3 11A BMW
 
-2.27 14C BMW
+In artikel 2.31 zijn de bepalingen ult artikel 11A BMW overgenomen die bdetrekking hebben op de overgang van het recht. De bepalingen inzake in artikel 2.32.
 
-D. fonmabrkV van da Npdes~ vwsts van a~ 14C BMWIa .nigastis teneinde neuisaai te stijlen bij wWkai 12 van Richthjn 81O4. 2286d1 I4AIId1en2BMW 0d2 I4tSrBMW Ud3 1488MW lid 4 14A lid 2, tweede voln. BMW 2.29 14bts BMW
+‘sanbrengen’ vervangen door ‘gebruiken’. Dit houdt verband met het felt dat een mark bezwaarilk op een dienst kan worden aangebracht. Nu in het verdrag consequent wordt! gesproken van ‘waren en diensten' waar in de BMW gesproken werd van ‘waren’, is besioten om ook op cit punt de formulering te modernisaren. Hiermee is geen materiéle wiziging 158° sanv. Basisteksten / 2006-1
 
-In s,ltkeI [229] *i da beeiln,n ut eslikat [1]4bia BUWinzakm hit inroepen van da s et dcp.nomen; da bepatn gen inzake hit vs,zauen tegen hit van een jongw mes* zijn woonmen h, .IIkeI 224. .
+3.10
 
-2.30 188MW
+3.11
 
-D. liefste vote,, van a,tfk.I [16] WWIa cpw~ In .likel Z2 5.
+9d 2, 3, 4en 5 BTMW
 
-2.31 liA BMW
+Artikel 9 lid 3 BTMW is godesltelik opgenomen in de artikeien 3.12 en 3.13.
 
-In w~ [231] * da bepalingen Lit .t1keI 1 I BÀM' ovwgenoin.n die bekekkhig hebben ep da ovesgang van het sudiL De bep&h,g.n inzake Oemft , cpg,nwn.,nln wtIkel 232 2.32 §d1 1IA,eerstevolzln,BMW d2 IIBBMW lak' lid 3 a [*] vobe,. BMW 0d4 I1D,.e,it.volzfn,BVW 11d5 11D,twssdsvalztn,BMW AdO I3btslid4BMW 2.33 I1CBMW 2.34 1BBVW
+3.12 [id 1
 
-In Id 11* het woctdIsm~ vervan~ door VeleLiken De hou,ft bwdm.t hit (.1 dat sen n,e,* bszwaa'ftjk op een dienst kan eaWen aang.fsadL Nu In hit vsrd'ag coosequsse soit gsoksn van 'wa'en en dIensten' wawin de 8MWge-oken wwd van 'ww.n la besloten om ook OP punt da ftnnuieulng ta modemlswan. Men,,., ia geen matetlSt. wijzIng
+11
 
-2.35 20 B~
+3.13
 
-236 21 BMW
+3.14
 
-2.37 22 B~
+De formulering van artikel 3.14 id 6 is enigszins vereenvoudigd. BTMW
 
-2.38 23 MM
+10
 
-2.39 248MW
+.18
 
-2.40 25 BMW
+Artikal 14bis lid 4 BTMW is opgenomen in artikel 3.26.
 
-2.41 288MW
+3.19 lid 1-3
 
-2.42 27A BMW 2.43 278 OM
+18 BTMW
 
-2.44 288MW .
+Artikel 18 id 1 BTMW is voor wat betreft de doorhating van de licentie opgenomen in artikel 3.26 id 3. 7BTMW
 
-2.45 44 BMW
+50 BMW; 31 BTMW
 
-248 45 BMW
+51 BMW; 32 BTMW
 
-2.47 488MW ma ni
+52 BMW; 33 BTMW
 
-3.1 18TMW
+417A en C BMW, 20 lid 1 en 3 BTMW 14D BMW; 16 fid 1 BTMW 12A id 3 BMW; 16 id 2 BTMW 14D BMW; 16 lid 3 BTMW
 
-3.2 261MW
+37 BMW; 20 BTMW
 
-3.3 ibIs BTMW 3.4 lterBlMW 3.5 3 BTMW
+18 BMW; 30 fd 2 BTMW
 
-3.6 481MW
+38 BMW; 30 lid 1 BTMW
 
-3.7 561MW
+158° aanv. Basisteksten / 2006-1
 
-3.8 861MW
+Bijlage 2: Vindplaatsen Gemeenschappelljk Commentaar BMW en BTMW
 
-3.9 lldI-4 8Ad1-4BT1AW 0d5 9IId1BTMW
+Verwijzingen naar de officiéle nationale documenten van de verschillende memories van toelichting bij de oude Benelux-regeigeving.
 
-15V aenv. sagitomm 12D0&[1]
+1. invoering van het Benelux-Verdrag Inzake de warenmerken en de eenvormige Beneluxwet op de warenmerken.
 
-3.10 8Id6BTMW 3.11 9162.34en58TMW
+Bultengewone zitting 1965
 
-AiW [9] ik 3 811WW Is ~~ gesonsn , de .'
+Kamer van Volksve: igers
 
-3.12 enlia
+Parlementaire bescheiden - Wetsontwerp, memories van toelichting en tekst van de internationale akten, 25 oktober 1965, nr. 23-1.
 
-3.121161 11
-
-1162 9116381MW 3.13 9116381MW 3.14 1281MW
-
-D. Am~ van w~ 314 Hd [6] Is 6)s vweensvid.
-
-3.15 1081MW
-
-3.16 14161811M
-
-3.17 14162,3n4 0TMW
-
-3.18 14Ms 81MW
-
-AiiIkaI 14bIs #d 4 BTW is cpaw~ In a,tfk&l2
-
-3.19 161-3 141@r 61MW
-
-164 w 5 I41651nOBTMW
-
-3.20 1181MW - 3.21 ie BTW
-
-A,filieI 181d I BTW/is i- wat hebatP de decvlaWng van de hoest. gennen In lIk& 126 tdl 3.22 1BTMW
-
-3.23 15 ST"
-
-3.24 19611M
-
-3.25 1316181MW
-
-In alIkaI 3.25 41 db bepnqsn opgw~ die b.bng hebben op de eniie, pand en b.al.g, ovw~ van hel ,adit D. bepalingen In~ en ww d# btade*t*iq In het isatr an d«dww~ * cpgw~ In de wtheIn326.n3.27.
-
-3281161 1316181MW
-
-1162 I3IId2 0TVW
-
-1163 1816181MW 1164 1316481MW
-
-165 14bie ld4 8lMW
-
-3.21 1316381MW
-
-328 22 01MW
-
-3.29 2381MW
-
-TITUIV
-
-4.1 5O MM; 318TMW 4.2 51 MM* 3281MW 4.3 52 MM* 33 81MW
-
-4.4 I7AnC BLIW. 2OU61n3BTVW
-
-4.5
-
-1161 14DBMW;I8IJ61BTMW 1142 I2AP63BMW;18I62BTMW
-
-163 14DBMW18hd3BTMW
-
-.
-
-46 37BMW;29 61MW 4.1 18BMW;30 M62BTMW 4.8 388MW;30 II6IBTMW
-
-4.9 1 -
-
-INTEaEcTuaE EIGENDOM 13
-
-15e myv. Baotrâkston 12005-1
-
-Bijlag. 2: Vlndplaat.sn G.m..nsch.pp.iijk Comm.ntaar BMW en BTMW
-
-Verwijzingen naar de officiële nationale documenten van de verschillende momeries van toelichting bij de oude Beneluxregelgeving.
-
-MERKEN
-
-1. invoering van hit B.n.hix-Vrdrag Inzake di warenmerken in di esevonnig. Berishixwt op d@ warenmerken.
-
-België
-
-Wit van 30 hint 1969 houdande aosdksurtn van hit Benelux-Verdrag
-
-Inzake di warinmsrksn. in van di blllane, ondirtikind te Brussel na
-
-Ie
-
-19 maalt 1962
-
-Bultsngswon. zitting 1965
+Zitting 1965-1966
 
 Kamer van Volksvertegenwoordigers
 
-Padementah'e bescheiden - Wetsontwerp, memode van toelichting en tekst van de internationale akten. 25 oktober 1965, iv. 23-1.
-
-Zitting 19654966
-
-Kamer van Volksvertegenwoordigers
-
-Paementahw handelingen - Neertegging van het wetsontwerp: vergadering va n
-
-9 november 1965 - Bespreking en stemming: vergadering van
-
-23december1965.
+Parlementaire handelingen - Neerlegging van het wetsontwerp: vergadering van 9 november 1965 - Bespreking en stemming: -vergadering van 23 december 1965.
 
 Senaat
 
-Pwlementeke bescheiden - Verslag ni'. 241.
+Parlementaire bescheiden - Verslag nr. 241.
 
-Periementake handelingen - Ontwerp overgemaakt door de Kamer van Volksvertegenwoordigers: vergadering va n I februari 1968. - Bespreking.
-
-stemming: vergadering van 23 Juni 1966.
+Parlementare handelingen -— Ontwerp overgemaakt door de Kamer van Volksvertegenwoordigers: vergadering van 1 februari 1966. - Bespreking, stemming: vergadering van 23 juni 1966.
 
 Zitting 1966-1967
 
 Kamer van Volksvertegenwoordigers
 
-Parlementaire bescheiden - Ontwerp door de Senaat gewijzigd. 24 juni 1968. nr. 23-2 (BuItengewone zitting 1965) - Verslag nr. 23-3 (buitengewone zitting 1965).
+Parlementaire bescheiden - Ontwerp door de Senaat gewijzigd, 24 juni 1966, nr. 23-2 (Buitengewone zitting 1965) - Verslag nr. 23-3 (buitengewone zitting 1965).
 
-Pwtementafre handelingen - Bespreking, stemming: vergadering van
-
-16 maart 1967. ok
+Partementaire handelingen - Bespreking, stemming: vergadering van 16 maart 1967.
 
 Senaat
 
-Parfementako bescheiden - Ontwerp opnieuw gewijzigd door de Kamer van Volksvertegenwoordigers. nr . 186.
+Parlementaire bescheiden - Ontwerp opnieuw gewijzigd door de Kamer van Volksvertegenwoordigers, nr. 186.
 
 Zitting 1968-1969
 
 Senaat
 
-Pw'tementake bescheiden - Verslag nr. 397.
+Pariementaire bescheiden - Versiag nr. 397.
 
-Pailementake handelingen - Bespreking, stemming: vergadering van
-
-18 juni 1969.
+Parlementare handelingen - Bespreking, stemming: vergadering van 18 juni 1969.
 
 158' mm. 2006-1
 
@@ -2094,61 +1992,45 @@ Luxemburg
 
 Document parlementaire nr. 4997 d.d. [08] augustus 2002. 0
 
-INTELLECTUELE EIGENDOtII 17
-
-15V mm. sesbteimen [1] 2006-1
+158° aanv. Basisteksten / 2006-1
 
 TEKENINGEN OF MODELLEN
 
-1. invoerIng vin het Benelux-Verdrag Inzake tekeningen of modellen en de s.nvorinlg. B.n.Iuxwut op cie tekeningen of modellen.
+1. Invoering van het Benelux-Verdrag inzake tekeningen of modellen en de eenvormige Beneluxwet op de tekeningen of modallen.
 
-België
-
-Wet van I decernb.r 1970 houdende aoedkeurino van het Benetux-Verdran Inzake tekenlnesn cl modellen. ondertekend te Brussel 0025 oktober 1966 sn van de biIaos (senvormios wst
-
-Zitting 1908-1970
+Zitting 1969-1970
 
 Kamer van Volksvertegenwoordigers
 
-Parlementak9 bescheiden - wetsontwerp, memorie van toelichting en tekst van de Internationale akten, nr. 615-1 - verslag, nr. 615-2.
+Parlementaire bescheiden - wetsontwerp, memorie van toelichting en tekst van de internationale akten, nr. 615-1 - versiag, nr. 615-2.
 
-Pa1emenfafre handelingen - Neerlegging van het wetsontwerp, vergadering van 12 maart 1970 - neerlcgging van het verslag, vergadering van 4 juni 1970 - bespreking, stemming: vergadering van 11 juni 1970.
+Parlamentsire handelingen - Neerlegging van het wetsontwerp, vergadering van 12 maart 1970 - neerlegging van het versiag, vergadering van 4 juni 1970 - bespreking, stemming: vergadering van 11 juni 1970.
 
 Senaat
 
-Parlementaire handelingen - Ontwerp overgemaakt door de Kamer van
-
-VolksvertegenwoordIgers, vergadering van 16 juni 1970.
+Pariementaire handelingen - Ontwerp overgemaakt door de Kamer van Votksvertegenwoordigers, vergadering van 16 juni 1970.
 
 Zitting 1970-1971
 
 Senaat
 
-Pasfementah'e bescheiden - verslag nr. 25.
+Parlementatre bescheiden - verslag nr. 25.
 
-PariementaLre handelingen - bespreking, stemming: vergadering van
+Parlementaire handelingen - bespreking, stemming: vergadering van 10 november 1970.
 
-10 november 1970.
-
-Nederland
-
-Benelux Verdrag Inzake tekeningen of modellen d.d. 25 oktober 1968, Trb. 1966, 292; Eenvormige Beneluxwet inzake tekeningen of modellen d.d. 25 oktober 1968, Trb. 1988,292 (Bijlage bij Benelux Verdrag inzake tekeningen of modellen d.d. 25 oktober 1966).
+Benelux Verdrag inzake tekeningen of modellen d.d. 25 oktober 1966, Trb. 1966, 202; Eenvormige Beneluxwet inzake tekeningen of modellen d.d. 25 oktober 1966, Trb. 1966, 292 (Bijlage bij Benelux Verdrag inzake tekeningen of modellen d.d. 25 oktober 1966).
 
 Luxemburg
 
 Document parlementaire nr. 1440 d.d. 19 juni 1970.
 
-1 Invoering van het protocol van 28 maart 1995 houdende wijziging van de eenvormig* Ben&uxwet op de tekeningen of modellen.
-
-België
-
-Wet van 4 maart 1998 houdende instemming met het Protocol houdende wlizlaina van de esnvoimiae Bensluxwet Inzake tekenlnoen of modellen. gedaan te Brugwel 0028 maart 1995
+2. Invoering van het protocol van 28 maart 1995 houdende wijziging van de eenvormige Beneluxwet op de tekeningen of modelien.
 
 Zitting 1996-1997
 
 Senaat
 
-Documenten - Ontwerp van wet, nr. 1-65211 verslag nr.1-65212 - tekst aangenomen door de commissie, nr.1 -652/3.
+Documenten - Ontwerp van wet, nr. 1-652/1 - versiag nr.1-652/2 - tekst aangenomen door de commissie, nr.1-652/3.
 
 158' ouw. Ba5I&sn/ 2008-1
 
@@ -2210,34 +2092,28 @@ Luxemburg
 
 Document parlementaire nr. 4248 d.d. 30 november 1996.
 
-LNTEU.ECTUELE EIGENDOM 19 l5Vasnv. oaskt~ I 2006-1 t Invoering van het protocol vin 20 juni 2002 houdende wijziging van di eenvormige Bsnituxwst op di tekeningen al modellen.
+188° aanv. Basisteksten / 2006-1
 
-ZIWn9 2002.2003
+4. Invoering van het protocol van 20 juni 2002 houdende wijziging van de eenvormige Beneluxwet op de tekeningen of modellen.
 
-Senait
+Zitting 2002-2003
 
-Documenten - Ontwerp van wel Ingediend op 27 januari 2003, nr. 2-1443[1]1. Verslag. nr. 2-144312. -
+Senaat
 
-Parfementeke Handelingen - Bespreking: Vergadering van 12 februari 2003. -
+Documenten - Ontwerp van wet ingediend op 27 januari 2003, nr. 2-1443/1. Versiag, nr. 2-1443/2. -
 
-Stemming: Vergadering van 13 februari 2003.
+Pariementaire Handelingen ~ Bespreking: Vergadering van 12 februari 2003. — Stemming: Vergadering van 13 februari 2003.
 
-Kamer van VoIgenwoordigers
+Kamer van Voiksvertegenwoordigers
 
-Documenten - Tekst overgezonden door de Senaat. nr. 50-2300[1][1] - Tekst aangenomen In plenaire vergadering en aan de Koning ter bekrachtiging voorgelegd. n 50-230012
+Documenten - Tekst overgezonden door de Senaat, nr. 50-2300/1 - Tekst aangenomen in plenaire vergadering en aan de Koning ter bekrachtiging
 
-Pan'ementake Handelingen - Bespreking: Vergadering van 27 februari 2003—
+Parlementaire Handelingen — Bespreking: Vergadering van 27 februari 2003 — Stemming: Vergadering van 27 februari 2003.
 
-Stemming: Vergadering van 27 februari 2003.
+Nederland
 
-dedend
-
-In Nederland heeft geen officiële publicatie plaatsgevonden van de memorie van toelichting-
-
-Luxemburg
+In Nederland heeft geen officile publicatie plaategevonden van de memorie van toelichting.
 
 Document parlementaire nr. 5115 d.d. 24 april 2003
 
-Alle memo.Ies vin toelichting zijn bovendien beschikbaar op de wubsfts van hit Bureau (www.bbla-obpl.org)
-
-[J
+Alle memories van toelichting zijn bovendien beschikbaar op de website van het Bureau (www.bbie-obpi.org)
