@@ -1,5 +1,6 @@
 # Protocol houdende wijziging van de eenvormige Beneluxwet inzake tekeningen of modellen
 
-M (1994) 4 · 5 articles · <https://www.benelux.int/wp-content/uploads/2022/12/M_94_4_NL-1.pdf>
+M (1994) 4 · no longer in force · <https://www.benelux.int/wp-content/uploads/2022/12/M_94_4_NL-1.pdf>
 
-In this record from 1999-05-01: day of entry into force in the publisher's register.
+In force until 2006-09-01, as the source records it. Its text is not in this folder now. It is in the history:
+`python tools/on.py 2006-09-01 verdrag/m-1994-4`.
