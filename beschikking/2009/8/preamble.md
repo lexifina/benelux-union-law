@@ -1,0 +1,31 @@
+# M (2009) 8: opening text
+
+BESCHIKKING van het Comité van Ministers van de Benelux Economische Unie met betrekking tot het grensoverschrijdend spoedeisend ambulancevervoer
+
+M (2009) 8
+
+Het Comité van Ministers van de Benelux Economische Unie,
+
+Gelet op de artikelen 19a), 29 en 30 van het Unieverdrag,
+
+Overwegende
+
+Dat grensoverschrijdende samenwerking op het gebied van de spoedeisende geneeskundige hulpverlening kan leiden tot verbetering van de snelheid van het optreden;
+
+Dat de verleende zorg primair dient te zijn afgestemd op de behoefte van de patiënt en niet door de landsgrenzen of de verschillende organisatie van de spoedeisende geneeskundige hulpverlening mag worden beperkt;
+
+Dat deze situatie zich niet voordoet in het Belgisch-Nederlandse grensgebied en aldaar incidenteel behoefte is aan een grensoverschrijdende inzet van spoedeisende ambulancediensten;
+
+Dat mede gezien de overeenkomstige organisatie van het ambulancevervoer in Luxemburg en België aan de gemeenschappelijke grenzen aldaar weinig of geen problemen met de spoedeisende hulpverlening zijn;
+
+Dat het daarom wenselijk is de belemmeringen aan weerszijden van de Belgisch-Nederlandse grens weg te nemen, zodat – in het belang van de patiënt – op een snelle, doeltreffende en efficiënte wijze, spoedeisende geneeskundige hulpverlening kan worden gerealiseerd;
+
+Dat daartoe onder meer een doeltreffende inzet van ambulances op elkaars grondgebied is vereist;
+
+Dat met deze Beschikking de intentie wordt uitgesproken te zullen bevorderen, dat alle (verdere) noodzakelijke maatregelen zullen worden getroffen, teneinde belemmeringen weg te nemen die effectief grensoverschrijdende spoedeisende geneeskundige hulpverlening tussen Nederland en België in de weg staan;
+
+Heeft het volgende beslist:
+
+2 M (2009) 8
+
+I. Algemeen
