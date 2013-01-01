@@ -16,7 +16,7 @@ Gelet op de inventarisatie door het Benelux Secretariaat-generaal;
 
 Gelet op het positieve advies van de Raad;
 
-Wensend duidelijkheid te scheppen ten aanzien van het geldende Beneluxrecht;
+Wensend duidelijkheid te scheppen ten aanzien van het geldende Benelux-recht;
 
 Heeft het volgende beslist:
 
@@ -714,7 +714,7 @@ Décision du Comité de Ministres de l’Union économique Benelux concernant l�
 
 Décision du Comité de Ministres de I’Union économique Benelux modifiant la décision du 17 juillet 2001 concernant linstitution d’une Commission spéciale pour le parc transfrontalier De Zoom-Kalmthoutse Heide Il. AANBEVELINGEN VAN HET COMITE VAN MINISTERS/RECOMMANDATIONS DU COMITE DE MINISTRES Aanbeveling van het Comité van Ministers du Comité de Ministres Recommandation
 
-(62)5 J Aanbeveling van het Comité van Ministers van de Benelux Economische Unie inzake de verlegging van de gezoncheidscontrole op honden en katten naar de buitengrenzen van het Beneluxgebied
+(62)5 J Aanbeveling van het Comité van Ministers van de Benelux Economische Unie inzake de verlegging van de gezoncheidscontrole op honden en katten naar de buitengrenzen van het Benelux-gebied
 
 Recommandation du Comité de Ministres de I’Union économique Benelux relative au transfert du contréle sanitaire des chiens et des chats vers les frontiers extérieures du Benelux
 
@@ -864,7 +864,7 @@ Recommandation du Comité de Ministres de I’Union économique Benelux modifian
 
 10.06.70
 
-Aanbeveling van het Comité van Ministers van de Benelux Economische Unie inzake de verlegging van de gezondheidscontrole op honden en katten naar de buitengrenzen van het Beneluxgebied Recommandation du Comité de Ministres de I’Union économique Benelux relative au transfert du contrdle sanitaire des chiens et des chats aux frontiéres extérieures du territoire du Benelux 44,
+Aanbeveling van het Comité van Ministers van de Benelux Economische Unie inzake de verlegging van de gezondheidscontrole op honden en katten naar de buitengrenzen van het Benelux-gebied Recommandation du Comité de Ministres de I’Union économique Benelux relative au transfert du contrdle sanitaire des chiens et des chats aux frontiéres extérieures du territoire du Benelux 44,
 
 (70)21
 
