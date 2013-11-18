@@ -20,7 +20,7 @@ Gelet op Richtlijn 2006/22/EG van het Europees Parlement en de Raad van 15 maart
 
 Gelet op artikel 25 van het Verdrag tot instelling van de Benelux Unie waardoor samenwerking mogelijk is tussen enerzijds de Benelux Unie en anderzijds de staten, deelstaten en bestuurlijke entiteiten die grenzen aan de grondgebieden van de Hoge Verdragsluitende Partijen;
 
-Overwegende dat het Europese wegvervoer, ook binnen de Beneluxlanden, zich in hoog tempo internationaal ontwikkelt, niet alleen qua kwantiteit maar ook qua operationeel kader waarbinnen dit vervoer wordt uitgevoerd;
+Overwegende dat het Europese wegvervoer, ook binnen de Benelux-landen, zich in hoog tempo internationaal ontwikkelt, niet alleen qua kwantiteit maar ook qua operationeel kader waarbinnen dit vervoer wordt uitgevoerd;
 
 Overwegende dat ondanks de ontwikkeling van de Europese Unie als interne markt, het toezicht op en de handhaving van de communautaire regelgeving inzake wegvervoer een nationale aangelegenheid blijven, hetgeen leidt tot pluriformiteit binnen de uitvoering tussen de Lidstaten en haaks staat op de gewenste uniformiteit van het communautaire acquis;
 
