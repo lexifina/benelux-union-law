@@ -1,0 +1,5 @@
+# 2014_SG-S_60rev3: opening text
+
+REGLEMENT VAN ORDE van de Belgisch-Nederlandse permanente gemengde schadecommissie ingesteld bij beschikking M(83)26 van het Comité van Ministers van de Benelux Economische Unie inzake wederzijdse bijstand ter vaststelling van schade veroorzaakt door grensoverschrijdende gevolgen van grondwateronttrekking
+
+Overeenkomstig het vierde lid van artikel 2 van beschikking M(83)26 van het Comité van Ministers van de Benelux Economische Unie inzake wederzijdse bijstand ter vaststelling van schade veroorzaakt door grensoverschrijdende gevolgen van grondwateronttrekking (hierna: de beschikking), heeft de permanente gemengde schadecommissie ingesteld door artikel 1 van die beschikking ten behoeve van het onderzoek van aanspraken op de vergoeding van schade aan ene zijde van de Belgisch-Nederlandse grens veroorzaakt door grondwaterwinning aan de andere zijde van die grens (hierna: de commissie), het volgende reglement van orde bij consensus vastgesteld op 17 september 2014:
