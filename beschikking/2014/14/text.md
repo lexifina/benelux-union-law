@@ -32,9 +32,9 @@ Artikel 1 — benoeming voorzitter, leden en plaatsvervangers
 
 1. Op verzoek van de Directeur-Generaal van het Benelux-Bureau voor de Intellectuele Eigendom worden kandidaten voor de Raadgevende Commissie voorgedragen:
 
-a. de voorzitter en plaatsvervangend voorzitter door de drie Beneluxlanden gezamenlijk;
+a. de voorzitter en plaatsvervangend voorzitter door de drie Benelux-landen gezamenlijk;
 
-b. een lid en een plaatsvervangend lid, door elk Beneluxland afzonderlijk.
+b. een lid en een plaatsvervangend lid, door elk Benelux-land afzonderlijk.
 
 2. De Directeur-Generaal stelt de personeelsvertegenwoordiging van het Benelux-Bureau voor de Intellectuele Eigendom in de gelegenheid om in geval van zwaarwegende bezwaren tegen een bepaalde kandidaat deze binnen twee weken schriftelijk en gemotiveerd kenbaar te maken.
 
