@@ -24,6 +24,6 @@ Overwegende dat rekening moet gehouden worden met de samenwerking en uitwisselin
 
 Overwegende dat verschillende voor de strijd tegen sociale fraude relevante verklaringen en instrumenten zijn aangenomen binnen de Benelux, met name de aanbeveling van de Raadgevende Interparlementaire Beneluxraad naar aanleiding van de in Den Haag op 20 april 2012 gehouden Trilaterale Conferentie over « Fiscale en sociale fraude » en het antwoord van het Comité van Ministers daarop van 12 december 2014, de gemeenschappelijke verklaring van de Benelux-top “Sociale dumping” van 13 februari 2014, alsook het Benelux-Verdrag van 3 oktober 2014 betreffende grensoverschrijdende samenwerking inzake wegvervoersinspectie en de erbij horende overgangsregeling van 16 december 2014 en de gezamenlijke verklaring “Een Benelux-actieplan voor banen en groei” van 29 april 2015 naar aanleiding van de Benelux-top van de regeringsleiders,
 
-Overwegende dat de regeringen van de drie Beneluxlanden in de strijd tegen de sociale dumping wensen te ijveren voor een aanpak op Benelux- en Europees niveau,
+Overwegende dat de regeringen van de drie Benelux-landen in de strijd tegen de sociale dumping wensen te ijveren voor een aanpak op Benelux- en Europees niveau,
 
 Beveelt aan:
