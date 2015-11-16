@@ -84,7 +84,7 @@ Telefoon:
 
 Faxnummer:
 
-Email:
+E-mail:
 
 Bestemmeling:
 
@@ -98,7 +98,7 @@ Telefoon:
 
 Faxnummer:
 
-Email:
+E-mail:
 
 2. | a) Indeling van nuttig toegepast papier overeenkomstig norm EN-643 (versie van ...]):
 
