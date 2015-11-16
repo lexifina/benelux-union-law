@@ -16,7 +16,7 @@ Overwegende dat de Europese Commissie ook in het kader van de herziening van bov
 
 Overwegende dat het wenselijk is om de toepasselijke criteria betreffende de einde-afvalfase voor nuttig toegepast papier, waaronder niet begrepen gelamineerd papier, binnen de Benelux te doen convergeren, specifiek voor de betrokken afvalstof,
 
-Overwegende dat die convergentie de creatie van een eenvormige binnenmarkt in de hand werkt voor het betrokken materiaal dat door middel van de hantering van gelijke criteria de status van grondstof verkrijgt op het grondgebied van elk der Beneluxlanden, waarbij een hoge mate van milieubescherming moet worden gewaarborgd,
+Overwegende dat die convergentie de creatie van een eenvormige binnenmarkt in de hand werkt voor het betrokken materiaal dat door middel van de hantering van gelijke criteria de status van grondstof verkrijgt op het grondgebied van elk der Benelux-landen, waarbij een hoge mate van milieubescherming moet worden gewaarborgd,
 
 Overwegende dat het wenselijk is om ook andere lidstaten van de Europese Unie of hun deelstaten en met name Noordrijn-Westfalen bij het beoogde gecoördineerd beleid te betrekken en samenwerking en afstemming na te streven met de aan de Benelux grenzende landen,
 
