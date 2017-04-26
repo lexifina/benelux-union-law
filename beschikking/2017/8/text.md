@@ -20,7 +20,7 @@ Constaterend dat de wijziging in de samenstelling van het Benelux-Gerechtshof on
 
 Protocol van L5 oktober 2012 heeft gedaan,
 
-Op voordracht van de ministers van Justitie van de drie Beneluxlanden,
+Op voordracht van de ministers van Justitie van de drie Benelux-landen,
 
 Heeft het volgende beslist
 
