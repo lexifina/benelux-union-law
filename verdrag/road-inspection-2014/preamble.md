@@ -60,11 +60,11 @@ Considérant que la Directive 2006/22/CE du Parlement européen et du Conseil du
 
 Considérant que la Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative au contrôle technique routier des véhicules utilitaires circulant dans la Communauté ordonne les États membres à s'accorder mutuellement assistance pour l'application de la Directive,
 
-Considérant que la Directive 95/50/CE du Conseil du 6 octobre 1995 concernant des procédures uniformes en matière de contrôle des transports de marchandises dangereuses par route oblige les États membres à s'accorder mutuellement assistance pour la bonne application de la Directive, Overwegende dat Richtlijn 95/50/EG van de Raad van 6 oktober 1995 betreffende uniforme procedures voor de controle op het vervoer van gevaarlijke goederen over de weg bepaalt dat lidstaten elkaar de nodige bijstand verlenen met het oog op de juiste toepassing van die Richtlijn, deelstaten en met name de staten, deelstaten en bestuurlijke entiteiten die grenzen aan de grondgebieden van de Beneluxlanden,
+Considérant que la Directive 95/50/CE du Conseil du 6 octobre 1995 concernant des procédures uniformes en matière de contrôle des transports de marchandises dangereuses par route oblige les États membres à s'accorder mutuellement assistance pour la bonne application de la Directive, Overwegende dat Richtlijn 95/50/EG van de Raad van 6 oktober 1995 betreffende uniforme procedures voor de controle op het vervoer van gevaarlijke goederen over de weg bepaalt dat lidstaten elkaar de nodige bijstand verlenen met het oog op de juiste toepassing van die Richtlijn, deelstaten en met name de staten, deelstaten en bestuurlijke entiteiten die grenzen aan de grondgebieden van de Benelux-landen,
 
 Overwegende de reeds bestaande samenwerking in het kader van Euro Contrôle Route,
 
-Overwegende dat het Europese wegvervoer, ook binnen de Beneluxlanden, zich in hoog tempo internationaal ontwikkelt, niet alleen qua kwantiteit maar ook qua operationeel kader waarbinnen dit vervoer wordt uitgevoerd, gewenste uniformiteit van het EU-acquis,
+Overwegende dat het Europese wegvervoer, ook binnen de Benelux-landen, zich in hoog tempo internationaal ontwikkelt, niet alleen qua kwantiteit maar ook qua operationeel kader waarbinnen dit vervoer wordt uitgevoerd, gewenste uniformiteit van het EU-acquis,
 
 Overwegende dat grotere uniformiteit bij de uitvoering van de EU-wegvervoerregeigeving bewerkstelligd kan worden door nauwere samenwerking tussen de inspectiediensten binnen de Benelux en dat tot belangrijke kostenbesparingen, rendementsverhoging en schaalvoordelen gekomen kan worden door benutting van elkaars capaciteit, expertise en ervaring,
 
