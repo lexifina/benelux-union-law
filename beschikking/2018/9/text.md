@@ -20,7 +20,7 @@ Overwegende dat het merendeelvan de beschikkingen, aanbevelingen en richtlijnen 
 
 Overwegende dat beschikking M (2012) 17 tot vervanging van de beschikking M (90) 7 van L8 juni 1990 inzake de grensbeweiding van runderen aan de intra-Benelux-grenzen, zoals gewijzigd door beschikking
 
-M (2017) 4, en beschikking M (2015) 4 betreffende de sanitaire garanties voor bepaald kleinvee bij grensbeweiding van toepassing blijven, in het kader van de uitvoering die de Beneluxlanden geven aan de voorschriften van de Europese Unie inzake veterinairrechtelijke vraagstukken betreffende het handelsverkeer in de desbetreffende dieren,
+M (2017) 4, en beschikking M (2015) 4 betreffende de sanitaire garanties voor bepaald kleinvee bij grensbeweiding van toepassing blijven, in het kader van de uitvoering die de Benelux-landen geven aan de voorschriften van de Europese Unie inzake veterinairrechtelijke vraagstukken betreffende het handelsverkeer in de desbetreffende dieren,
 
 Heeft het volgende beslist
 
@@ -62,7 +62,7 @@ p) Beschikking M (78) 2 tot vervanging van de beschÍkking inzake veterinairrech
 
 q) Beschikking M [78] 4 tot vervanging van beschikking M (7tl 37 van 9 juni 1971. inzake veterinairrechtelijke voorschriften voor de doorvoer van dieren en produkten;
 
-r) Beschikking M (78) 5 inzake de verlegging van de gezondheidscontrole op honden en katten naar de buitengrenzen van het Beneluxgebied, zoals gewijzigd door beschikking M (8a) 12;
+r) Beschikking M (78) 5 inzake de verlegging van de gezondheidscontrole op honden en katten naar de buitengrenzen van het Benelux-gebied, zoals gewijzigd door beschikking M (8a) 12;
 
 2la
 
@@ -154,10 +154,10 @@ Ministers tot opheffing van meerdere beschikkingen, aanbevelingen en richtlijnen
 
 Artikel 32, lid L, van het Verdrag tot instelling van de Benelux Unie bepaalt dat het Benelux Comité van Ministers, op basis van een inventarisatie door het Benelux Secretariaat-generaal en na advies van de Benelux Raad, besluit welke beschikkingen, aanbevelingen en richtlijnen zijn vervallen omdat zij geen toepassing meer vinden.
 
-Beschikking M (2012) lL van het Benelux Comité van Ministers tot uitvoering van bovengenoemd artikel heeft duidelijkheid geschapen wat betreft het geldende Beneluxrecht door de beschikkingen en aanbevelingen op te lijsten die reeds werden opgeheven of die reeds vervallen waren omdat hun duurtijd was afgelopen. Daarnaast zijn er echter ook andere beschikkingen, aanbevelingen en richtlijnen die, hoewel nog niet formeel opgeheven of anderszins vervallen verklaard, heden geen toepassing meer vinden, met name omdat de doelstellingen van de desbetreffende Benelux-regelingen inmiddels op even bevredigende wijze werden bereikt door toedoen van in het kader van de Europese Unie vastgestelde rechtshandelingen (in welk geval de betrokken EU-voorschriften voorrang hebben op de Benelux-regelingen in kwestie, overeenkomstig artikel 350 van het Verdrag betreffende de werking van de
+Beschikking M (2012) lL van het Benelux Comité van Ministers tot uitvoering van bovengenoemd artikel heeft duidelijkheid geschapen wat betreft het geldende Benelux-recht door de beschikkingen en aanbevelingen op te lijsten die reeds werden opgeheven of die reeds vervallen waren omdat hun duurtijd was afgelopen. Daarnaast zijn er echter ook andere beschikkingen, aanbevelingen en richtlijnen die, hoewel nog niet formeel opgeheven of anderszins vervallen verklaard, heden geen toepassing meer vinden, met name omdat de doelstellingen van de desbetreffende Benelux-regelingen inmiddels op even bevredigende wijze werden bereikt door toedoen van in het kader van de Europese Unie vastgestelde rechtshandelingen (in welk geval de betrokken EU-voorschriften voorrang hebben op de Benelux-regelingen in kwestie, overeenkomstig artikel 350 van het Verdrag betreffende de werking van de
 
 Europese Unie).
 
-Wat betreft nog niet formeel opgeheven beschikkingen, aanbevelingen en richtlijnen op veterinair gebied, wensen de Beneluxlanden, ook met het oog op administratieve vereenvoudiging, over te gaan tot de formele opheffing van de beschikkingen, aanbevelingen en richtlijnen die, in de huidige stand van het EU-acquis op veterinair gebied, geen praktische toegevoegde waarde meer opleveren. Deze opheffing laat onverlet eventuele bijkomende beslissíngen ten aanzien van de opheffing van andere beschikkingen, aanbevelingen en richtlijnen, bijvoorbeeld inzake voedselveiligheid of op enig ander beleidsterrein.
+Wat betreft nog niet formeel opgeheven beschikkingen, aanbevelingen en richtlijnen op veterinair gebied, wensen de Benelux-landen, ook met het oog op administratieve vereenvoudiging, over te gaan tot de formele opheffing van de beschikkingen, aanbevelingen en richtlijnen die, in de huidige stand van het EU-acquis op veterinair gebied, geen praktische toegevoegde waarde meer opleveren. Deze opheffing laat onverlet eventuele bijkomende beslissíngen ten aanzien van de opheffing van andere beschikkingen, aanbevelingen en richtlijnen, bijvoorbeeld inzake voedselveiligheid of op enig ander beleidsterrein.
 
 Benadrukt wordt dat de bestaande Benelux-regelingen inzake grensbeweiding van runderen, schapen en geiten heden van toepassing blijven, Ook de specifieke regeling inzake samenwerking aangaande de paa rdensector wordt onverlet gelaten.
