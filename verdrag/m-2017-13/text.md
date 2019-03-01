@@ -1,38 +1,28 @@
 # Protocol houdende wijziging van het Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen), in verband met de implementatie van Richtlijn (EU) 2015/2436
 
-t
+COMITE VAN MINISTERS COMITE DE MINISTRES
 
-Ët
-
-I Benelux c t tttataaat3tttx*aatù rt a aaaotta|ltaataattlotata I I a aaaalaoltoatltoat corurÉ vAN MtNtsrERs corrarÉ DE MINISTRES
-
-BESCHIKKING van een protocorr,o,ai'iolIffii,ïi:;i:ï".iilfii:fiïn:iiHflterectuere eigendom
-
-(merken en tekeningen of modellen); in verband met de implementatie van Richttijn (EU) 2ot5 | 2436
+BESCHIKKING van het Benelux Comité van Ministers tot opstelling van een Protocol houdende wijziging van het Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen), in verband met de implementatie van Richtlijn (EU) 2015/2436
 
 M (2017) 13
 
 Het Benelux Comité van Ministers,
 
-Gelet op artikel 6, lid 2,,onder f), van het Verdrag tot instelling van de Benelux Unie,
+Gelet op artikel 6, lid 2, onder f), van het Verdrag tot instelling van de Benelux Unie,
 
-Gelet op artikel L.7, lid 2, van het Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen),
+Gelet op artikel 1.7, lid 2, van het Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen),
 
-Overwegende de wenselijkheid een aantal wijzigingen aan te brengen in het Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen), met name om de conformiteit met Richtlijn (EUl2OL5/2436 van het Europees Parlement en de Raad van 16 december 2015 betreffende de aanpassing van het merkenrecht der lidstaten te verzekeren,
+Overwegende de wenselijkheid een aantal wijzigingen aan te brengen in het Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen), met name om de conformiteit met Richtlijn (EU) 2015/2436 van het Europees Parlement en de Raad van 16 december 2015 betreffende de aanpassing van het merkenrecht der lidstaten te verzekeren,
 
-Heeft de tekst opgesteld van een Protocol houdende wijziging van het Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen), in verband met de implementatie van Richtl ij n (EUl 2ot5 / 2436.
+Heeft de tekst opgesteld van een Protocol houdende wijziging van het Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen), in verband met de implementatie van Richtlijn (EU) 2015/2436.
 
 Deze tekst is hierbij gevoegd.
 
 Dit Protocol zal worden voorgelegd aan de Hoge Verdragsluitende Partijen teneinde, na ondertekening, in werking te worden gesteld overeenkomstig de grondwettelijke bepalingen van ieder der Hoge Verdragsluitende Partijen.
 
-,oP a S,.piernb-eÂ 1p"11 .
+Gedaan te Den Haug ,op > Saptember 2044.
 
-Gedaan," Deh
-
-De r van het Comité van Ministers,
-
-B. K*'Àn*
+De Voorzitter van het Comité van Ministers,
 
 Protocol houdende wijziging van het Benelux-verdrag inzake de intellectuele eigendom (merken en tekeningen of modellen), in verband met de implementatie van Richtlijn
 
@@ -84,9 +74,9 @@ G. Artikel 2.2 koml te luiden als volgt:
 
 "Artikel 2.2 Verkriiqinq van het recht
 
-Onverminderd het uit het Verdrag van Parijs of het TRIPS verdrag voortvloeiende recht van voorrang, wordt het uitsluitend recht op een merk ingevolge dit verdrag verkregen door de inschrijving van het merk, waarvan de aanvraag is verricht binnen het Beneluxgebied
+Onverminderd het uit het Verdrag van Parijs of het TRIPS verdrag voortvloeiende recht van voorrang, wordt het uitsluitend recht op een merk ingevolge dit verdrag verkregen door de inschrijving van het merk, waarvan de aanvraag is verricht binnen het Benelux-gebied
 
-(Beneluxmerk) of voortvloeiend uit een inschrijving bij het lnternationaal Bureau waarvan de bescherming zich uitstrekt tot het Beneluxgebied (internationaal merk)."
+(Beneluxmerk) of voortvloeiend uit een inschrijving bij het lnternationaal Bureau waarvan de bescherming zich uitstrekt tot het Benelux-gebied (internationaal merk)."
 
 Na artikel 2.2 worden drie nieuwe artikelen toegevoegd, luidend als volgt
 
@@ -108,19 +98,19 @@ i. de vorm die, of een ander kenmerk dat, door de aard van de waren wordt bepaal
 
 iii. de vorm die, of een ander kenmerk dat, een wezenlijke waarde aan de waren geeft;
 
-f. merken die in strijd zijn met de goede zeden of de openbare orde van één van de Beneluxlanden;
+f. merken die in strijd zijn met de goede zeden of de openbare orde van één van de Benelux-landen;
 
 g. merken die tot misleiding van het publiek kunnen leiden, bijvoorbeeld ten aanzien van aard, hoedanigheid of plaats van herkomst van de waren of diensten;
 
 h. merken die bij gebreke van goedkeuring van de bevoegde autoriteiten, krachtens artikel 6ter van het Verdrag van Parijs geweigerd of nietig verklaard moeten worden;
 
-i. merken die van inschrijving zijn uitgesloten op grond van Uniewetgeving of het interne recht van een van de Beneluxlanden, of op grond van internationale overeenkomsten waarbij de Europese Unie partij is of die werking hebben in een Beneluxland en die in bescherming van oorsprongsbenamingen en geografische aanduidingen voorzien;
+i. merken die van inschrijving zijn uitgesloten op grond van Uniewetgeving of het interne recht van een van de Benelux-landen, of op grond van internationale overeenkomsten waarbij de Europese Unie partij is of die werking hebben in een Benelux-land en die in bescherming van oorsprongsbenamingen en geografische aanduidingen voorzien;
 
 j. merken die van inschrijving zijn uitgesloten ingevolge Uniewetgeving of internationale overeenkomsten waarbij de Europese Unie partij is en die in bescherming van traditionele aanduidingen voor wijn voorzien;
 
 k. merken die van inschrijving zijn uitgesloten ingevolge Uniewetgeving of internationale overeenkomsten waarbij de Europese Unie partu is en die in bescherming van gegarandeerde traditionele specialiteiten voorzien;
 
-l. merken die bestaan uit of de essentiële onderdelen reproduceren van een oudere plantenrasbenaming die is ingeschreven overeenkomstig Uniewetgeving of het interne recht van een van de Beneluxlanden, of overeenkomstig internationale overeenkomsten waarbij de Europese Unie partij is of die werking hebben in een Beneluxland, ter bescherming van kweekproducten, en die betrekking hebben op kweekproducten van hetzelfde of een nauwverwant plantenras.
+l. merken die bestaan uit of de essentiële onderdelen reproduceren van een oudere plantenrasbenaming die is ingeschreven overeenkomstig Uniewetgeving of het interne recht van een van de Benelux-landen, of overeenkomstig internationale overeenkomsten waarbij de Europese Unie partij is of die werking hebben in een Benelux-land, ter bescherming van kweekproducten, en die betrekking hebben op kweekproducten van hetzelfde of een nauwverwant plantenras.
 
 2. Een merk kan nietig worden verklaard wanneer de aanvraag om inschrijving van het merk te kwader trouw is ingediend.
 
@@ -138,7 +128,7 @@ b. het gelijk is aan of overeenstemt met een ouder merk en betrekking heeft op g
 
 a. merken waarvan de depotdatum voorafgaat aan de depotdatum van het merk, waarbij in voorkomend geval rekening wordt gehouden met het ten behoeve van die merken ingeroepen voorrangsrecht, en die behoren tot de volgende categorieën:
 
-i. Beneluxmerken en internationale merken waarvan de bescherming zich uitstrekt tot het Beneluxgebied;
+i. Beneluxmerken en internationale merken waarvan de bescherming zich uitstrekt tot het Benelux-gebied;
 
 ii. Uniemerken, waaronder begrepen internationale merken waarvan de bescherming zich uitstrekt tot de Europese Unie;
 
@@ -146,13 +136,13 @@ b. Uniemerken waarvan overeenkomstig de Uniemerkenverordening op geldige wijze d
 
 c. de aanvragen om inschrijving van merken als bedoeld onder a en b, mits deze zullen worden ingeschreven;
 
-d. merken die op de depotdatum van de aanvraag om inschrijving van het merk of, in voorkomend geval, van het ten behoeve van de merkaanvraag ingeroepen voorrangsrecht, in het Beneluxgebied algemeen bekend zijn in de zin van artikel 6bis van het Verdrag van
+d. merken die op de depotdatum van de aanvraag om inschrijving van het merk of, in voorkomend geval, van het ten behoeve van de merkaanvraag ingeroepen voorrangsrecht, in het Benelux-gebied algemeen bekend zijn in de zin van artikel 6bis van het Verdrag van
 
 Parijs.
 
 3. Voorts wordt een merk wanneer daartegen oppositie wordt ingesteld niet ingeschreven of kan het, indien ingeschreven, nietig worden verklaard:
 
-a. indien het gelijk is aan of overeenstemt met een ouder merk ongeacht of de waren of diensten waarvoor het is aangevraagd of ingeschreven, gelijk aan, overeenstemmend of niet overeenstemmend zijn met die waarvoor het oudere merk ingeschreven is, wanneer het oudere merk bekend is in het Beneluxgebied, of, in gevalvan een Uniemerk, in de Europese
+a. indien het gelijk is aan of overeenstemt met een ouder merk ongeacht of de waren of diensten waarvoor het is aangevraagd of ingeschreven, gelijk aan, overeenstemmend of niet overeenstemmend zijn met die waarvoor het oudere merk ingeschreven is, wanneer het oudere merk bekend is in het Benelux-gebied, of, in gevalvan een Uniemerk, in de Europese
 
 Unie bekend is en door het gebruik, zonder geldige reden, van het jongere merk ongerechtvaardigd voordeel wordt getrokken uit of afbreuk wordt gedaan aan het onderscheidend vermogen of de reputatie van het oudere merk;
 
@@ -160,9 +150,9 @@ b. indien het door een gemachtigde of de vertegenwoordiger van de houder op eige
 
 c. indien en voor zover ingevolge de Uniewetgeving of het interne recht van een van de
 
-Beneluxlanden ter bescherming van oorsprongsbenamingen en geografische aanduidingen:
+Benelux-landen ter bescherming van oorsprongsbenamingen en geografische aanduidingen:
 
-i. er reeds een aanvraag voor een oorsprongsbenaming of een geografische aanduiding was ingediend overeenkomstig de Uniewetgeving of het interne recht van een van de Beneluxlanden, vôôr de datum van de aanvraag om inschrijving van het merk of de datum van het ten behoeve van de aanvraag ingeroepen voorrangsrecht, onder voorbehoud van latere inschrijving;
+i. er reeds een aanvraag voor een oorsprongsbenaming of een geografische aanduiding was ingediend overeenkomstig de Uniewetgeving of het interne recht van een van de Benelux-landen, vôôr de datum van de aanvraag om inschrijving van het merk of de datum van het ten behoeve van de aanvraag ingeroepen voorrangsrecht, onder voorbehoud van latere inschrijving;
 
 ii. die oorsprongsbenaming of geografische aanduiding de persoon die krachtens de toepasselijke wetgeving bevoegd is voor de uitoefening van de daaruit voortvloeiende rechten, machtigt om het gebruik van een later merk te verbieden.
 
@@ -252,7 +242,7 @@ Overeenkomst van Madrid en het Protocol van Madrid. De nationale taksen, bedoeld
 
 8, onder (1), van de Overeenkomst van Madrid en het Protocol van Madrid, alsmede de taksen bedoeld in artikel 8, onder 7 (a), van het Protocol van Madrid, worden bij uitvoeringsreglement bepaald.
 
-2. Onverminderd de toepassing van de artikelen 2.5bis, 2.13 en 2.18 schrijft het Bureau de internationale aanvragen in ten aanzien waarvan is verzocht de bescherming uit te strekken tot het Beneluxgebied.
+2. Onverminderd de toepassing van de artikelen 2.5bis, 2.13 en 2.18 schrijft het Bureau de internationale aanvragen in ten aanzien waarvan is verzocht de bescherming uit te strekken tot het Benelux-gebied.
 
 3. De aanvrager kan het Bureau verzoeken, overeenkomstig de bepalingen van het uitvoeringsreglement, om onverwijld tot inschrijving over te gaan. Op de aldus ingeschreven merken is artikel 2.8, lid 2, van overeenkomstige toepassing."
 
@@ -392,7 +382,7 @@ a. gelijk is aan het merk en in het economisch verkeer gebruikt wordt voor dezel
 
 b. gelijk is aan of overeenstemt met het merk en in het economisch verkeer gebruikt wordt met betrekking tot gelijke of overeenstemmende waren of diensten als die waarvoor het merk is ingeschreven, indien daardoor bij het publiek gevaar voor verwarring bestaat, ook wanneer die verwarring het gevolg is van associatie met het oudere merk;
 
-c. gelijk is aan of overeenstemt met het merk ongeacht of dat wordt gebruikt voor waren of diensten die gelijk aan, overeenstemmend of niet overeenstemmend zijn met die waarvoor het merk is ingeschreven, wanneer dit merk bekend is in het Beneluxgebied en door het gebruik in het economisch verkeer, zonder geldige reden, van het teken ongerechtvaardigd voordeel getrokken wordt uit of afbreuk wordt gedaan aan het onderscheidend vermogen of de reputatie van het merk;
+c. gelijk is aan of overeenstemt met het merk ongeacht of dat wordt gebruikt voor waren of diensten die gelijk aan, overeenstemmend of niet overeenstemmend zijn met die waarvoor het merk is ingeschreven, wanneer dit merk bekend is in het Benelux-gebied en door het gebruik in het economisch verkeer, zonder geldige reden, van het teken ongerechtvaardigd voordeel getrokken wordt uit of afbreuk wordt gedaan aan het onderscheidend vermogen of de reputatie van het merk;
 
 d. gebruikt wordt anders dan ter onderscheiding van waren of diensten, indien door gebruik, zonder geldige reden, van dat teken ongerechtvaardigd voordeel wordt getrokken uit of afbreuk wordt gedaan aan het onderscheidend vermogen of de reputatie van het merk.
 
@@ -412,7 +402,7 @@ f. het gebruik van het teken in vergelijkende reclame op een wijze die in strijd
 
 2006fi14183 van het Europees Parlement en de Raad van 12 december 2006 inzake misleidende reclame en vergelijkende reclame.
 
-4. Onverminderd de rechten van houders die vôôr de datum van indiening of de datum van voorrang van het ingeschreven merk zijn verkregen, heeft de houder van dat merk eveneens het recht te verhinderen dat derden in het economische verkeer waren binnenbrengen in het Beneluxgebied zonder dat deze daar in de vrije handel worden gebracht, wanneer deze waren, met inbegrip van de verpakking ervan, uit derde landen afkomstig zijn en zonder toestemming een merk dragen dat gelijk is aan het voor deze waren ingeschreven merk of in zijn belangrijkste onderdelen niet van dat merk kan worden onderscheiden.
+4. Onverminderd de rechten van houders die vôôr de datum van indiening of de datum van voorrang van het ingeschreven merk zijn verkregen, heeft de houder van dat merk eveneens het recht te verhinderen dat derden in het economische verkeer waren binnenbrengen in het Benelux-gebied zonder dat deze daar in de vrije handel worden gebracht, wanneer deze waren, met inbegrip van de verpakking ervan, uit derde landen afkomstig zijn en zonder toestemming een merk dragen dat gelijk is aan het voor deze waren ingeschreven merk of in zijn belangrijkste onderdelen niet van dat merk kan worden onderscheiden.
 
 Het recht van de houder van het merk op grond van de eerste alinea vervalt indien door de aangever of de houder van de waren tijdens de procedure om te bepalen of inbreuk is gemaakt op het ingeschreven merk, die is ingesteld overeenkomstig Verordening (EU) nr. 608/2013 van het Europees Parlement en de Raad van 12 juni 2013 inzake de handhaving van intellectuele-eigendomsrechten door de douane en tot intrekking van verordening (EG) nr. 1383/2003, het bewijs wordt geleverd dat de houder van het ingeschreven merk niet gerechtigd is om het op de markt brengen van de waren in het land van de eindbestemming te verbieden.
 
@@ -422,7 +412,7 @@ a. het aanbrengen van een teken dat gelijk is aan of overeenstemt met het merk, 
 
 b. het aanbieden, in de handel brengen of daartoe in voorraad hebben, of het invoeren of uitvoeren van verpakkingen, labels, etiketten, beveiligings- of echtheidskenmerken of alle andere middelen waarop het merk is aangebracht.
 
-6. Het uitsluitend recht op een merk luidende in één der nationale of streektalen van het Beneluxgebied, strekt zich van rechtswege uit over zijn vertaling in een andere dezer talen. De beoordeling van de overeenstemming voortvloeiende uit vertalingen in een of meer aan het genoemde gebied vreemde talen geschiedt door de rechter."
+6. Het uitsluitend recht op een merk luidende in één der nationale of streektalen van het Benelux-gebied, strekt zich van rechtswege uit over zijn vertaling in een andere dezer talen. De beoordeling van de overeenstemming voortvloeiende uit vertalingen in een of meer aan het genoemde gebied vreemde talen geschiedt door de rechter."
 
 Y. Na artikel 2.20 worden twee nieuwe artikelen toegevoegd, luidend als volgt:
 
@@ -466,7 +456,7 @@ c. het merk met het oog op de identificatie van of de venivijzing naar waren of 
 
 één en ander voor zover het gebruik door de derde plaatsvindt volgens de eerlijke gebruiken in nijverheid en handel.
 
-2. Een merk verleent de houder niet het recht een derde te verbieden om in het economisch verkeer gebruik te maken van een ouder recht van slechts plaatselijke betekenis, indien dat recht erkend is ingevolge de wettelijke bepalingen van één van de Beneluxlanden en wordt gebruikt binnen de grenzen van het grondgebied waarin het erkend wordt.
+2. Een merk verleent de houder niet het recht een derde te verbieden om in het economisch verkeer gebruik te maken van een ouder recht van slechts plaatselijke betekenis, indien dat recht erkend is ingevolge de wettelijke bepalingen van één van de Benelux-landen en wordt gebruikt binnen de grenzen van het grondgebied waarin het erkend wordt.
 
 3. Een merk verleent de houder niet het recht het gebruik daarvan te verbieden voor waren die onder dit merk door de houder of met diens toestemming in de Europese Economische Ruimte in de handel zijn gebracht, tenzij er voor de houder gegronde redenen zijn zich te verzetten tegen verdere verhandeling van de waren, met name wanneer de toestand van de waren, nadatzij in het de handelzijn.gebracht, gewijzigd of verslechterd is."
 
@@ -474,11 +464,11 @@ BB. Na artikel 2.23 worden drie nieuwe artikelen toegevoegd, luidend als volgt:
 
 "Artikel 2.23bis Normaalqebruik van het merk
 
-1. Een merk waarvan de houder vijf jaar nadat de inschrijvingsprocedure is voltooid, in het Beneluxgebied geen normaal gebruik heeft gemaakt voor de waren of diensten waarvoor het is ingeschreven, of waarvan gedurende een ononderbroken periode van vijf jaar geen gebruik is gemaakt, is vatbaar voor de beperkingen en sancties van de artikelen 2.16bis, leden [1] en 2,2.23ter,2.27,\id 2, en 2.3Oquinquies, leden 3 en 4, tenzij er een geldige reden is voor het niet-gebruik.
+1. Een merk waarvan de houder vijf jaar nadat de inschrijvingsprocedure is voltooid, in het Benelux-gebied geen normaal gebruik heeft gemaakt voor de waren of diensten waarvoor het is ingeschreven, of waarvan gedurende een ononderbroken periode van vijf jaar geen gebruik is gemaakt, is vatbaar voor de beperkingen en sancties van de artikelen 2.16bis, leden [1] en 2,2.23ter,2.27,\id 2, en 2.3Oquinquies, leden 3 en 4, tenzij er een geldige reden is voor het niet-gebruik.
 
 2. ln het in artikel 2.8, lid 2, bedoelde geval, wordt de in lid 1 bedoelde termijn van vijf jaar berekend met ingang van de datum waarop het merk niet langer voorwerp kan zijn van een weigering op absolute gronden of een oppositie of, ingeval een weigering is uitgesproken of een oppositie is ingesteld, met ingang van de datum waarop een beslissing waardoor de door het Bureau opgeworpen bezwaren op absolute gronden worden opgeheven of de oppositie wordt beëindigd, onherroepelijk is geworden of de oppositie is ingetrokken.
 
-3. Met betrekking tot inschrijvingen van internationale merken met werking in het Beneluxgebied wordt de in lid 1 bedoelde termijn van vijf jaar berekend met ingang van de datum waarop het merk niet langer kan worden geweigerd of daartegen niet langer oppositie kan worden ingesteld. Wanneer oppositie is ingesteld of wanneer kennis is gegeven van een weigering op absolute gronden, wordt de termijn berekend met ingang van de datum waarop een beslissing waardoor de oppositieprocedure wordt beëindigd, of een beslissing over de absolute weigeringsgronden onherroepelijk is geworden of waarop de oppositie is ingetrokken.
+3. Met betrekking tot inschrijvingen van internationale merken met werking in het Benelux-gebied wordt de in lid 1 bedoelde termijn van vijf jaar berekend met ingang van de datum waarop het merk niet langer kan worden geweigerd of daartegen niet langer oppositie kan worden ingesteld. Wanneer oppositie is ingesteld of wanneer kennis is gegeven van een weigering op absolute gronden, wordt de termijn berekend met ingang van de datum waarop een beslissing waardoor de oppositieprocedure wordt beëindigd, of een beslissing over de absolute weigeringsgronden onherroepelijk is geworden of waarop de oppositie is ingetrokken.
 
 4. De aanvangsdatum van de in de leden 1 en 2 bedoelde termijn van vijf jaar wordt in het register opgenomen.
 
@@ -486,7 +476,7 @@ BB. Na artikel 2.23 worden drie nieuwe artikelen toegevoegd, luidend als volgt:
 
 a. het gebruik van het merk in een op onderdelen afwijkende vorm die het onderscheidend vermogen van het merk in de vorm waarin het is ingeschreven, niet wijzigt, ongeacht of het merk in de gebruikte vorm al dan niet ook op naam van de houder is ingeschreven;
 
-b. het aanbrengen van het merk op waren of de verpakking daarvan in het Beneluxgebied, uitsluitend met het oog op uitvoer.
+b. het aanbrengen van het merk op waren of de verpakking daarvan in het Benelux-gebied, uitsluitend met het oog op uitvoer.
 
 6. Het gebruik van het merk met toestemming van de houder wordt als gebruik door de merkhouder beschouwd.
 
@@ -694,7 +684,7 @@ OO. Artikel 2.31 komt te luiden als volgt:
 
 a. de overdracht onder levenden die niet schriftelijk is vastgelegd;
 
-b. de overdracht of andere overgang die niet op het gehele Beneluxgebied betrekking heeft
+b. de overdracht of andere overgang die niet op het gehele Benelux-gebied betrekking heeft
 
 3. De overdracht van een onderneming in haar geheel houdt in dat ook het merk overgaat, tenzij het tegendeel is overeengekomen of duidelijk uit de omstandigheden blijkt. Deze bepaling is van toepassing op de verbintenis uit een overeenkomst tot overdracht van de onderneming."
 
@@ -702,7 +692,7 @@ RR. Artikel 2.32 komt te luiden als volgt:
 
 "Artikel2.32 Licentie
 
-1. Het merk kan het voorwerp zijn van licenties voor alle of voor een deel van de waren of diensten waarvoor het is ingeschreven en voor het geheel of voor een deel van het Beneluxgebied. Een licentie kan aldan niet uitsluitend zijn.
+1. Het merk kan het voorwerp zijn van licenties voor alle of voor een deel van de waren of diensten waarvoor het is ingeschreven en voor het geheel of voor een deel van het Benelux-gebied. Een licentie kan aldan niet uitsluitend zijn.
 
 2. De aan het merk verbonden rechten kunnen door de merkhouder worden ingeroepen tegen een licentiehouder die handelt in strijd met een van de bepalingen van de licentieovereenkomst inzake:
 
@@ -892,7 +882,7 @@ CCC. Na artikel4.S wordt een nieuw artikeltoegevoegd, luidend als volgt:
 
 "Artikel4.Sbis Toepasselijk recht oo merken en tekeninqen of modellen als vermogensbestanddeel
 
-1. Een merk of een tekening of model wordt als vermogensbestanddeel in zijn geheel en voor het gehele Beneluxgebied beheerst door het interne recht van het Beneluxland waar, volgens het register:
+1. Een merk of een tekening of model wordt als vermogensbestanddeel in zijn geheel en voor het gehele Benelux-gebied beheerst door het interne recht van het Benelux-land waar, volgens het register:
 
 a. de houder op de datum van de aanvraag om inschrijving zijn woonplaats of zetel had;
 
@@ -1000,7 +990,7 @@ e Protocol van 16 decembet 2014 houdende wijziging van het houdende wijziging va
 
 Protocol - heeft aangegeven welk van beide regimes op zijn merk van toepassing is. De verantwoordelijkheid voor de juistheid van deze keuze ligt bij de merkhouder; het BBIE zal daarop geen controle uitoefenen.
 
-Verder menen de Hoge Verdragsluitende Partijen dat het wenselijk is om een regeling omtrent het op merken of tekeningen of modellen als onderdeel van het vermogen toepasselijke recht in het BVIE op te nemen, dit in het verlengde van artikel 23 van de Richtlijn dat voorziet in de vestiging van zakelijke rechten op merken en wordt overgenomen in het nieuwe artikel 2.32bis BVIE. Bij ontbreken van een dergelijke regeling is immers niet duidelijk welk recht van toepassing is, nu Beneluxmerken en -tekeningen of -modellen behoren tot de rechtssfeer van
+Verder menen de Hoge Verdragsluitende Partijen dat het wenselijk is om een regeling omtrent het op merken of tekeningen of modellen als onderdeel van het vermogen toepasselijke recht in het BVIE op te nemen, dit in het verlengde van artikel 23 van de Richtlijn dat voorziet in de vestiging van zakelijke rechten op merken en wordt overgenomen in het nieuwe artikel 2.32bis BVIE. Bij ontbreken van een dergelijke regeling is immers niet duidelijk welk recht van toepassing is, nu Benelux-merken en -tekeningen of -modellen behoren tot de rechtssfeer van
 
 (drie) verschillende landen. Dit wordt nu zowel voor merken als voor tekeningen of modellen eenduidig vastgelegd in het nieuwe artikel 4.8bis. Deze bepaling is in hoge mate geïnspireerd op artikel 19 van de
 
