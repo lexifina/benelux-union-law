@@ -22,9 +22,9 @@ Overwegende dat ongeoorloofde of ongewenste fiscale praktijken vaak gepaard gaan
 
 Overwegende dat generlei vorm van fraude of misbruik geaccepteerd kan worden in een maatschappij die gestoeld is op solidariteit en een eerlijke marktwerking, waarbij alle ondernemers dezelfde kansen moeten krijgen en de staatsinkomsten gebruikt worden voor publieke doeleinden,
 
-Overwegende dat de samenwerking tussen de Beneluxlanden op het vlak van de fiscaliteit en de strijd tegen de fiscale fraude reeds sinds 2OO2 haar belang heeft bewezen, de nodige successen heeft voortgebracht en meermaals als voorbeeld heeft gefungeerd voor de Europese Unie,
+Overwegende dat de samenwerking tussen de Benelux-landen op het vlak van de fiscaliteit en de strijd tegen de fiscale fraude reeds sinds 2OO2 haar belang heeft bewezen, de nodige successen heeft voortgebracht en meermaals als voorbeeld heeft gefungeerd voor de Europese Unie,
 
-Overwegende het vertrouwen dat in deze jaren werd opgebouwd tussen de Beneluxlanden en de waarde die de landen hieraan hechten,
+Overwegende het vertrouwen dat in deze jaren werd opgebouwd tussen de Benelux-landen en de waarde die de landen hieraan hechten,
 
 1,
 
@@ -38,7 +38,7 @@ Beveelt aan
 
 Artikel 1. Doelstelling
 
-De Beneluxlanden worden uitgenodigd om
+De Benelux-landen worden uitgenodigd om
 
 a) Hun samenwerking op het vlak van de fiscaliteit en de fiscale fraudebestrijding te versterken en te vernieuwen;
 
@@ -46,7 +46,7 @@ b) Ten aanzien van de fiscaliteit en de fiscale fraudebestrijding een voortrekke
 
 Artikel2. Middel
 
-De Beneluxlanden dragen ten behoeve van het bepaalde in artikel 1 zorg voor:
+De Benelux-landen dragen ten behoeve van het bepaalde in artikel 1 zorg voor:
 
 a) Het uitwisselen van kennis, ervaringen, werkmethodes- en procedures;
 
@@ -56,7 +56,7 @@ c) Het oplossen van problemen en knelpunten die bestaan tussen de partners;
 
 d) Het bestuderen van nieuwe fraudefenomenen en -vormen;
 
-e) Het gezamenlijk optrekken binnen de Europese Unie en op internationaal niveau, door als Beneluxlanden het voorbeeld te geven, voorstellen te doen, of gezamenlijke posities in te nemen of te verdedigen.
+e) Het gezamenlijk optrekken binnen de Europese Unie en op internationaal niveau, door als Benelux-landen het voorbeeld te geven, voorstellen te doen, of gezamenlijke posities in te nemen of te verdedigen.
 
 M (201s) 7
 
@@ -86,7 +86,7 @@ Artikel 4. Strategisch overleg
 
 1. Vertegenwoordigers binnen het fiscale domein van de Ministeries van FinanciEn en de fiscale administraties plegen minstens 66n keer per jaar strategisch overleg op het niveau van directeur-generaal c.q. administrateur-generaal of directeur c.q. administrateur, dan wel hun afgevaardigde, om de voortgang van de samenwerking te bespreken, hiervoor dienstige voorstellen te doen en politieke of beleidsmatige ontwikkelingen met een grensoverschrijdende impact te com m uniceren.
 
-2. Elk Beneluxland wijst een delegatievoorzitter aan. Door of namens deze delegatievoorzitter wordt onder andere intern zorg gedragen voor de codrdinatie van de werkzaamheden, en het kenbaar maken en het bevorderen van de samenwerking binnen het betrokken Beneluxland, inclusief bij de bevoegde experts, en het terugkoppelen over het belang van de samenwerking voor de verwezenlijking van de fisca le Benelux-doelstellingen.
+2. Elk Benelux-land wijst een delegatievoorzitter aan. Door of namens deze delegatievoorzitter wordt onder andere intern zorg gedragen voor de codrdinatie van de werkzaamheden, en het kenbaar maken en het bevorderen van de samenwerking binnen het betrokken Benelux-land, inclusief bij de bevoegde experts, en het terugkoppelen over het belang van de samenwerking voor de verwezenlijking van de fisca le Benelux-doelstellingen.
 
 3. De delegatievoorzitters houden elkaar regelmatig op de hoogte van relevante ontwikkelingen en initiatieven, eventueel via tussen komst va n het Secreta riaat-Generaa l.
 
@@ -108,7 +108,7 @@ Artikel 7. I nwerkingtreding en tenuitvoerlegging
 
 L. Deze aanbeveling treedt in werking op de dag van ondertekening.
 
-2. De Beneluxlanden worden uitgenodigd de benodigde maatregelen te nemen om aan de bepalingen van deze aanbeveling uitvoering te geven.
+2. De Benelux-landen worden uitgenodigd de benodigde maatregelen te nemen om aan de bepalingen van deze aanbeveling uitvoering te geven.
 
 3. Over de uitvoering van deze aanbeveling wordt op geregelde wijze gerapporteerd. Deze rapportage geschiedt aan de Benelux Raad en minimaal een keer per jaar aan het Benelux Comit6 van Ministers.
 
