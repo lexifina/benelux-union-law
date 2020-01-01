@@ -14,11 +14,11 @@ Gelet op artikel 19, lid 4, van het Verdrag tot instelling van de Benelux Unie,
 
 Gezien beschikking M (2017) 2 van het Benelux Comité van Ministers tot benoeming van een adjunct-secreta ris-generaa I va n de Benel ux U n ie,
 
-Overwegende de besprekingen van de eerste ministers van de drie Beneluxlanden gedurende de Benelux-Top van 3 oktober 2016 te Schengen betreffende de benoeming van het nieuwe College van Secretarissen-generaal en van de secretaris-generaal van de Benelux Unie,
+Overwegende de besprekingen van de eerste ministers van de drie Benelux-landen gedurende de Benelux-Top van 3 oktober 2016 te Schengen betreffende de benoeming van het nieuwe College van Secretarissen-generaal en van de secretaris-generaal van de Benelux Unie,
 
-Overwegende dat de eerste ministers van de drie Beneluxlanden gedurende de Benelux-Top van 8 november 20L7 te Den Haag, zich baserend op een rotatie van de secretaris-generaal en de adjunct-secretarissen-generaal na een zittingstermijn van drie jaar, overeenstemming hebben bereikt over een gezamenlijke verklaring ter verduidelijking van de uitlegging van artikel 19, derde lid, van bovengenoemd Verdrag, welke werd ondertekend op 10 december 20L8 door de ministers van
+Overwegende dat de eerste ministers van de drie Benelux-landen gedurende de Benelux-Top van 8 november 20L7 te Den Haag, zich baserend op een rotatie van de secretaris-generaal en de adjunct-secretarissen-generaal na een zittingstermijn van drie jaar, overeenstemming hebben bereikt over een gezamenlijke verklaring ter verduidelijking van de uitlegging van artikel 19, derde lid, van bovengenoemd Verdrag, welke werd ondertekend op 10 december 20L8 door de ministers van
 
-Buitenlandse Zaken van de drie Beneluxlanden,
+Buitenlandse Zaken van de drie Benelux-landen,
 
 Overwegende het voorstel om, in het kader van het aldus ingestelde rotatiesysteem, het mandaat van het huidige Nederlands lid van het College van Secretarissen-generaal te beëindigen,
 
