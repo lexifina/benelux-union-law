@@ -12,11 +12,11 @@ Het Benelux Comité van Ministers,
 
 Gelet op artikel L9 van het Verdrag tot instelling van de Benelux Unie,
 
-Overwegende de besprekingen van de eerste ministers van de drie Beneluxlanden gedurende de Benelux-Top van 3 oktober 201,6 te Schengen betreffende de benoeming van het nieuwe College van Secretarissen-generaal en van de secretaris-generaal van de Benelux Unie,
+Overwegende de besprekingen van de eerste ministers van de drie Benelux-landen gedurende de Benelux-Top van 3 oktober 201,6 te Schengen betreffende de benoeming van het nieuwe College van Secretarissen-generaal en van de secretaris-generaal van de Benelux Unie,
 
-Overwegende dat de eerste ministers van de drie Beneluxlanden gedurende de Benelux-Top van 8 november 2OI7 le Den Haag, zich baserend op een rotatie van de secretaris-generaal en de adjunct-secretarissen-generaal na een zittingstermijn van drie jaar, overeenstemming hebben bereikt over een gezamenlijke verklaring ter verduidelijking van de uitlegging van artikel 19, derde lid, van bovengenoemd Verdrag, welke werd ondertekend op 10 december 2018 door de ministers van
+Overwegende dat de eerste ministers van de drie Benelux-landen gedurende de Benelux-Top van 8 november 2OI7 le Den Haag, zich baserend op een rotatie van de secretaris-generaal en de adjunct-secretarissen-generaal na een zittingstermijn van drie jaar, overeenstemming hebben bereikt over een gezamenlijke verklaring ter verduidelijking van de uitlegging van artikel 19, derde lid, van bovengenoemd Verdrag, welke werd ondertekend op 10 december 2018 door de ministers van
 
-Buitenlandse Zaken van de drie Beneluxlanden,
+Buitenlandse Zaken van de drie Benelux-landen,
 
 Overwegende het voorstel om, in het kader van het aldus ingestelde rotatiesysteem, het huidige Luxemburgs lid van het College van Secretarissen-generaal te benoemen in de functie van secretaris-generaal, tot en met 31" december 2022,
 
