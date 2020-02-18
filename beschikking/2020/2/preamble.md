@@ -12,7 +12,7 @@ Gelet op artikel 1, onder b), van het Protocol van 29 april 1969 inzake de afsch
 
 Gezien het Internationaal Verdrag betreffende normen inzake opleiding, diplomering en wachtdienst van personeel van vissersschepen (STCW-F-verdrag!},
 
-Overwegende dat de onderdanen van de Beneluxlanden, ingevolge de toepassing van artikel 2, lid 2 onder b), van het Verdrag tot instelling van de Benelux Economische Unie van 3 februari 1958 op de visserij in de territoriale wateren van het Koninkrijk België en het Koninkrijk der Nederlanden, dezelfde behandeling genieten als de eigen onderdanen voor wat betreft de uitoefening van economische en beroepswerkzaamheden, met inbegrip van de verlening van diensten,
+Overwegende dat de onderdanen van de Benelux-landen, ingevolge de toepassing van artikel 2, lid 2 onder b), van het Verdrag tot instelling van de Benelux Economische Unie van 3 februari 1958 op de visserij in de territoriale wateren van het Koninkrijk België en het Koninkrijk der Nederlanden, dezelfde behandeling genieten als de eigen onderdanen voor wat betreft de uitoefening van economische en beroepswerkzaamheden, met inbegrip van de verlening van diensten,
 
 Overwegende dat, in het Koninkrijk België en het Koninkrijk der Nederlanden, de beroepswerkzaamheden van personeel van vissersschepen moeten worden gecertificeerd overeenkomstig het STCW-F-verdrag, onverminderd het bepaalde in richtlijn 2005/36/EG van het Europees Parlement en de Raad van 7 september 2005 betreffende de erkenning van beroepskwalificaties,
 
