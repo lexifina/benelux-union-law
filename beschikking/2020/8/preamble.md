@@ -12,9 +12,9 @@ Gezien voorschrift 1/3, paragraaf 2 en 5, van de bijlage bij het Internationaal 
 
 Gezien artikel 7, paragraaf 1bis en 3bis, van richtlijn 2008/106/EG van het Europees Parlement en de Raad van 19 november 2008 inzake het minimum opleidingsniveau van zeevarenden (herschikking),
 
-Overwegende het gezamenlijk belang van de Beneluxlanden om onderling een regeling te treffen met betrekking tot de erkenning van de vaarbevoegdheidsbewijzen (de zogenoemde Certificates of Competency/CoC) van zeevarenden voor wat betreft beperkingen tot reizen nabij de kust zoals door de Beneluxlanden omschreven,
+Overwegende het gezamenlijk belang van de Benelux-landen om onderling een regeling te treffen met betrekking tot de erkenning van de vaarbevoegdheidsbewijzen (de zogenoemde Certificates of Competency/CoC) van zeevarenden voor wat betreft beperkingen tot reizen nabij de kust zoals door de Benelux-landen omschreven,
 
-Overwegende dat de Beneluxlanden de vaarbevoegdheidsbewijzen van zeevarenden voor wat betreft beperkingen tot reizen nabij de kust zoals door hun omschreven zullen erkennen indien aan alle vereisten van het STCW-verdrag is voldaan, met dien verstande dat:
+Overwegende dat de Benelux-landen de vaarbevoegdheidsbewijzen van zeevarenden voor wat betreft beperkingen tot reizen nabij de kust zoals door hun omschreven zullen erkennen indien aan alle vereisten van het STCW-verdrag is voldaan, met dien verstande dat:
 
 1) Reizen nabij de kust zijn omschreven door België en Nederland,
 
@@ -24,8 +24,8 @@ Overwegende dat de Beneluxlanden de vaarbevoegdheidsbewijzen van zeevarenden voo
 
 4) De grenzen van reizen nabij de kust zijn opgenomen in de vaarbevoegdheidsbewijzen, voor zover dit in overeenstemming is met het STCW-verdrag,
 
-Overwegende dat het aldus mogelijk is om tussen de Beneluxlanden een regeling te treffen welke voldoet aan voorschrift 1/3, paragraaf 2 en 5, van de bijlage bij het STCW-verdrag, t “International Convention on Standards of Training, Certification and Watchkeeping for Seafarers”.
+Overwegende dat het aldus mogelijk is om tussen de Benelux-landen een regeling te treffen welke voldoet aan voorschrift 1/3, paragraaf 2 en 5, van de bijlage bij het STCW-verdrag, t “International Convention on Standards of Training, Certification and Watchkeeping for Seafarers”.
 
-Overwegende dat dergelijke regeling geen afbreuk doet aan de tussen de Beneluxlanden geldende afspraken zoals neergelegd in beschikking M (2016) 6 van het Benelux Comité van Ministers betreffende de intra-Benelux wederzijdse erkenning van maritieme trainingsinstituten en de door deze instituten afgegeven bekwaamheidsbewijzen voor zeevarenden (wat betreft de zogenoemde Certificates of Proficiency/CoP),
+Overwegende dat dergelijke regeling geen afbreuk doet aan de tussen de Benelux-landen geldende afspraken zoals neergelegd in beschikking M (2016) 6 van het Benelux Comité van Ministers betreffende de intra-Benelux wederzijdse erkenning van maritieme trainingsinstituten en de door deze instituten afgegeven bekwaamheidsbewijzen voor zeevarenden (wat betreft de zogenoemde Certificates of Proficiency/CoP),
 
 Heeft het volgende beslist:
