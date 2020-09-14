@@ -1,37 +1,33 @@
 # Beschikking van het Benelux Comité van Ministers tot benoeming van een raadsheer en plaatsvervangend raadsheer in het Benelux-Gerechtshof
 
-'i].,.Hut!1,$l!:l#'' coMlTf vAN MtNtsrERs coM[f DE MtNtsrREs
+COMITE VAN MINISTERS COMITE DE MINISTRES
 
-BESCHIKKING van het Benelux Comit6 van Ministers tot benoeming van een raadsheer en een plaatsvervangend raadsheer in het Benelux-Gerechtshof
+BESCHIKKING van het Benelux Comité van Ministers tot benoeming van een raadsheer en een plaatsvervangend raadsheer in het Benelux-Gerechtshof
 
 M (2020) 13
 
-Het Benelux Comit6 van Ministers,
+Het Benelux Comité van Ministers,
 
-Gelet op artikel 3, leden 1 tot en met 3, van het Verdrag betreffende de instelling en het statuut van een Benelux-Gerechtshof, ondertekend te Brussel op 31 maart 1"965, zoals laatst gewijzigd door het op 15 oktober 2Ot2 te Luxemburg ondertekende Protocol,
+Gelet op artikel 3, leden 1 tot en met 3, van het Verdrag betreffende de instelling en het statuut van een Benelux-Gerechtshof, ondertekend te Brussel op 31 maart 1965, zoals laatst gewijzigd door het op 15 oktober 2012 te Luxemburg ondertekende Protocol,
 
-Overwegende dat het Benelux Comit6 van Ministers op 1-8 februari 2020 akte heeft verleend van het ontslag van de heer Alain Smetryns als raadsheer in het Benelux-Gerechtshof,
+Overwegende dat het Benelux Comité van Ministers op 18 februari 2020 akte heeft verleend van het ontslag van de heer Alain Smetryns als raadsheer in het Benelux-Gerechtshof,
 
 Op voordracht van de Belgische minister van Justitie,
 
-F{eeft het volgende beslist:
+Heeft het volgende beslist:
 
-Artikell
+Artikei 1
 
 Mevrouw Beatrijs Deconinck, plaatsvervangend raadsheer in het Benelux-Gerechtshof, wordt benoemd tot raadsheer in het Benelux-Gerechtshof.
 
-Artikel2
+Artikel 2
 
-Mevrouw Marie-Claire Ernotte, raadsheer in het Hof van Cassatie van Belgi6, wordt benoemd tot plaatsvervangend raadsheer in het Benelux-Gerechtshof.
+Mevrouw Marie-Claire Ernotte, raadsheer in het Hof van Cassatie van Belgié, wordt benoemd tot plaatsvervangend raadsheer in het Benelux-Gerechtshof.
 
-Artikel3
+Artikel 3
 
-Deze beschikking treedt in werking op de dag van ondertekening
+Deze beschikking treedt in werking op de dag van ondertekening.
 
-Gedaan te
+Gedaan te Ven floes 6 ,op lafp2.0
 
-A", Lluo t ,"e/uz
-
-De Voorzitter van h van Ministers,
-
-S 31.4 .
+De Voorzitter van het/B Comité van Ministers,
