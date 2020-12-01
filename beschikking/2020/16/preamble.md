@@ -18,6 +18,6 @@ Overwegende dat dergelijke uitbreiding van het intra-Benelux proefproject releva
 
 Overwegende dat er in bovengenoemde verordening op wordt gewezen dat toegangspunten voor bevoegde instanties kunnen worden ingesteld om de kosten voor zowel bevoegde instanties als marktdeelnemers tot een minimum te beperken, en dat de lidstaten ook kunnen overeenkomen gezamenlijke toegangspunten te creëren voor hun respectieve bevoegde instanties,
 
-Overwegende dat de Beneluxlanden aldus een voortrekkersrol wensen te blijven vervullen binnen de Europese Unie en binnen de Economische Commissie voor Europa van de Verenigde Naties op het gebied van onderzoek naar de betrouwbaarheid en de veiligheid van de digitale vrachtbrief, alsook van elektronische informatie over goederenvervoer meer algemeen,
+Overwegende dat de Benelux-landen aldus een voortrekkersrol wensen te blijven vervullen binnen de Europese Unie en binnen de Economische Commissie voor Europa van de Verenigde Naties op het gebied van onderzoek naar de betrouwbaarheid en de veiligheid van de digitale vrachtbrief, alsook van elektronische informatie over goederenvervoer meer algemeen,
 
 Heeft het volgende beslist:
