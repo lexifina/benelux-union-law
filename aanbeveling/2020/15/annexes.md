@@ -20,7 +20,7 @@ Alleen personen die hebben deelgenomen aan de voorbereiding en uitvoering van te
 
 De deelname aan de vuurwerkevenementen moet hebben plaatsgevonden in het kader van een activiteit als assistent bij vuurwerkevenementen binnen de laatste vijf jaar voorafgaand aan de cursus.
 
-Rekening houdend met de grote verscheidenheid aan artikelen die mogelijk is in de categorie P2, en het ontbreken van gepaste opleidingen die al deze mogelijke soorten artikelen behandelen, kan de bevoegde overheid van het betrokken Beneluxland voor deze categorie specifieke eisen opleggen en hierbij afwijken van de eis van deelname aan vuurwerkevenementen.
+Rekening houdend met de grote verscheidenheid aan artikelen die mogelijk is in de categorie P2, en het ontbreken van gepaste opleidingen die al deze mogelijke soorten artikelen behandelen, kan de bevoegde overheid van het betrokken Benelux-land voor deze categorie specifieke eisen opleggen en hierbij afwijken van de eis van deelname aan vuurwerkevenementen.
 
 Voorwaarde inhoud examen
 
@@ -114,10 +114,10 @@ Bij de aanvraag om dergelijke aanwijzing worden door de aanvrager, die de leefti
 
 - de soorten pyrotechnische artikelen waarop de aanvraag betrekking heeft;
 
-- een uittreksel uit het strafregister, een verklaring omtrent het gedrag of enig ander bewijs overeenkomstig het interne recht van het betrokken Beneluxland, niet ouder dan zes maanden, waaruit blijkt dat de aanvrager geen gedragingen heeft begaan die een bezwaar vormen voor het verrichten van de handelingen waarop de aanvraag betrekking heeft.
+- een uittreksel uit het strafregister, een verklaring omtrent het gedrag of enig ander bewijs overeenkomstig het interne recht van het betrokken Benelux-land, niet ouder dan zes maanden, waaruit blijkt dat de aanvrager geen gedragingen heeft begaan die een bezwaar vormen voor het verrichten van de handelingen waarop de aanvraag betrekking heeft.
 
 De aanvrager toont bij de aanvraag tevens aan dat zijn aansprakelijkheid op een naar het oordeel van het bevoegd gezag genoegzame wijze is gedekt door verzekering of andere financiële zekerheid op naam van de aanvrager dan wel op naam van diens werkgever of opdrachtgever.
 
 De zekerheid bedraagt ten minste EUR 2.500.000,00 per gebeurtenis en wordt in ieder geval in stand gehouden tot het moment waarop de vergunning vervalt.
 
-Met een uittreksel uit het strafregister, verklaring omtrent het gedrag of ander toepasselijk bewijs wordt gelijkgesteld een overeenkomstig bewijs afgegeven door een daartoe bevoegde instantie in een andere EU-lidstaat dan wel in een staat, niet zijnde een EU-lidstaat, die partij is bij een daartoe strekkend of mede daartoe strekkend verdrag dat het betrokken Beneluxland bindt, op basis van onderzoekingen of documenten die een beschermingsniveau bieden dat ten minste gelijkwaardig is aan het beschermingsniveau dat met de nationale onderzoekingen of documenten wordt geboden, mits dat bewijs niet ouder is dan zes maanden.
+Met een uittreksel uit het strafregister, verklaring omtrent het gedrag of ander toepasselijk bewijs wordt gelijkgesteld een overeenkomstig bewijs afgegeven door een daartoe bevoegde instantie in een andere EU-lidstaat dan wel in een staat, niet zijnde een EU-lidstaat, die partij is bij een daartoe strekkend of mede daartoe strekkend verdrag dat het betrokken Benelux-land bindt, op basis van onderzoekingen of documenten die een beschermingsniveau bieden dat ten minste gelijkwaardig is aan het beschermingsniveau dat met de nationale onderzoekingen of documenten wordt geboden, mits dat bewijs niet ouder is dan zes maanden.
