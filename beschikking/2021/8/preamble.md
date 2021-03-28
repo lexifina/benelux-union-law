@@ -10,6 +10,6 @@ Gelet op artikel 6, leden 2 tot en met 4, van het Aanvullend Protocol bij het Ve
 
 Gezien beschikking M {2014} 14 van het Benelux Comité van Ministers tot vaststelling van de modaliteiten betreffende de benoeming van de Raadgevende Commissie bevoegd inzake de rechtsbescherming van personen in dienst van de Benelux-Organisatie voor de Intellectuele Eigendom {merken en tekeningen of modellen},
 
-Overwegende het verzoek van de Directeur-Generaal van het Benelux-Bureau voor de intellectuele Eigendom, de personeelsvertegenwoordiging van het Benelux-Bureau voor de Intellectuele Eigendom gehoord hebbende, met betrekking tot de herbenoeming van de door de Beneluxlanden voorgedragen kandidaten voor de Raadgevende Commissie bevoegd inzake de rechtsbescherming van personen in dienst van de Benelux-Organisatie voor de Intellectuele Eigendom {merken en tekeningen of modellen},
+Overwegende het verzoek van de Directeur-Generaal van het Benelux-Bureau voor de intellectuele Eigendom, de personeelsvertegenwoordiging van het Benelux-Bureau voor de Intellectuele Eigendom gehoord hebbende, met betrekking tot de herbenoeming van de door de Benelux-landen voorgedragen kandidaten voor de Raadgevende Commissie bevoegd inzake de rechtsbescherming van personen in dienst van de Benelux-Organisatie voor de Intellectuele Eigendom {merken en tekeningen of modellen},
 
 Heeft het volgende beslist:
