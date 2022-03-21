@@ -4,7 +4,7 @@ COMITÉ VAN MINISTERS COMITÉ DE MINISTRES
 
 Nr 27 COL (copie S+M)
 
-BESCHIKKING 27.03.2022 van het Benelux Comité van Ministers tot wijziging, wat betreft de maximum toegestane massa, van beschikking M (89) 7 van het Comité van Ministers van de Benelux Economische Unie inzake de afmetingen en massa's van bedrijfsvoertuigen en personenauto's welke in het internationale verkeer op het grondgebied van een Beneluxland worden toegelaten
+BESCHIKKING 27.03.2022 van het Benelux Comité van Ministers tot wijziging, wat betreft de maximum toegestane massa, van beschikking M (89) 7 van het Comité van Ministers van de Benelux Economische Unie inzake de afmetingen en massa's van bedrijfsvoertuigen en personenauto's welke in het internationale verkeer op het grondgebied van een Benelux-land worden toegelaten
 
 Het Benelux Comité van Ministers,
 
@@ -24,19 +24,19 @@ Artikel 3 van beschikking M {89} 7 van het Comité van Ministers van de Benelux 
 
 2. In afwijking van het eerste lid, mag voor een samengestelde voertuigcombinatie waarvan het trekkende voertuig een door alternatieve brandstoffen aangedreven voertuig is in de zin van artikel 2 van richtlijn 96/53/EG, de maximum toegestane massa worden verhoogd met de voor de alternatieve brandstoftechnologie vereiste extra massa tot ten hoogste 45.000 kg. Voor een samengestelde voertuigcombinatie waarvan het trekkende voertuig een emissievrij voertuig is in de zin van artikel 2 van richtlijn 96/53/EG, mag de maximum toegestane massa worden verhoogd met de voor de transmissietechnologie vereiste extra massa tot ten hoogste 46.000 kg.
 
-3. De bepalingen van het eerste en tweede lid laten de toepassing onverlet van de in elk Beneluxland geldende voorschriften inzake het wegverkeer op grond waarvan het gewicht van voertuigen op bepaalde wegen of kunstwerken kan worden beperkt, alsook van eventuele lokale beperkingen betreffende maximaal toegestane massa's van voertuigen die gebruikt mogen worden in gespecificeerde gebieden of op gespecificeerde wegen waar de infrastructuur niet geschikt is voor zware voertuigen.
+3. De bepalingen van het eerste en tweede lid laten de toepassing onverlet van de in elk Benelux-land geldende voorschriften inzake het wegverkeer op grond waarvan het gewicht van voertuigen op bepaalde wegen of kunstwerken kan worden beperkt, alsook van eventuele lokale beperkingen betreffende maximaal toegestane massa's van voertuigen die gebruikt mogen worden in gespecificeerde gebieden of op gespecificeerde wegen waar de infrastructuur niet geschikt is voor zware voertuigen.
 
-4. Onverminderd de bepalingen van het derde lid, mag de maximum toegestane massa, voor vervoer met speciale voertuigen of voertuigcombinaties, meer bedragen dan de in het eerste en tweede lid bepaalde waarden, voor zover dergelijk gewicht is toegestaan op grond van de voorschriften inzake het wegverkeer van elk Beneluxland waar het betrokken vervoer wordt verricht en voor zover wordt voldaan aan alle uit die voorschriften voortvloeiende voorwaarden.”
+4. Onverminderd de bepalingen van het derde lid, mag de maximum toegestane massa, voor vervoer met speciale voertuigen of voertuigcombinaties, meer bedragen dan de in het eerste en tweede lid bepaalde waarden, voor zover dergelijk gewicht is toegestaan op grond van de voorschriften inzake het wegverkeer van elk Benelux-land waar het betrokken vervoer wordt verricht en voor zover wordt voldaan aan alle uit die voorschriften voortvloeiende voorwaarden.”
 
 Artikel 2
 
 1. Deze beschikking treedt in werking op de dag van ondertekening.
 
-2. De Beneluxlanden doen de nodige wettelijke, regelgevende en bestuursrechtelijke bepalingen in werking treden om uiterlijk twaalf maanden na de in het eerste lid bedoelde dag van ondertekening aan de bepalingen van deze beschikking te voldoen.
+2. De Benelux-landen doen de nodige wettelijke, regelgevende en bestuursrechtelijke bepalingen in werking treden om uiterlijk twaalf maanden na de in het eerste lid bedoelde dag van ondertekening aan de bepalingen van deze beschikking te voldoen.
 
-3. Wanneer de Beneluxlanden de in het tweede lid bedoelde bepalingen vaststellen, wordt in die bepalingen zelf of bij de officiële bekendmaking ervan naar deze beschikking verwezen.
+3. Wanneer de Benelux-landen de in het tweede lid bedoelde bepalingen vaststellen, wordt in die bepalingen zelf of bij de officiële bekendmaking ervan naar deze beschikking verwezen.
 
-4. De Beneluxlanden dragen elk wat hun betreft zorg voor de mededeling van de in het tweede lid bedoelde bepalingen aan de Europese Commissie, indien en voor zover vereist door richtlijn 96/53/EG of door enige andere in het kader van de Europese Unie vastgestelde rechtshandeling.
+4. De Benelux-landen dragen elk wat hun betreft zorg voor de mededeling van de in het tweede lid bedoelde bepalingen aan de Europese Commissie, indien en voor zover vereist door richtlijn 96/53/EG of door enige andere in het kader van de Europese Unie vastgestelde rechtshandeling.
 
 Gedaan te Kevenbng ‚op 24 oat W/V 4
 
@@ -46,7 +46,7 @@ De Voorzitter van het Benelux Comité van Ministers,
 
 J. Asselborn
 
-Gemeenschappelijke memorie van toelichting bij beschikking M (2022) 3 van het Benelux Comité van Ministers tot wijziging, wat betreft de maximum toegestane massa, van beschikking M (89) 7 van het Comité van Ministers van de Benelux Economische Unie inzake de afmetingen en massa’s van bedrijfsvoertuigen en personenauto’s welke in het internationale verkeer op het grondgebied van een Beneluxland worden toegelaten
+Gemeenschappelijke memorie van toelichting bij beschikking M (2022) 3 van het Benelux Comité van Ministers tot wijziging, wat betreft de maximum toegestane massa, van beschikking M (89) 7 van het Comité van Ministers van de Benelux Economische Unie inzake de afmetingen en massa’s van bedrijfsvoertuigen en personenauto’s welke in het internationale verkeer op het grondgebied van een Benelux-land worden toegelaten
 
 Op grond van richtlijn 96/53/EG van de Raad van 25 juli 1996 houdende vaststelling, voor bepaalde aan het verkeer binnen de Gemeenschap deelnemende wegvoertuigen, van de in het nationale en het internationale verkeer maximaal toegestane afmetingen, en van de in het internationale verkeer maximaal toegestane gewichten? (hierna: “richtlijn 96/53/EG”) geldt in het internationale verkeer op het grondgebied van de EU-lidstaten standaard een maximaal toegestaan gewicht van 40 ton.
 
@@ -64,6 +64,6 @@ Daartoe wordt enerzijds de huidige bepaling van artikel 3 van beschikking M (89)
 
 Daarnaast wordt volledigheidshalve een derde lid aan artikel 3 toegevoegd om in beschikking M (89) 7, ten aanzien van de bepalingen over de maximaal toegestane massa, dezelfde uitzonderingen te vermelden als in artikel 7 van richtlijn 96/53/EG.
 
-Ook wordt een vierde lid aan artikel 3 toegevoegd om in beschikking M (89) 7, ten aanzien van de bepalingen over de maximaal toegestane massa, rekening te houden met uitzonderingen welke heden in het binnenlands vervoer van de Beneluxlanden gelden ten aanzien van speciale voertuigen of voertuigcombinaties met een hoger gewicht, en in het bijzonder de mogelijkheid om er onder bepaalde voorwaarden met voertuigen of voertuigcombinaties van 50 ton te rijden. In het vervoer tussen twee of meer Beneluxlanden onderling, zullen deze uitzonderingen evenwel slechts aangehouden kunnen worden voor zover dit in elk van de betrokken Beneluxlanden is toegestaan en cumulatief aan de daartoe door hun gestelde voorwaarden wordt voldaan.
+Ook wordt een vierde lid aan artikel 3 toegevoegd om in beschikking M (89) 7, ten aanzien van de bepalingen over de maximaal toegestane massa, rekening te houden met uitzonderingen welke heden in het binnenlands vervoer van de Benelux-landen gelden ten aanzien van speciale voertuigen of voertuigcombinaties met een hoger gewicht, en in het bijzonder de mogelijkheid om er onder bepaalde voorwaarden met voertuigen of voertuigcombinaties van 50 ton te rijden. In het vervoer tussen twee of meer Benelux-landen onderling, zullen deze uitzonderingen evenwel slechts aangehouden kunnen worden voor zover dit in elk van de betrokken Benelux-landen is toegestaan en cumulatief aan de daartoe door hun gestelde voorwaarden wordt voldaan.
 
-De Beneluxlanden engageren zich om hun bestaande wet- of regelgeving zo nodig aan te passen om de beoogde extra marges voor door alternatieve brandstoffen aangedreven en emissievrije voertuigen ten volle te realiseren, en dit uiterlijk twaalf maanden na de datum van ondertekening van deze beschikking. Indien dergelijke aanpassingen in de interne rechtsorde van een Beneluxland aanleiding zouden geven tot kennisgeving aan de Europese Commissie overeenkomstig artikel 11 van richtlijn 96/53/EG of overeenkomstig enig ander Europeesrechtelijk voorschrift, draagt elk betrokken Beneluxland daar zelf zorg voor.
+De Benelux-landen engageren zich om hun bestaande wet- of regelgeving zo nodig aan te passen om de beoogde extra marges voor door alternatieve brandstoffen aangedreven en emissievrije voertuigen ten volle te realiseren, en dit uiterlijk twaalf maanden na de datum van ondertekening van deze beschikking. Indien dergelijke aanpassingen in de interne rechtsorde van een Benelux-land aanleiding zouden geven tot kennisgeving aan de Europese Commissie overeenkomstig artikel 11 van richtlijn 96/53/EG of overeenkomstig enig ander Europeesrechtelijk voorschrift, draagt elk betrokken Benelux-land daar zelf zorg voor.
