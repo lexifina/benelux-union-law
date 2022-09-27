@@ -12,11 +12,11 @@ Gelet op artikel 6, lid 2, onder a), van het Verdrag tot instelling van de Benel
 
 Gelet op artikel 1, onder b), van het Protocol van 29 april 1969 inzake de afschaffing van controles en formaliteiten aan de binnengrenzen van de Benelux en inzake de opheffing van de belemmeringen van het vrije verkeer,
 
-Overwegende dat de bevoegde autoriteiten van de drie Beneluxlanden, in toepassing van artikel 6 van beschikking M (2020) 14 betreffende de invoering van een pyro-pass, onderling overleg hebben gevoerd over de uitvoering van die beschikking,
+Overwegende dat de bevoegde autoriteiten van de drie Benelux-landen, in toepassing van artikel 6 van beschikking M (2020) 14 betreffende de invoering van een pyro-pass, onderling overleg hebben gevoerd over de uitvoering van die beschikking,
 
 Overwegende dat uit dit overleg de noodzaak is gebleken om het model van de pyro-pass dat is opgenomen in bijlage bij beschikking M (2020) 14 aan te passen, teneinde de daarop voorkomende persoonlijke gegevens te minimaliseren in het licht van verordening (EU) 2016/679 van het Europees Parlement en de Raad van 27 april 2016 betreffende de bescherming van natuurlijke personen in verband met de verwerking van persoonsgegevens en betreffende het vrije verkeer van die gegevens en tot intrekking van richtlijn 95/46/EG (algemene verordening gegevensbescherming),
 
-Overwegende dat uit dat overleg tevens de wenselijkheid is gebleken om de bevoegde autoriteiten van een ander Beneluxland voor controledoeleinden toegang te geven tot het in artikel 4, lid 1, van beschikking M (2020) 14 bedoelde register,
+Overwegende dat uit dat overleg tevens de wenselijkheid is gebleken om de bevoegde autoriteiten van een ander Benelux-land voor controledoeleinden toegang te geven tot het in artikel 4, lid 1, van beschikking M (2020) 14 bedoelde register,
 
 Overwegende dat het nodig is om meer tijd te voorzien voor een behoorlijke tenuitvoerlegging van beschikking M (2020) 14,
 
@@ -28,7 +28,7 @@ Artikel 1. Wijziging van beschikking M (2020) 14
 
 2. Na artikel 4, lid 2, van beschikking M (2020) 14, wordt een als volgt luidend lid 2bis toegevoegd:
 
-“2bis. De bevoegde autoriteiten nemen de nodige maatregelen opdat het in lid 1 van onderhavig artikel bedoelde register tevens geraadpleegd kan worden door een bevoegde autoriteit van een ander Beneluxland.”
+“2bis. De bevoegde autoriteiten nemen de nodige maatregelen opdat het in lid 1 van onderhavig artikel bedoelde register tevens geraadpleegd kan worden door een bevoegde autoriteit van een ander Benelux-land.”
 
 3. In artikel 7, lid 2, van beschikking M (2020) 14, worden de woorden “twee jaar” vervangen door “drie jaar”,
 
@@ -36,7 +36,7 @@ Artikel 2. Inwerkingtreding
 
 1. Deze beschikking treedt in werking op de dag van ondertekening.
 
-2. De Beneluxlanden doen de nodige bepalingen in werking treden om aan de bepalingen van deze beschikking te voldoen, met inachtneming van het bepaalde in artikel 7, leden 2, 3 en 4, van beschikking M (2020) 14 en binnen de termijn zoals gewijzigd door artikel 1, lid 3, van onderhavige beschikking.
+2. De Benelux-landen doen de nodige bepalingen in werking treden om aan de bepalingen van deze beschikking te voldoen, met inachtneming van het bepaalde in artikel 7, leden 2, 3 en 4, van beschikking M (2020) 14 en binnen de termijn zoals gewijzigd door artikel 1, lid 3, van onderhavige beschikking.
 
 Gedaan te ‚op
 
@@ -158,7 +158,7 @@ Number of the document in the register:
 
 Gemeenschappelijke memorie van toelichting bij beschikking M(2022) 9 tot wijziging van beschikking M (2020) 14 van het Benelux Comité van Ministers betreffende de invoering van een pyro-pass
 
-In toepassing van artikel 6 van beschikking M (2020) 14 van het Benelux Comité van Ministers betreffende de invoering van een pyro-pass, hebben de bevoegde autoriteiten van de Beneluxlanden onderling overleg gevoerd over de concrete uitvoering van deze beschikking tegen de in artikel 7, lid 2, van de beschikking bedoelde termijn. Naar aanleiding van dit overleg, werd voorgesteld om de volgende drie wijzigingen in deze beschikking aan te brengen:
+In toepassing van artikel 6 van beschikking M (2020) 14 van het Benelux Comité van Ministers betreffende de invoering van een pyro-pass, hebben de bevoegde autoriteiten van de Benelux-landen onderling overleg gevoerd over de concrete uitvoering van deze beschikking tegen de in artikel 7, lid 2, van de beschikking bedoelde termijn. Naar aanleiding van dit overleg, werd voorgesteld om de volgende drie wijzigingen in deze beschikking aan te brengen:
 
 1. Wijziging van het model voor de pyro-pass
 
@@ -166,12 +166,12 @@ Het in bijlage bij beschikking M (2020) 14 opgenomen model van de pyro-pass voor
 
 2. Wederzijdse toegang tot elkaars nationale registers
 
-Het in artikel 4, lid 1, van beschikking M (2020) 14 bedoelde register moet door een marktdeelnemer geraadpleegd kunnen worden, om te kunnen verifiëren of een aan hem getoonde pyro-pass wel geldig is. Voor controledoeleinden blijkt het wenselijk dat dergelijke raadpleging ook mogelijk wordt gemaakt voor de bevoegde autoriteiten. Daartoe wordt een nieuw lid 2bis ingevoegd in artikel 4 van beschikking M (2020) 14. Het is de bedoeling dat de bevoegde autoriteiten van de drie Beneluxlanden onderling afspraken maken, conform de algemene verordening gegevensbescherming, opdat het register van een land ook door de bevoegde autoriteiten van de andere twee landen geraadpleegd kan worden. In principe volstaat een “hit/no hit” bevraging, zoals die principieel ook geldt voor marktdeelnemers, opdat de bevoegde autoriteiten de nodige controles kunnen uitvoeren ingeval een pyro-pass in meer dan één land wordt gebruikt. Zo nodig, kunnen de bevoegde autoriteiten ook andere modaliteiten overeenkomen, doch steeds met inachtneming van de algemene verordening gegevensbescherming.
+Het in artikel 4, lid 1, van beschikking M (2020) 14 bedoelde register moet door een marktdeelnemer geraadpleegd kunnen worden, om te kunnen verifiëren of een aan hem getoonde pyro-pass wel geldig is. Voor controledoeleinden blijkt het wenselijk dat dergelijke raadpleging ook mogelijk wordt gemaakt voor de bevoegde autoriteiten. Daartoe wordt een nieuw lid 2bis ingevoegd in artikel 4 van beschikking M (2020) 14. Het is de bedoeling dat de bevoegde autoriteiten van de drie Benelux-landen onderling afspraken maken, conform de algemene verordening gegevensbescherming, opdat het register van een land ook door de bevoegde autoriteiten van de andere twee landen geraadpleegd kan worden. In principe volstaat een “hit/no hit” bevraging, zoals die principieel ook geldt voor marktdeelnemers, opdat de bevoegde autoriteiten de nodige controles kunnen uitvoeren ingeval een pyro-pass in meer dan één land wordt gebruikt. Zo nodig, kunnen de bevoegde autoriteiten ook andere modaliteiten overeenkomen, doch steeds met inachtneming van de algemene verordening gegevensbescherming.
 
 t Verordening (EU) 2016/679 van het Europees Parlement en de Raad van 27 april 2016 betreffende de bescherming van natuurlijke personen in verband met de verwerking van persoonsgegevens en betreffende het vrije verkeer van die gegevens en tot intrekking van richtlijn 95/46/EG (algemene verordening gegevensbescherming) (PB L 119 van 4.5.2016, blz. 1).
 
 3. Verlenging van de uitvoeringstermijn
 
-Daarnaast is gebleken dat de drie Beneluxlanden meer tijd nodig hebben om de tenuitvoerlegging van beschikking M (2020) 14 zowel op normatief gebied als wat betreft het te creëren register tot een goed einde te kunnen brengen. Bijgevolg wordt de uiterlijke termijn voor die tenuitvoerlegging ‚met een jaar verlengd, zijnde tot 7 december 2023.
+Daarnaast is gebleken dat de drie Benelux-landen meer tijd nodig hebben om de tenuitvoerlegging van beschikking M (2020) 14 zowel op normatief gebied als wat betreft het te creëren register tot een goed einde te kunnen brengen. Bijgevolg wordt de uiterlijke termijn voor die tenuitvoerlegging ‚met een jaar verlengd, zijnde tot 7 december 2023.
 
-Voor de uitvoering van onderhavige beschikking geldt voor het overige hetzelfde als voor beschikking M (2020) 14, in die zin dat het de boelding is dat de in punten 1 en 2 hierboven bedoelde wijzigingen integraal worden meegenomen in de — reeds in voorbereiding zijnde — uitvoeringsmaatregelen die de Beneluxlanden moeten nemen om aan de bepalingen van beschikking M (2020) 14 te voldoen.
+Voor de uitvoering van onderhavige beschikking geldt voor het overige hetzelfde als voor beschikking M (2020) 14, in die zin dat het de boelding is dat de in punten 1 en 2 hierboven bedoelde wijzigingen integraal worden meegenomen in de — reeds in voorbereiding zijnde — uitvoeringsmaatregelen die de Benelux-landen moeten nemen om aan de bepalingen van beschikking M (2020) 14 te voldoen.
