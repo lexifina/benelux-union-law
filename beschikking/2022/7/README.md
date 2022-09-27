@@ -2,4 +2,4 @@
 
 M (2022) 7 · 4 articles · <https://www.benelux.int/wp-content/uploads/2022/12/M20227_NL_signee.pdf>
 
-In this record from 2021-09-27: day of entry into force in the publisher's register.
+In this record from 2022-09-27: day of signature, on which article 4 says it enters into force.
