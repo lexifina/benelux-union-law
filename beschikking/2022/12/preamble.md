@@ -16,8 +16,8 @@ Overwegende dat verordening (EG) nr. 1935/2004 van het Europees Parlement en de 
 
 Overwegende dat resolutie CM/Res(2020}9 van het Comité van Ministers van de Raad van Europa van 7 oktober 2020 inzake de veiligheid en kwaliteit van materialen en voorwerpen die bestemd zijn om in aanraking te worden gebracht met levensmiddelen, algemene richtsnoeren bevat in aanvulling op genoemde resolutie en verordening,
 
-Overwegende dat de gezamenlijke uitvoering van genoemde resolutie een structurele wederzijdse erkenning tussen de Beneluxlanden met zich zal meebrengen en zodoende zal leiden tot verdieping van de Benelux interne markt en tot een hoog niveau van bescherming van de gezondheid van consumenten met betrekking tot levensmiddelen,
+Overwegende dat de gezamenlijke uitvoering van genoemde resolutie een structurele wederzijdse erkenning tussen de Benelux-landen met zich zal meebrengen en zodoende zal leiden tot verdieping van de Benelux interne markt en tot een hoog niveau van bescherming van de gezondheid van consumenten met betrekking tot levensmiddelen,
 
-Overwegende dat de Benelux Unie hiermee een voortrekkersrol kan vervullen voor de integratie in het kader van de Europese Unie, waarvan de interne markt een kernelement is waaraan de Beneluxlanden een primair belang hechten,
+Overwegende dat de Benelux Unie hiermee een voortrekkersrol kan vervullen voor de integratie in het kader van de Europese Unie, waarvan de interne markt een kernelement is waaraan de Benelux-landen een primair belang hechten,
 
 Heeft het volgende beslist:
