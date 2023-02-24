@@ -12,7 +12,7 @@ Gezien beschikking M (2014) 14 van het Benelux Comité van Ministers tot vastste
 
 Gezien het verzoek van de Directeur-Generaal van het Benelux-Bureau voor de Intellectuele Eigendom, de personeelsvertegenwoordiging van het Benelux-Bureau voor de Intellectuele Eigendom gehoord hebbende, met betrekking tot de vervanging van de heer Kees Bangma als voorzitter van bovengenoemde Raadgevende Commissie, benoemd door het Benelux Comité van Ministers bij beschikking M (2021) 8 met ingang van 28 maart 2021 voor de duur van zes jaar,
 
-Overwegende dat het Benelux Comité van Ministers akte verleent van de beëindiging van het mandaat van de heer Kees Bangma en dat aldus de overeenkomstig beschikking M (2014) 14 door de drie Beneluxlanden gezamenlijk voorgedragen nieuwe kandidaat kan worden benoemd voor de resterende duur van het oorspronkelijke mandaat,
+Overwegende dat het Benelux Comité van Ministers akte verleent van de beëindiging van het mandaat van de heer Kees Bangma en dat aldus de overeenkomstig beschikking M (2014) 14 door de drie Benelux-landen gezamenlijk voorgedragen nieuwe kandidaat kan worden benoemd voor de resterende duur van het oorspronkelijke mandaat,
 
 Heeft het volgende beslist:
 
