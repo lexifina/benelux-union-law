@@ -2,6 +2,260 @@
 
 BIJLAGEN.
 
+Art. N1
+
+Art. N1_VLAAMS_GEWEST
+
+Art. N2
+
+Tekst
+
+HOOFDSTUK I. - Algemene bepalingen.
+
+Artikel 1.Voor de toepassing van dit besluit wordt verstaan onder :
+
+a) " binnenschip ", een binnenschip bedoeld in artikel 1, 4°, van de wet van 5 juni 1972 op de veiligheid van de vaartuigen;
+
+b) " significante golfhoogte ", de gemiddelde hoogte van de golven in het hoogste drieëndertig percentiel van de in een bepaalde periode gemeten golfhoogteverdeling;
+
+c) " Commissie voor Onderzoek ", de Commissie voor Onderzoek van Rijnschepen opgericht bij toepassing van de bepalingen van het Reglement betreffende het onderzoek van Rijnschepen, goedgekeurd bij koninklijk besluit van 30 maart 1976;
+
+d) [[1] "geannoteerd aanvullend communautair binnenvaartcertificaat", een aanvullend communautair binnenvaartcertificaat bedoeld in artikel 5, tweede lid, van het koninklijk besluit van 19 maart 2009 betreffende de technische voorschriften voor binnenschepen, dat overeenkomstig de bepalingen van dit besluit geannoteerd is;][1]
+
+e) [[2] " erkende organisatie " : een organisatie die is gemachtigd overeenkomstig [[3] artikel 3, § 2 en/of § 4][3], van het [koninklijk besluit van 13 maart 2011] inzake gemeenschappelijke voorschriften en normen voor de met de inspectie en controle van schepen belaste organisaties en voor de desbetreffende werkzaamheden van maritieme instanties. (ERRATUM, zie B.St. 05-04-2011, p. 22408)][2]
+
+----------
+
+(1)<KB 2009-03-19/44, art. 21, 002; Inwerkingtreding : 08-04-2009>
+
+(2)<KB 2011-03-13/03, art. 12, 003; Inwerkingtreding : 17-06-2011>
+
+(3)<KB 2015-05-07/01, art. 6, 005; Inwerkingtreding : 08-05-2015>
+
+Art. 1_VLAAMS_GEWEST.
+
+Voor de toepassing van dit besluit wordt verstaan onder :
+
+a) " binnenschip ", een binnenschip bedoeld in artikel 1, 4°, van de wet van 5 juni 1972 op de veiligheid van de vaartuigen;
+
+b) " significante golfhoogte ", de gemiddelde hoogte van de golven in het hoogste drieëndertig percentiel van de in een bepaalde periode gemeten golfhoogteverdeling;
+
+c) [[4] Commissie van Deskundigen: de Commissie van Deskundigen, vermeld in artikel 2.01 van het Reglement Onderzoek Schepen op de Rijn (ROSR) die tevens de inspectie-instantie is, vermeld in artikel 2.01 van bijlage 7 bij het besluit van de Vlaamse Regering van 5 oktober 2018 tot vaststelling van de technische voorschriften voor binnenschepen;][4]
+
+d) [[1] "[[4] geannoteerd aanvullend Uniebinnenvaartcertificaat": een aanvullend Uniebinnenvaartcertificaat als vermeld in artikel 9 van het besluit van de Vlaamse Regering van 5 oktober 2018 tot vaststelling van de technische voorschriften voor binnenschepen, dat conform de bepalingen van dit besluit geannoteerd is;][4]][1] e) [[2] " erkende organisatie " : een organisatie die is gemachtigd overeenkomstig [[3] artikel 3, § 2 en/of § 4][3], van het [koninklijk besluit van 13 maart 2011] inzake gemeenschappelijke voorschriften en normen voor de met de inspectie en controle van schepen belaste organisaties en voor de desbetreffende werkzaamheden van maritieme instanties. (ERRATUM, zie B.St. 05-04-2011, p. 22408)][2]
+
+----------
+
+(1)<KB 2009-03-19/44, art. 21, 002; Inwerkingtreding : 08-04-2009>
+
+(2)<KB 2011-03-13/03, art. 12, 003; Inwerkingtreding : 17-06-2011>
+
+(3)<KB 2015-05-07/01, art. 6, 005; Inwerkingtreding : 08-05-2015>
+
+(4)<BVR 2018-10-05/16, art. 28, 006; Inwerkingtreding : 07-10-2018>
+
+Art. 2. Dit besluit is van toepassing op binnenschepen die uitsluitend gebruikt worden voor het vervoer van goederen.
+
+Art. 3.Een binnenschip mag varen in een beperkt vaargebied tussen de Westerschelde en de havens van de Belgische kust, op voorwaarde dat het niet verder dan 5 zeemijl uit de kust vaart en dat het voorzien is :
+
+a) [[1] van het communautair binnenvaartcertificaat bedoeld in het artikel 4 van het koninklijk besluit van 19 maart 2009 betreffende de technische voorschriften voor binnenschepen of het certificaat van onderzoek bedoeld in het artikel 5, eerste lid, van hetzelfde besluit; en][1]
+
+b) [[1] van het aanvullend communautair binnenvaartcertificaat bedoeld in artikel 5, tweede lid, van hetzelfde besluit, dat daartoe overeenkomstig de bepalingen van dit besluit geannoteerd is; en][1]
+
+c) [[2] van het Certificaat van Goedkeuring of het voorlopig Certificaat van Goedkeuring bedoeld in deel 1, hoofdstuk 1.16, van de bijlage bij het koninklijk besluit van 31 juli 2009 betreffende het vervoer van gevaarlijke goederen over de binnenwateren (ADN); en][2]
+
+d) van een bemanning die beschikt over vaarbevoegdheidsbewijzen overeenkomstig het koninklijk besluit van 24 mei 2006 inzake vaarbevoegdheidsbewijzen voor zeevarenden en die voldoet aan de voorschriften VII/6, VII/7, VII/8 en VII/9 van bijlage I bij hetzelfde besluit.
+
+----------
+
+(1)<KB 2009-03-19/44, art. 22, 002; Inwerkingtreding : 08-04-2009>
+
+(2)<KB 2011-07-04/01, art. 12, 004; Inwerkingtreding : 30-06-2011>
+
+Art. 3_VLAAMS_GEWEST.
+
+Een binnenschip mag varen in een beperkt vaargebied tussen de Westerschelde en de havens van de Belgische kust, op voorwaarde dat het niet verder dan 5 zeemijl uit de kust vaart en dat het voorzien is :
+
+a) [[1] [[3] van het Uniebinnenvaartcertificaat, vermeld in artikel 6 van het besluit van de Vlaamse Regering van 5 oktober 2018 tot vaststelling van de technische voorschriften voor binnenschepen of het certificaat van onderzoek dat is afgegeven conform artikel 22 van de Herziene Rijnvaartakte;][3] en][1]
+
+b) [[1] [[3] van het aanvullend Uniebinnenvaartcertificaat, vermeld in artikel 9 van het besluit van de Vlaamse Regering van 5 oktober 2018 tot vaststelling van de technische voorschriften voor binnenschepen, dat daarvoor conform de bepalingen van dit besluit geannoteerd is; en][3]][1]
+
+c) [[2] van het Certificaat van Goedkeuring of het voorlopig Certificaat van Goedkeuring bedoeld in deel 1, hoofdstuk 1.16, van de bijlage bij het koninklijk besluit van 31 juli 2009 betreffende het vervoer van gevaarlijke goederen over de binnenwateren (ADN); en][2]
+
+d) van een bemanning die beschikt over vaarbevoegdheidsbewijzen overeenkomstig het koninklijk besluit van 24 mei 2006 inzake vaarbevoegdheidsbewijzen voor zeevarenden en die voldoet aan de voorschriften [[4] VII/5,][4] VII/6, VII/7, VII/8 en VII/9 van bijlage I bij hetzelfde besluit.
+
+----------
+
+(1)<KB 2009-03-19/44, art. 22, 002; Inwerkingtreding : 08-04-2009>
+
+(2)<KB 2011-07-04/01, art. 12, 004; Inwerkingtreding : 30-06-2011>
+
+(3)<BVR 2018-10-05/16, art. 29, 006; Inwerkingtreding : 07-10-2018>
+
+(4)<BVR 2019-07-19/29, art. 1, 007; Inwerkingtreding : 19-10-2019>
+
+Art. 4. De in artikel 3, b), van dit besluit bedoelde annotatie bepaalt de exploitatiebeperkingen inzake zeegang, uitwatering, vaarsnelheid en beladingstoestand.
+
+De zeegang wordt uitgedrukt door de significante golfhoogte.
+
+Art. 4_VLAAMS_GEWEST.
+
+[[1] De annotatie, vermeld in artikel 3, b), van dit besluit, bepaalt de exploitatiebeperkingen voor de zeegang, de uitwatering, de vaarsnelheid, de beladingstoestand en het minimum aantal bemanningsleden, rekening houdend met het koninklijk besluit van 9 maart 2007 houdende de bemanningsvoorschriften op de scheepvaartwegen van het Koninkrijk.
+
+De zeegang wordt uitgedrukt door de significante golfhoogte. Een communautair certificaat wordt uitgereikt voor een significante golfhoogte tussen 0,6 m en 2,0 m.][1]
+
+----------
+
+(1)<BVR 2019-07-19/29, art. 2, 007; Inwerkingtreding : 19-10-2019>
+
+Art. 5.Om het [[1] geannoteerd aanvullend communautair binnenvaartcertificaat][1] te bekomen moet het binnenschip voldoen aan de volgende voorwaarden.
+
+1° Het binnenschip moet, benevens de voorwaarden opgelegd door het koninklijk besluit van 1 juni 1993 tot vaststelling van de technische voorschriften voor binnenschepen, voldoen aan de voorschriften bepaald in bijlage 1 bij dit besluit.
+
+2° Het binnenschip dient ingeschreven te zijn bij een erkende organisatie. Het dient voor de romp en de machine-installaties geklasseerd te zijn in de hoogste klasse van zijn categorie. De klassering moet tevens vermelden dat de constructie en de sterkte van het binnenschip voldoen aan de voorschriften bepaald in bijlage 1 bij dit besluit.
+
+3° Het binnenschip moet beschikken over een goedgekeurde beoordelingsprocedure, bedoeld in artikel 7, tweede lid.
+
+----------
+
+(1)<KB 2009-03-19/44, art. 23, 002; Inwerkingtreding : 08-04-2009>
+
+Art. 5_VLAAMS_GEWEST.
+
+Om het [[1] [[2] geannoteerd aanvullend Unie binnenvaartcertificaat][2]][1] te bekomen moet het binnenschip voldoen aan de volgende voorwaarden.
+
+1° Het binnenschip moet, benevens de voorwaarden opgelegd door het [[2] besluit van de Vlaamse Regering van 5 oktober 2018 tot vaststelling van de technische voorschriften voor binnenschepen][2], voldoen aan de voorschriften bepaald in bijlage 1 bij dit besluit.
+
+2° Het binnenschip dient ingeschreven te zijn bij een erkende organisatie. Het dient voor de romp en de machine-installaties geklasseerd te zijn in de hoogste klasse van zijn categorie. De klassering moet tevens vermelden dat de constructie en de sterkte van het binnenschip voldoen aan de voorschriften bepaald in bijlage 1 bij dit besluit. [[3] Een vaartuig met een exploitatiebeperking voor de zeegang die kleiner of gelijk is aan een significante golfhoogte van 1,2 m, moet geklasseerd zijn voor de machine-installaties, maar niet in de hoogste klasse van zijn categorie.][3]
+
+3° Het binnenschip moet beschikken over een goedgekeurde beoordelingsprocedure, bedoeld in artikel 7, tweede lid.
+
+----------
+
+(1)<KB 2009-03-19/44, art. 23, 002; Inwerkingtreding : 08-04-2009>
+
+(2)<BVR 2018-10-05/16, art. 30, 006; Inwerkingtreding : 07-10-2018>
+
+(3)<BVR 2019-07-19/29, art. 3, 007; Inwerkingtreding : 19-10-2019>
+
+Art. 6. De wet van 6 april 1995 betreffende de voorkoming van de verontreiniging van de zee door schepen, met uitzondering van artikel 6, vierde lid, is van toepassing op de binnenschepen die varen in het in artikel 3 van dit besluit bedoelde beperkte vaargebied.
+
+Art. 7. Alvorens uit te varen voor een reis in het in artikel 3, bedoelde beperkte vaargebied dient de schipper er zich van te vergewissen dat de verwachte zeegang de in het geannoteerde aanvullende communautaire certificaat bepaalde maximale zeegang niet overtreft.
+
+De schipper dient daartoe een door de met de scheepvaartcontrole belaste ambtenaar die daartoe aangesteld is goedgekeurde beoordelingsprocedure toe te passen, die beschreven wordt in bijlage 2 bij dit besluit.
+
+Art. 7_VLAAMS_GEWEST.
+
+Alvorens uit te varen voor een reis in het in artikel 3, bedoelde beperkte vaargebied dient de schipper er zich van te vergewissen dat de verwachte zeegang de in het [[1] geannoteerde aanvullende Uniebinnenvaartcertificaat][1] bepaalde maximale zeegang niet overtreft.
+
+De schipper dient daartoe een door de [[2] Commissie van Deskundigen][2] goedgekeurde beoordelingsprocedure toe te passen, die beschreven wordt in bijlage 2 bij dit besluit.
+
+----------
+
+(1)<BVR 2018-10-05/16, art. 31, 006; Inwerkingtreding : 07-10-2018>
+
+(2)<BVR 2019-07-19/29, art. 4, 007; Inwerkingtreding : 19-10-2019>
+
+HOOFDSTUK II. - Bijzondere bepalingen betreffende de afgifte van het geannoteerde aanvullende communautaire certificaat.
+
+HOOFDSTUK II. VLAAMS_GEWEST. [[1] - Bijzondere bepalingen betreffende de afgifte van het geannoteerde aanvullende Uniebinnenvaartcertificaat][1].
+
+----------
+
+(1)<BVR 2018-10-05/16, art. 32, 006; Inwerkingtreding : 07-10-2018>
+
+Art. 8.Onverminderd de bepalingen van het koninklijk besluit van 1 juni 1993 tot vaststelling van de technische voorschriften voor binnenschepen vermeldt de aanvraag tot het bekomen van het [[1] geannoteerd aanvullend communautair binnenvaartcertificaat][1] dat de aanvraag mede op grond van dit besluit gebeurt. De aanvraag vermeldt tevens de aangevraagde exploitatiebeperkingen inzake zeegang en vaarsnelheid.
+
+De aanvraag moet vergezeld gaan van de documenten ter staving van de conformiteit van het binnenschip met de bepalingen van dit besluit.
+
+----------
+
+(1)<KB 2009-03-19/44, art. 23, 002; Inwerkingtreding : 08-04-2009>
+
+Art. 8_VLAAMS_GEWEST.
+
+Onverminderd de bepalingen van het [[2] besluit van de Vlaamse Regering van 5 oktober 2018 tot vaststelling van de technische voorschriften voor binnenschepen][2] vermeldt de aanvraag tot het bekomen van het [[1] geannoteerd aanvullend [[2] Uniebinnenvaartcertificaat][2]][1] dat de aanvraag mede op grond van dit besluit gebeurt. De aanvraag vermeldt tevens de aangevraagde exploitatiebeperkingen inzake zeegang en vaarsnelheid. De aanvraag moet vergezeld gaan van de documenten ter staving van de conformiteit van het binnenschip met de bepalingen van dit besluit.
+
+----------
+
+(1)<KB 2009-03-19/44, art. 23, 002; Inwerkingtreding : 08-04-2009>
+
+(2)<BVR 2018-10-05/16, art. 33, 006; Inwerkingtreding : 07-10-2018>
+
+Art. 9.Onverminderd de bepalingen van het koninklijk besluit van 1 juni 1993 tot vaststelling van de technische voorschriften voor binnenschepen wordt het [[1] geannoteerd aanvullend communautair binnenvaartcertificaat][1] afgegeven na een schouwing in een droogdok uitgevoerd door de Commissie voor Onderzoek die tot doel heeft om na te gaan of het binnenschip voldoet aan de voorschriften bepaald in bijlage 1 bij dit besluit.
+
+----------
+
+(1)<KB 2009-03-19/44, art. 23, 002; Inwerkingtreding : 08-04-2009>
+
+Art. 9_VLAAMS_GEWEST.
+
+Onverminderd de bepalingen van het [[2] besluit van de Vlaamse Regering van 5 oktober 2018 tot vaststelling van de technische voorschriften voor binnenschepen][2] wordt het [[1] geannoteerd aanvullend [[2]
+
+Uniebinnenvaartcertificaat][2]][1] afgegeven na een schouwing in een droogdok uitgevoerd door de Commissie [[2] van Deskundigen;][2] die tot doel heeft om na te gaan of het binnenschip voldoet aan de voorschriften bepaald in bijlage 1 bij dit besluit.
+
+----------
+
+(1)<KB 2009-03-19/44, art. 23, 002; Inwerkingtreding : 08-04-2009>
+
+(2)<BVR 2018-10-05/16, art. 34, 006; Inwerkingtreding : 07-10-2018>
+
+Art. 10.In afwijking van artikel 13 van het koninklijk besluit van 1 juni 1993 tot vaststelling van de technische voorschriften voor binnenschepen heeft het [[1] geannoteerd aanvullend communautair binnenvaartcertificaat][1] een geldigheidsduur van 5 jaar. De geldigheid is bovendien afhankelijk van een jaarlijkse bekrachtiging door de Commissie voor Onderzoek, na de volgende schouwingen uitgevoerd door deze commissie :
+
+-een jaarlijkse schouwing binnen een termijn van drie maanden voor of na de datum van de verjaardag van het [[1] geannoteerd aanvullend communautair binnenvaartcertificaat][1] en
+
+- een schouwing in een droogdok tussen de tweede en derde datum van de verjaardag van het [[1] geannoteerd aanvullend communautair binnenvaartcertificaat][1].
+
+----------
+
+(1)<KB 2009-03-19/44, art. 23, 002; Inwerkingtreding : 08-04-2009>
+
+Art. 10_VLAAMS_GEWEST.
+
+In afwijking van artikel [[2] 11, eerste lid, b), van het besluit van de Vlaamse Regering van 5 oktober 2018 tot vaststelling van de technische voorschriften voor binnenschepen][2] heeft het [[1] geannoteerd aanvullend [[2] Uniebinnenvaartcertificaat][2]][1] een geldigheidsduur van 5 jaar. De geldigheid is bovendien afhankelijk van een jaarlijkse bekrachtiging door de Commissie [[2] van Deskundigen][2], na de volgende schouwingen uitgevoerd door deze commissie :
+
+-een jaarlijkse schouwing binnen een termijn van drie maanden voor of na de datum van de verjaardag van het [[1] geannoteerd aanvullend communautair binnenvaartcertificaat][1] en
+
+- een schouwing in een droogdok tussen de tweede en derde datum van de verjaardag van het [[1] geannoteerd aanvullend communautair binnenvaartcertificaat][1]. [[3] Die schouwing in het droogdok mag worden vervangen door een schouwing onder water, op voorwaarde dat de erkende organisatie waar het schip is ingeschreven zich vooraf schriftelijk akkoord heeft verklaard.][3]
+
+----------
+
+(1)<KB 2009-03-19/44, art. 23, 002; Inwerkingtreding : 08-04-2009>
+
+(2)<BVR 2018-10-05/16, art. 35, 006; Inwerkingtreding : 07-10-2018>
+
+(3)<BVR 2019-07-19/29, art. 5, 007; Inwerkingtreding : 19-10-2019>
+
+HOOFDSTUK III. - Diverse bepalingen.
+
+Art. 11.De met de scheepvaartcontrole belaste ambtenaar die daartoe aangesteld is, stelt de binnenschepen, die voorzien zijn van een geannoteerd aanvullend communautair certificaat vrij van de eisen inzake de veiligheid van de navigatie vastgesteld in Hoofdstuk V van het Internationaal Verdrag van 1974 voor de beveiliging van mensenlevens op zee.
+
+De met de scheepvaartcontrole belaste ambtenaar die daartoe aangesteld is, legt zo vlug mogelijk na 1 januari van elk jaar, een rapport voor aan de Internationale Maritieme Organisatie dat een samenvatting geeft van alle nieuwe vrijstellingen verleend overeenkomstig het eerste lid, gedurende het voorafgaande kalenderjaar, met opgave van de gronden voor de vrijstellingen.
+
+Art. 11_VLAAMS_GEWEST.[[1] De Commissie van Deskundigen stelt de binnenschepen die voorzien zijn van een geannoteerd aanvullend Uniebinnenvaartcertificaat, vrij van de eisen voor de veiligheid van de navigatie, vermeld in hoofdstuk V van het Internationaal Verdrag van 1974 voor de beveiliging van mensenlevens op zee, ondertekend in Londen op 1 november 1974.
+
+De Commissie van Deskundigen bezorgt zo vlug mogelijk na 1 januari van elk jaar aan de Belgische vertegenwoordiger bij de International Maritime Organisation voor overmaking aan de International Maritime Organisation een rapport dat een overzicht geeft van alle nieuwe vrijstellingen die gedurende het voorafgaande kalenderjaar zijn verleend conform het eerste lid. In dat overzicht worden de gronden voor de vrijstellingen vermeld.][1]
+
+----------
+
+(1)<BVR 2019-07-19/29, art. 6, 007; Inwerkingtreding : 19-10-2019>
+
+Art. 12.De binnenschepen die voorzien zijn van het geannoteerde aanvullende communautair certificaat zijn ontheven van de toepassing van de bepalingen van de wet van 21 december 1990 betreffende de registratie van zeeschepen.
+
+Art. 12_VLAAMS_GEWEST.
+
+De binnenschepen die voorzien zijn van het geannoteerde aanvullende [[1] Uniebinnenvaartcertificaat][1] zijn ontheven van de toepassing van de bepalingen van de wet van 21 december 1990 betreffende de registratie van zeeschepen.
+
+----------
+
+(1)<BVR 2018-10-05/16, art. 37, 006; Inwerkingtreding : 07-10-2018>
+
+HOOFDSTUK IV. - Slotbepalingen.
+
+Art. 13. Onze Minister bevoegd voor Vervoer is belast met de uitvoering van dit besluit.
+
+BIJLAGEN.
+
 Art. N1. Bijlage 1.
 
 HOOFDSTUK 1. - Bijzondere technische voorschriften - Algemeen.

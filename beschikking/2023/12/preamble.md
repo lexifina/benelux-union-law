@@ -1,23 +1,21 @@
 # M (2023) 12: opening text
 
-21.06.2023
+COMITE VAN MINISTERS COMITE DE MINISTRES
 
-Den Haag 21.06.2023
+BESCHIKKING van het Benelux Comité van Ministers _ betreffende estuaire vaart
 
-W. Hoekstra
+M (2023) 12
 
-JUSTEL - Geconsolideerde wetgeving http://www.ejustice.just.fgov.be/eli/besluit/2007/03/08/2007014083/justel
+Het Benelux Comité van Ministers,
 
-Dossiernummer : 2007-03-08/32
+Gelet op artikel 6, lid 2, onder a), van het Verdrag tot instelling van de Benelux Unie,
 
-Titel
+Gelet op artikel 1, onder b), van het Protocol van 29 april 1969 inzake de afschaffing van controles en formaliteiten aan de binnengrenzen van de Benelux en inzake de opheffing van de belemmeringen van het vrije verkeer,
 
-8 MAART 2007. - Koninklijk besluit betreffende binnenschepen die ook voor niet-internationale zeereizen worden gebruikt.
+Overwegende dat ontwikkelingen met betrekking tot de estuaire vaart op de Westerschelde en daaruit voortvloeiende verschillen tussen het Koninkrijk Belgié en het Koninkrijk der Nederlanden op het gebied van regelgeving en beleid, nopen tot grensoverschrijdende afspraken met betrekking tot het vrije verkeer van versterkte en daartoe uitgeruste en naar Belgisch recht gecertificeerde vaartuigen in de daartoe aangewezen zone,
 
-Situatie : De van kracht zijnde wijzigingen, gepubliceerd tot en met 09-10-2019, zijn verwerkt. Bron : MOBILITEIT EN VERVOER
+Overwegende dat het Koninkrijk Belgié en het Koninkrijk der Nederlanden hun intenties ter zake onderling hebben afgestemd, zowel wat betreft het te voeren beleid als wat betreft de nood aan een grensoverschrijdend juridisch kader ter borging van de wederkerigheid en rechtszekerheid die noodzakelijk zijn om de betrokken belemmeringen van het vrije verkeer naar behoren te kunnen wegnemen,
 
-Publicatie : Belgisch Staatsblad van 16-03-2007 bladzijde : 14699 Inwerkingtreding : 26-03-2007
+Overwegende de wenselijkheid om bovenbedoeld juridisch kader tot stand te brengen in het kader van de Benelux Unie, dit naar analogie met vigerende afspraken binnen datzelfde kader met betrekking tot het vrije verkeer op het gebied van andere activiteiten in de territoriale wateren van het Koninkrijk Belgié en van het Koninkrijk der Nederlanden,
 
-Inhoudstafel
-
-HOOFDSTUK I. - Algemene bepalingen.
+Heeft het volgende beslist:
