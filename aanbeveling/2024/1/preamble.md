@@ -8,17 +8,17 @@ Het Benelux Comité van Ministers,
 
 Gelet op artikel 6, lid 2, onder g), van het Verdrag tot instelling van de Benelux Unie,
 
-Overwegende dat de premiers van de Beneluxlanden tijdens de Benelux-Top van 16 november 2021 hebben benadrukt dat de Beneluxlanden als digitale pioniers blijk geven van hun commitment voor de digitale economie als katalysator van innovatie, groei en sociale welvaart,
+Overwegende dat de premiers van de Benelux-landen tijdens de Benelux-Top van 16 november 2021 hebben benadrukt dat de Benelux-landen als digitale pioniers blijk geven van hun commitment voor de digitale economie als katalysator van innovatie, groei en sociale welvaart,
 
 Overwegende dat het wegens de vele voordelen van het gebruik van elektronische facturering wenselijk is dat deze praktijk in de hele Europese Unie de norm wordt en dat daartoe richtlijn 2014/55/EU van het Europees Parlement en de Raad van 16 april 2014 inzake elektronische facturering bij overheidsopdrachten ? vereist dat aanbestedende diensten en aanbestedende instanties elektronische facturen kunnen ontvangen en verwerken die voldoen aan de Europese norm voor elektronische facturering EN 16931 en aan één van de volgende twee syntaxen, zijnde UBL of UN/CEFACT CIl%,
 
-Overwegende dat ook de Beneluxlanden eisen dat hun ondernemers hun facturen kunnen verzenden volgens de Europese norm inzake elektronische facturering,
+Overwegende dat ook de Benelux-landen eisen dat hun ondernemers hun facturen kunnen verzenden volgens de Europese norm inzake elektronische facturering,
 
 Overwegende dat deze verplichtingen het noodzakelijk maken dat iedere ondernemer in de gehele Benelux enerzijds zijn elektronische factuur aan iedere aanbestedende dienst kan toezenden en anderzijds de zekerheid kan hebben dat de factuur wel degelijk is ontvangen,
 
 Overwegende dat de toepassing van dergelijke waarborgen op Benelux-niveau voor alle ondernemers, aanbestedende diensten en aanbestedende instanties, voor de uitwisseling van elektronische facturen die voldoen aan de Europese norm inzake elektronische facturering, in een van de aanvaarde syntaxen, of voor de uitwisseling van elektronische facturen die voldoen aan andere formats wanneer de betrokken partijen hebben bevestigd dat zij deze kunnen verwerken, alleen mogelijk is door het gebruik van een geheel van gemeenschappelijke en open afspraken, regels en normen,
 
-Overwegende dat de Beneluxlanden behoefte hebben aan een gemeenschappelijk uitwisselingsnetwerk waarover alle ondernemers en aanbestedende diensten elektronische facturen die voldoen aan de Europese norm inzake elektronische facturering grensoverschrijdend met elkaar kunnen uitwisselen,
+Overwegende dat de Benelux-landen behoefte hebben aan een gemeenschappelijk uitwisselingsnetwerk waarover alle ondernemers en aanbestedende diensten elektronische facturen die voldoen aan de Europese norm inzake elektronische facturering grensoverschrijdend met elkaar kunnen uitwisselen,
 
 1pBL 133 van 6.5.2014, blz. 1.
 
@@ -32,6 +32,6 @@ Overwegende dat het Peppol-kader sindsdien op internationale schaal is uitgerold
 
 Overwegende dat het Peppol-kader de beginselen van openheid, consensusvorming, neutraliteit en eerbiediging van de mededinging omvat, waardoor alle belanghebbende partijen (gebruikers, ondernemers, regelgevers) de garantie krijgen dat wel degelijk met hun respectieve belangen rekening wordt gehouden,
 
-Overwegende dat de Beneluxlanden op die gronden Peppol beschouwen als een essentieel onderdeel van hun digitale infrastructuur voor gegevensuitwisseling, met name in het kader van de volledige automatisering van het met de aankoopcyclus verband houdende berichtenverkeer tussen ondernemers en overheidsinstanties binnen het overheidsopdrachtendomein,
+Overwegende dat de Benelux-landen op die gronden Peppol beschouwen als een essentieel onderdeel van hun digitale infrastructuur voor gegevensuitwisseling, met name in het kader van de volledige automatisering van het met de aankoopcyclus verband houdende berichtenverkeer tussen ondernemers en overheidsinstanties binnen het overheidsopdrachtendomein,
 
 Beveelt aan:
