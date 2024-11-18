@@ -22,15 +22,15 @@ Overwegende dat de Nederlandse overheid in 2022 het initiatief heeft genomen om 
 
 Overwegende dat binnen België gelijkaardige maatregelen werden uitgewerkt, in de vorm van een juridisch bindende regelgeving en meer bepaald een koninklijk besluit van 15 mei 2024 betreffende de nodige kwaliteitsvermelding en kwaliteitsvereisten voor dergelijke brandstoffen3,
 
-Overwegende dat het Groothertogdom Luxemburg geen exportland van laagwaardige brandstoffen is, maar deze initiatieven van de andere twee Beneluxlanden ten volle wenst te steunen gezien hun maatschappelijke en ecologische relevantie in ruimer internationaal verband,
+Overwegende dat het Groothertogdom Luxemburg geen exportland van laagwaardige brandstoffen is, maar deze initiatieven van de andere twee Benelux-landen ten volle wenst te steunen gezien hun maatschappelijke en ecologische relevantie in ruimer internationaal verband,
 
 Overwegende dat in het kader van de “UNEP high-level African petroleum ministers meeting on cleaner fuels" te Nairobi op 29 en 30 November 2022 aanbevelingen zijn gedaan ten behoeve van de implementatie op het Afrikaanse continent van kwaliteitseisen voor brandstoffen voor het wegverkeer, inclusief aanbevelingen aan exporterende landen,
 
 Overwegende dat bovenbedoelde aanbevelingen in een groeiend aantal landen op het Afrikaanse continent leiden tot de totstandkoming van nationale regelgeving inzake de kwaliteit van brandstoffen die in die landen mogen worden geïmporteerd,
 
-Overwegende dat de drie Beneluxlanden het wenselijk achten hun krachten te bundelen door middel van het streven naar de onderlinge convergentie van hun beleid ter zake, naar de harmonisering van de toepasselijke voorschriften en naar nauwe samenwerking inzake de handhaving daarvan, waarbij tevens de belangen van de landen van bestemming buiten de Europese Unie of de Europese Economische Ruimte in rekening worden gebracht en wordt ingezet op samenwerking met andere exportlanden en andere relevante stakeholders, om aldus bij te dragen aan de creatie van een zo gelijk mogelijk speelveld,
+Overwegende dat de drie Benelux-landen het wenselijk achten hun krachten te bundelen door middel van het streven naar de onderlinge convergentie van hun beleid ter zake, naar de harmonisering van de toepasselijke voorschriften en naar nauwe samenwerking inzake de handhaving daarvan, waarbij tevens de belangen van de landen van bestemming buiten de Europese Unie of de Europese Economische Ruimte in rekening worden gebracht en wordt ingezet op samenwerking met andere exportlanden en andere relevante stakeholders, om aldus bij te dragen aan de creatie van een zo gelijk mogelijk speelveld,
 
-Overwegende dat de export van laagwaardige tweedehandsvoertuigen naar niet tot de Europese Unie of de Europese Economische Ruimte behorende landen gelijkaardige problemen met zich meebrengt en dat de Beneluxlanden en met name hun inspectiediensten dienaangaande nauwer met elkaar en met andere landen en stakeholders willen samenwerken, zonder afbreuk te doen aan relevante Europese ontwikkelingen op dit terrein,
+Overwegende dat de export van laagwaardige tweedehandsvoertuigen naar niet tot de Europese Unie of de Europese Economische Ruimte behorende landen gelijkaardige problemen met zich meebrengt en dat de Benelux-landen en met name hun inspectiediensten dienaangaande nauwer met elkaar en met andere landen en stakeholders willen samenwerken, zonder afbreuk te doen aan relevante Europese ontwikkelingen op dit terrein,
 
 Overwegende de synergiën tussen de introductie van schonere brandstoffen en van schonere voertuigen, en de beduidende impact van deze introductie op de bescherming van het klimaat,
 
