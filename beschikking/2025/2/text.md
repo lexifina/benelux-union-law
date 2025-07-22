@@ -32,9 +32,9 @@ Artikel 2
 
 1. Deze beschikking treedt in werking op de dag van ondertekening.
 
-2. De Beneluxlanden doen de nodige wettelijke, regelgevende en bestuursrechtelijke bepalingen in werking treden om aan de bepalingen van deze beschikking te voldoen.
+2. De Benelux-landen doen de nodige wettelijke, regelgevende en bestuursrechtelijke bepalingen in werking treden om aan de bepalingen van deze beschikking te voldoen.
 
-3. Wanneer de Beneluxlanden de in lid 2 bedoelde bepalingen vaststellen, wordt in die bepalingen zelf of bij de officiële bekendmaking ervan naar deze beschikking verwezen.
+3. Wanneer de Benelux-landen de in lid 2 bedoelde bepalingen vaststellen, wordt in die bepalingen zelf of bij de officiële bekendmaking ervan naar deze beschikking verwezen.
 
 Gedaan te Luxemburg, op 22 juli 2025
 
