@@ -12,7 +12,7 @@ Overwegende dat op 27 februari 2025 een “Benelux Union’s no-regrets paper on
 
 Overwegende dat het jaarplan van de Benelux Unie voor 2025 erin voorziet dat, voortbouwend op het lopend overleg over elektrische luchtvaart, ook aandacht zal worden besteed aan andere vormen van duurzame luchtvaart, door middel van bijvoorbeeld hybride oplossingen, waterstof en duurzame luchtvaartbrandstoffen,
 
-Overwegende dat de Beneluxlanden en Noordrijn-Westfalen het, in het licht van de hernieuwde politieke verklaring van hun regeringen van 2 april 2019 over de verdere ontwikkeling van een hechtere samenwerking, wenselijk achten om hun samenwerking op het gebied van duurzame luchtvaart te bestendigen en verder te verdiepen, daarbij gebruikmakend van de mogelijkheden tot samenwerking als bedoeld in de artikelen 24 en 25 van het Verdrag tot instelling van de Benelux Unie,
+Overwegende dat de Benelux-landen en Noordrijn-Westfalen het, in het licht van de hernieuwde politieke verklaring van hun regeringen van 2 april 2019 over de verdere ontwikkeling van een hechtere samenwerking, wenselijk achten om hun samenwerking op het gebied van duurzame luchtvaart te bestendigen en verder te verdiepen, daarbij gebruikmakend van de mogelijkheden tot samenwerking als bedoeld in de artikelen 24 en 25 van het Verdrag tot instelling van de Benelux Unie,
 
 Overwegende dat het wenselijk is dat de beoogde samenwerking zich in essentie op de voor luchtvaartuigen gebruikte aandrijftechnologie richt, met het oog op een verschuiving weg van het gebruik van fossiele brandstoffen,
 
