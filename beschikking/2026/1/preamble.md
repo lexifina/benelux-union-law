@@ -14,7 +14,7 @@ Overwegende dat artikel 139, eerste en tweede lid, van verordening (EU) 2016/429
 
 Overwegende dat dergelijke afwijkingen alleen mogelijk zijn in de in artikel 139, eerste lid, van bovengenoemde verordening (EU) 2016/429 vermelde gevallen, waarbij geen sprake is van verhandeling van deze landdieren of enige andere vorm van overdracht,
 
-Overwegende dat de epidemiologische situatie in de Beneluxlanden ten aanzien van de overeenkomstig bovengenoemde verordening (EU) 2016/429 in de lijst opgenomen ziekten bij paardachtigen sinds lange tijd vergelijkbaar is en gunstig is,
+Overwegende dat de epidemiologische situatie in de Benelux-landen ten aanzien van de overeenkomstig bovengenoemde verordening (EU) 2016/429 in de lijst opgenomen ziekten bij paardachtigen sinds lange tijd vergelijkbaar is en gunstig is,
 
 Overwegende de wenselijkheid om, ten aanzien van niet-commerciële grensoverschrijdende verplaatsingen van paardachtigen, op onderling afgestemde wijze invulling te geven aan artikel 139, eerste lid, van bovengenoemde verordening (EU) 2016/429, zonder het opmaken van een diergezondheidscertificaat,
 
