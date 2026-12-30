@@ -1,0 +1,45 @@
+{
+ "note": "Known acts not in this record, each with the reason.",
+ "acts": [
+  {
+   "id": "M_1970_02",
+   "reason": "signed on 1970-03-11; no day of entry into force found"
+  },
+  {
+   "id": "M_1970_05",
+   "reason": "signed on 1970-12-09; no day of entry into force found"
+  },
+  {
+   "id": "M_1970_06",
+   "reason": "signed on 1970-06-10; no day of entry into force found"
+  },
+  {
+   "id": "M_1970_08",
+   "reason": "signed on 1970-10-30; no day of entry into force found"
+  },
+  {
+   "id": "M_1990_11",
+   "reason": "signed on 1991-03-25; no day of entry into force found"
+  },
+  {
+   "id": "M_1996_12",
+   "reason": "signed on 1998-09-22; no day of entry into force found"
+  },
+  {
+   "id": "M_1997_02",
+   "reason": "signed on 1998-09-22; no day of entry into force found"
+  },
+  {
+   "id": "M_2011_08",
+   "reason": "no date found"
+  },
+  {
+   "id": "M_2022_1",
+   "reason": "signed on 2022-12-06; no day of entry into force found"
+  },
+  {
+   "id": "M_2025_12",
+   "reason": "signed on 2026-03-09; no day of entry into force found"
+  }
+ ]
+}
