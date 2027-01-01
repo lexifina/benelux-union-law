@@ -8,8 +8,8 @@
 
 | How the text was read | Acts |
 | --- | ---: |
-| text layer of the published PDF | 668 |
-| text recognition (Tesseract 5.4) of the published scan | 122 |
+| text layer of the published PDF | 665 |
+| text recognition (Tesseract 5.4) of the published scan | 125 |
 | text layer of the published PDF, with text recognition for its scanned pages | 31 |
 | text of the official publication | 9 |
 | text of the official publication | 2 |

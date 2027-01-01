@@ -21,4 +21,4 @@ Language: Dutch (828), English (4).
 - The register gives Dutch and French versions; this repository holds the Dutch. The 1958 treaty and its protocols are in English, from the United Nations Treaty Series.
 - An act's end is the day the register gives. Where the register gives none, the act is shown as in force.
 - 9 known acts are left out, each with the reason, in `data/pending.json`.
-- 153 acts were read, whole or in part, from scans by text recognition and can hold reading errors. Each commit's `Text-source:` says so.
+- 156 acts were read, whole or in part, from scans by text recognition and can hold reading errors. Each commit's `Text-source:` says so.
